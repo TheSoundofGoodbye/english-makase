@@ -3,6 +3,39 @@
     "일상 (Daily Life)": [
       {
         "sentences": [
+          "The increasing role of AI in personal decisions, offering proactive financial and health advice, is certainly a double-edged sword, prompting vigorous debates among families this post-Thanksgiving weekend.",
+          "With personalized wellness apps now leveraging sensitive biometric data, many worry that we're walking a fine line between enhanced preventative care and inadvertently opening a can of worms regarding data privacy."
+        ],
+        "sentenceTranslations": [
+          "AI가 개인의 의사결정에 점점 더 큰 역할을 하며 선제적인 재정 및 건강 조언을 제공하는 것은 분명 양날의 검이며, 이번 추수감사절 주말 동안 가족들 사이에서 격렬한 논쟁을 불러일으키고 있습니다.",
+          "개인 맞춤형 웰니스 앱이 이제 민감한 생체 데이터를 활용하면서, 많은 이들은 향상된 예방적 치료와 의도치 않게 데이터 프라이버시 문제의 판도라 상자를 여는 것 사이에서 아슬아슬한 줄타기를 하고 있다고 우려합니다."
+        ],
+        "translationHighlights": [
+          "양날의 검",
+          "격렬한 논쟁을 불러일으키고 있습니다",
+          "아슬아슬한 줄타기를 하고 있다고",
+          "판도라 상자를 여는 것"
+        ],
+        "newWords": [
+          {
+            "word": "a double-edged sword",
+            "meaning": "양날의 검 (긍정적인 면과 부정적인 면을 동시에 가진 것)",
+            "context": "AI in personal decisions is certainly a double-edged sword"
+          },
+          {
+            "word": "walking a fine line",
+            "meaning": "아슬아슬한 줄타기를 하다 (두 가지 위험하거나 상충되는 것 사이에서 균형을 맞추려고 노력하다)",
+            "context": "we're walking a fine line between enhanced preventative care and inadvertently opening a can of worms"
+          },
+          {
+            "word": "opening a can of worms",
+            "meaning": "판도라의 상자를 열다 / 복잡한 문제를 야기하다 (새롭고 더 많은 문제를 일으킬 수 있는 상황을 만들다)",
+            "context": "inadvertently opening a can of worms regarding data privacy"
+          }
+        ]
+      },
+      {
+        "sentences": [
           "The Oxford Internet Institute's study clearly shows that constantly sifting through increasingly AI-generated content on social media is beginning to take its toll on Gen Z, leaving many feeling like they're running on fumes.",
           "To combat this, the Digital Wellbeing Collective believes clearer AI disclosure labels are crucial to help users separate the wheat from the chaff and prevent their self-perception from being completely thrown for a loop."
         ],
@@ -7277,6 +7310,39 @@
       }
     ],
     "비즈니스 (Business)": [
+      {
+        "sentences": [
+          "Despite robust Black Friday sales showing consumers ready to open their wallets, the IMF's warning about slowing 2027 GDP growth cautions us not to **read the tea leaves** too positively for the long haul.",
+          "Indeed, the escalating trade tensions between Washington and Beijing, particularly over critical green technology supply chains, could prove to be **a fly in the ointment** for overall global recovery efforts."
+        ],
+        "sentenceTranslations": [
+          "블랙 프라이데이 매출이 견조하여 소비자들이 기꺼이 지갑을 열 준비가 되어 있음을 보여주었음에도 불구하고, IMF의 2027년 GDP 성장 둔화 경고는 우리가 장기적으로 **미래를 너무 긍정적으로 속단해서는 안 된다**고 주의를 줍니다.",
+          "실제로, 특히 핵심 녹색 기술 공급망을 둘러싼 워싱턴과 베이징 간의 고조되는 무역 긴장은 전반적인 글로벌 경기 회복 노력에 **옥에 티**가 될 수 있습니다."
+        ],
+        "translationHighlights": [
+          "미래를 너무 긍정적으로 속단해서는 안 된다",
+          "장기적으로",
+          "고조되는 무역 긴장은",
+          "옥에 티가 될 수 있습니다"
+        ],
+        "newWords": [
+          {
+            "word": "read the tea leaves",
+            "meaning": "미래를 예측하다; (불확실한) 징후를 보고 미래를 짐작하다",
+            "context": "cautions us not to read the tea leaves too positively"
+          },
+          {
+            "word": "for the long haul",
+            "meaning": "장기적으로; 장기간에 걸쳐",
+            "context": "too positively for the long haul"
+          },
+          {
+            "word": "a fly in the ointment",
+            "meaning": "옥에 티; (좋은 상황을 망치는) 작은 문제나 결점",
+            "context": "prove to be a fly in the ointment"
+          }
+        ]
+      },
       {
         "sentences": [
           "Amidst renewed inflation fears and mixed data, investors are rightly trying to **read the tea leaves** to predict the Fed's next move, leading to a cautious market.",
@@ -14755,6 +14821,39 @@
       }
     ],
     "여행 (Travel)": [
+      {
+        "sentences": [
+          "Southeast Asia is truly riding high right now, with Changi's record recovery and new routes signaling that the region has become the go-to destination for travelers seeking extended, immersive experiences.",
+          "Conversely, the ETIAS delay could throw a wrench in the works for many non-EU adventurers, leaving their meticulously planned 2027 Schengen visits up in the air."
+        ],
+        "sentenceTranslations": [
+          "현재 동남아시아는 창이 공항의 기록적인 회복세와 새로운 노선 확대로 미루어 볼 때, 장기적인 몰입형 경험을 찾는 여행객들에게 최고의 목적지로 승승장구하고 있습니다.",
+          "반대로, 유럽 ETIAS 시스템의 시행 지연은 많은 비EU 여행자들의 계획에 돌연 차질을 빚게 할 수 있으며, 그들의 꼼꼼하게 준비된 2027년 솅겐 방문 계획을 불확실하게 만들 것입니다."
+        ],
+        "translationHighlights": [
+          "승승장구하고 있습니다",
+          "최고의 목적지",
+          "돌연 차질을 빚게 할 수 있으며",
+          "불확실하게 만들 것입니다"
+        ],
+        "newWords": [
+          {
+            "word": "riding high",
+            "meaning": "승승장구하다, 잘나가다",
+            "context": "Southeast Asia is truly riding high right now"
+          },
+          {
+            "word": "throw a wrench in the works",
+            "meaning": "계획에 차질을 주다, 방해하다",
+            "context": "the ETIAS delay could throw a wrench in the works"
+          },
+          {
+            "word": "up in the air",
+            "meaning": "불확실한, 미정인",
+            "context": "leaving their meticulously planned 2027 Schengen visits up in the air"
+          }
+        ]
+      },
       {
         "sentences": [
           "As destinations like Costa Rica are truly riding the crest of a wave in sustainable tourism, Lufthansa Group's accelerated commitment to SAF demonstrates they are serious about putting their money where their mouth is.",
