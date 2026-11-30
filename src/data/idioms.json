@@ -3,6 +3,38 @@
     "일상 (Daily Life)": [
       {
         "sentences": [
+          "Despite corporate efforts to lay down the law with return-to-office mandates, the recent report makes it clear that employees are eager to call their own shots when it comes to work flexibility.",
+          "This shift isn't just a fleeting trend; it suggests the writing is on the wall for the old nine-to-five office culture, significantly boosting the 'third space' economy."
+        ],
+        "sentenceTranslations": [
+          "기업들이 재택근무 복귀를 의무화하며 강력하게 규칙을 정하려 노력함에도 불구하고, 최근 보고서는 직원들이 업무 유연성에 있어 스스로 결정하고 싶어 한다는 것을 분명히 보여줍니다.",
+          "이러한 변화는 단순한 일시적 유행이 아닙니다. 이는 과거의 9시부터 5시까지의 사무실 문화에 미래가 이미 정해져 있음을 시사하며, '제3의 공간' 경제를 크게 활성화하고 있습니다."
+        ],
+        "translationHighlights": [
+          "강력하게 규칙을 정하려",
+          "스스로 결정하고 싶어 한다는",
+          "미래가 이미 정해져 있음을"
+        ],
+        "newWords": [
+          {
+            "word": "lay down the law",
+            "meaning": "강력하게 규칙을 정하다/명령하다",
+            "context": "corporate efforts to *lay down the law* with return-to-office mandates"
+          },
+          {
+            "word": "call their own shots",
+            "meaning": "스스로 결정하다/주도권을 가지다",
+            "context": "eager to *call their own shots* when it comes to work flexibility"
+          },
+          {
+            "word": "the writing is on the wall",
+            "meaning": "불길한 징조가 나타나다/미래가 분명히 보이다",
+            "context": "it suggests *the writing is on the wall* for the old nine-to-five office culture"
+          }
+        ]
+      },
+      {
+        "sentences": [
           "The increasing role of AI in personal decisions, offering proactive financial and health advice, is certainly a double-edged sword, prompting vigorous debates among families this post-Thanksgiving weekend.",
           "With personalized wellness apps now leveraging sensitive biometric data, many worry that we're walking a fine line between enhanced preventative care and inadvertently opening a can of worms regarding data privacy."
         ],
@@ -7310,6 +7342,39 @@
       }
     ],
     "비즈니스 (Business)": [
+      {
+        "sentences": [
+          "The European Central Bank's decision to hold interest rates steady, citing persistent energy cost inflation, definitely threw a wet blanket on investor optimism for imminent rate cuts.",
+          "Conversely, NVIDIA's GTC Europe keynote, outlining breakthroughs in federated learning, helped them steal a march on rivals, significantly bolstering their market position."
+        ],
+        "sentenceTranslations": [
+          "유럽중앙은행이 지속적인 에너지 비용 인플레이션을 이유로 금리를 동결하기로 한 결정은 임박한 금리 인하에 대한 투자자들의 낙관론에 확실히 찬물을 끼얹었습니다.",
+          "반대로, 엔비디아의 GTC 유럽 기조연설에서 연합 학습의 혁신적인 발전이 소개되면서 경쟁사들을 앞서나갈 수 있었고, 이는 그들의 시장 입지를 크게 강화했습니다."
+        ],
+        "translationHighlights": [
+          "찬물을 끼얹었습니다",
+          "금리를 동결하기로 한 결정",
+          "경쟁사들을 앞서나갈 수 있었고",
+          "시장 입지를 크게 강화했습니다"
+        ],
+        "newWords": [
+          {
+            "word": "throw a wet blanket on",
+            "meaning": "찬물을 끼얹다, 김새게 하다 (어떤 상황이나 계획에 대해 의욕을 꺾거나 분위기를 망치다)",
+            "context": "definitely threw a wet blanket on investor optimism"
+          },
+          {
+            "word": "hold interest rates steady",
+            "meaning": "금리를 동결하다/유지하다 (중앙은행 등이 기준금리를 현재 수준으로 유지하기로 결정하다)",
+            "context": "decision to hold interest rates steady"
+          },
+          {
+            "word": "steal a march on",
+            "meaning": "~보다 한발 앞서다, 선수를 치다 (경쟁자보다 먼저 행동하여 유리한 위치를 차지하다)",
+            "context": "helped them steal a march on rivals"
+          }
+        ]
+      },
       {
         "sentences": [
           "Despite robust Black Friday sales showing consumers ready to open their wallets, the IMF's warning about slowing 2027 GDP growth cautions us not to **read the tea leaves** too positively for the long haul.",
@@ -22153,6 +22218,39 @@
       }
     ],
     "스포츠 및 취미 (Sports & Hobbies)": [
+      {
+        "sentences": [
+          "Kevin De Bruyne's suspected hamstring strain has certainly thrown a wrench in Manchester City's title defense plans, forcing them to adapt quickly.",
+          "Meanwhile, in esports, Ascend Gaming, a team many considered a dark horse, completely stole the show by knocking the reigning champions off their perch."
+        ],
+        "sentenceTranslations": [
+          "케빈 더 브라위너의 햄스트링 부상 의심은 맨체스터 시티의 우승 방어 계획에 확실히 예상치 못한 걸림돌을 던졌고, 그들에게 빠른 적응을 강요하고 있습니다.",
+          "한편, 이스포츠에서는 많은 이들이 복병으로 여겼던 Ascend Gaming이 압도적인 우승팀을 왕좌에서 끌어내리며 완전히 시선을 사로잡았습니다."
+        ],
+        "translationHighlights": [
+          "예상치 못한 걸림돌을 던졌고",
+          "복병으로 여겼던",
+          "왕좌에서 끌어내리며",
+          "완전히 시선을 사로잡았습니다"
+        ],
+        "newWords": [
+          {
+            "word": "throw a wrench in (the) plans/works",
+            "meaning": "계획에 차질을 주다, 예상치 못한 방해를 하다",
+            "context": "thrown a wrench in Manchester City's title defense plans"
+          },
+          {
+            "word": "dark horse",
+            "meaning": "복병, 뜻밖의 우승 후보",
+            "context": "a team many considered a dark horse"
+          },
+          {
+            "word": "knock someone off their perch",
+            "meaning": "우월한 지위/권좌에서 끌어내리다, 독주를 막다",
+            "context": "knocking the reigning champions off their perch"
+          }
+        ]
+      },
       {
         "sentences": [
           "Following their dominant Thanksgiving Day victory, the Buffalo Bills are truly *riding high*, showcasing their unwavering focus and skill.",
