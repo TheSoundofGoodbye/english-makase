@@ -3,6 +3,39 @@
     "일상 (Daily Life)": [
       {
         "sentences": [
+          "The rapid integration of AI companions is certainly blurring the lines between human and digital relationships, causing psychologists to take a closer look.",
+          "While these apps undeniably keep people company, the jury is still out on their long-term effects on genuine human social interaction and emotional health."
+        ],
+        "sentenceTranslations": [
+          "AI 동반자 앱의 급속한 통합은 인간 관계와 디지털 관계의 경계를 모호하게 만들고 있으며, 이는 심리학자들이 더 면밀히 살펴볼 필요가 있게 만들고 있습니다.",
+          "이 앱들이 사람들의 외로움을 덜어주는 것은 분명하지만, 진정한 인간 사회적 상호작용과 정서적 건강에 미칠 장기적인 영향에 대해서는 아직 결론이 나지 않았습니다."
+        ],
+        "translationHighlights": [
+          "경계를 모호하게 만들고 있으며",
+          "더 면밀히 살펴볼 필요가 있게 만들고 있습니다",
+          "외로움을 덜어주는 것은 분명하지만",
+          "아직 결론이 나지 않았습니다"
+        ],
+        "newWords": [
+          {
+            "word": "blur the lines",
+            "meaning": "경계를 모호하게 하다, 구분을 흐릿하게 하다",
+            "context": "blurring the lines between human and digital relationships"
+          },
+          {
+            "word": "keep people company",
+            "meaning": "사람들의 외로움을 덜어주다, 동반자가 되어주다",
+            "context": "undeniably keep people company"
+          },
+          {
+            "word": "the jury is still out",
+            "meaning": "아직 결론이 나지 않았다, 미정이다",
+            "context": "the jury is still out on their long-term effects"
+          }
+        ]
+      },
+      {
+        "sentences": [
           "Despite corporate efforts to lay down the law with return-to-office mandates, the recent report makes it clear that employees are eager to call their own shots when it comes to work flexibility.",
           "This shift isn't just a fleeting trend; it suggests the writing is on the wall for the old nine-to-five office culture, significantly boosting the 'third space' economy."
         ],
@@ -7342,6 +7375,34 @@
       }
     ],
     "비즈니스 (Business)": [
+      {
+        "sentences": [
+          "The surging demand for NVIDIA's AI GPUs is undeniably putting the wind in its sails, fundamentally reshaping corporate strategies across the tech landscape.",
+          "However, the looming export controls on advanced AI hardware threaten to throw a monkey wrench in the works, potentially stifling global R&D collaboration."
+        ],
+        "sentenceTranslations": [
+          "엔비디아 AI GPU에 대한 폭발적인 수요는 의심할 여지 없이 이 회사에 큰 동력을 불어넣으며, 기술 업계 전반의 기업 전략을 근본적으로 재편하고 있습니다.",
+          "하지만, 첨단 AI 하드웨어에 대한 임박한 수출 통제는 전반적인 진행에 큰 지장을 줄 수 있으며, 이는 글로벌 R&D 협력을 잠재적으로 위축시킬 우려가 있습니다."
+        ],
+        "translationHighlights": [
+          "폭발적인 수요",
+          "큰 동력을 불어넣으며",
+          "근본적으로 재편하고 있습니다",
+          "큰 지장을 줄 수 있으며"
+        ],
+        "newWords": [
+          {
+            "word": "put the wind in one's sails",
+            "meaning": "동력을 불어넣다, 순풍을 달아주다",
+            "context": "putting the wind in its sails"
+          },
+          {
+            "word": "throw a monkey wrench in the works",
+            "meaning": "계획에 차질을 주다, 진행에 큰 지장을 주다",
+            "context": "throw a monkey wrench in the works"
+          }
+        ]
+      },
       {
         "sentences": [
           "The European Central Bank's decision to hold interest rates steady, citing persistent energy cost inflation, definitely threw a wet blanket on investor optimism for imminent rate cuts.",
@@ -14888,6 +14949,39 @@
     "여행 (Travel)": [
       {
         "sentences": [
+          "Lufthansa Group is truly putting its money where its mouth is by significantly accelerating its Sustainable Aviation Fuel (SAF) commitments, demonstrating a serious push for greener skies.",
+          "Recognizing that eco-conscious travel is not just a passing fad but the writing on the wall for the industry, they are moving quickly to meet the growing consumer demand."
+        ],
+        "sentenceTranslations": [
+          "루프트한자 그룹은 지속 가능한 항공 연료(SAF) 약속을 크게 앞당기면서, 친환경 비행을 위한 진정한 의지를 행동으로 보여주고 있습니다.",
+          "친환경 여행이 단순히 일시적인 유행이 아니라 업계의 거스를 수 없는 대세임을 인지하고, 그들은 증가하는 소비자 요구를 충족시키기 위해 빠르게 움직이고 있습니다."
+        ],
+        "translationHighlights": [
+          "행동으로 보여주고 있습니다",
+          "친환경 비행",
+          "거스를 수 없는 대세",
+          "소비자 요구를 충족시키기"
+        ],
+        "newWords": [
+          {
+            "word": "put one's money where one's mouth is",
+            "meaning": "말한 것을 행동으로 증명하다; 공언한 바를 실천하다 (특히 돈을 들여서)",
+            "context": "Lufthansa Group is truly putting its money where its mouth is by significantly accelerating its Sustainable Aviation Fuel (SAF) commitments..."
+          },
+          {
+            "word": "the writing on the wall",
+            "meaning": "피할 수 없는 미래를 알리는 분명한 징조; (여기서는) 거스를 수 없는 대세",
+            "context": "Recognizing that eco-conscious travel is not just a passing fad but the writing on the wall for the industry..."
+          },
+          {
+            "word": "a passing fad",
+            "meaning": "일시적인 유행",
+            "context": "Recognizing that eco-conscious travel is not just a passing fad..."
+          }
+        ]
+      },
+      {
+        "sentences": [
           "Southeast Asia is truly riding high right now, with Changi's record recovery and new routes signaling that the region has become the go-to destination for travelers seeking extended, immersive experiences.",
           "Conversely, the ETIAS delay could throw a wrench in the works for many non-EU adventurers, leaving their meticulously planned 2027 Schengen visits up in the air."
         ],
@@ -22218,6 +22312,39 @@
       }
     ],
     "스포츠 및 취미 (Sports & Hobbies)": [
+      {
+        "sentences": [
+          "With Ferrari finally turning the corner and securing their best Constructors' finish in nearly a decade, expectations are now sky-high for their 2027 title challenge.",
+          "Meanwhile, Manchester United is reportedly ready to pull out all the stops and even break the bank with a massive €120 million bid to land Napoli's star forward, Victor Osimhen."
+        ],
+        "sentenceTranslations": [
+          "페라리가 마침내 위기를 넘기고 10년 만에 최고 성적을 거두면서, 2027년 시즌 우승 도전에 대한 기대감이 이제 하늘을 찌르고 있습니다.",
+          "한편, 맨체스터 유나이티드는 나폴리의 스타 공격수 빅터 오시멘을 영입하기 위해 모든 노력을 다하고 심지어 1억 2천만 유로라는 엄청난 금액으로 지갑을 활짝 열 준비가 되어 있는 것으로 알려졌습니다."
+        ],
+        "translationHighlights": [
+          "위기를 넘기고",
+          "하늘을 찌르고 있습니다",
+          "모든 노력을 다하고",
+          "지갑을 활짝 열"
+        ],
+        "newWords": [
+          {
+            "word": "turn the corner",
+            "meaning": "가장 힘든 시기를 벗어나 호전되다, 위기를 넘기다",
+            "context": "Ferrari finally turning the corner"
+          },
+          {
+            "word": "pull out all the stops",
+            "meaning": "성공하기 위해 가능한 모든 노력과 수단을 다하다, 총력을 기울이다",
+            "context": "ready to pull out all the stops"
+          },
+          {
+            "word": "break the bank",
+            "meaning": "너무 많은 돈을 쓰다, 파산할 지경으로 돈을 쓰다",
+            "context": "even break the bank with a massive €120 million bid"
+          }
+        ]
+      },
       {
         "sentences": [
           "Kevin De Bruyne's suspected hamstring strain has certainly thrown a wrench in Manchester City's title defense plans, forcing them to adapt quickly.",
