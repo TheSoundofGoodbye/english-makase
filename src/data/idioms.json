@@ -3,6 +3,32 @@
     "일상 (Daily Life)": [
       {
         "sentences": [
+          "To break free from algorithmic feeds, many London professionals are pulling the plug on all personal devices from Friday evening to Saturday night.",
+          "By establishing these strict boundaries, remote workers are finally taking back the reins of their fractured attention spans."
+        ],
+        "sentenceTranslations": [
+          "알고리즘 피드에서 벗어나기 위해, 많은 런던의 직장인들이 금요일 저녁부터 토요일 밤까지 모든 개인 전자기기의 전원을 완전히 차단하고 있습니다.",
+          "이러한 엄격한 경계선을 설정함으로써, 원격 근무자들이 마침내 산만해진 집중력의 주도권을 다시 쥐고 있습니다."
+        ],
+        "translationHighlights": [
+          "전원을 완전히 차단하고 있습니다",
+          "주도권을 다시 쥐고 있습니다"
+        ],
+        "newWords": [
+          {
+            "word": "pull the plug",
+            "meaning": "(더 이상 하지 않도록) 중단하다, 전원을 끄다",
+            "context": "are pulling the plug on all personal devices"
+          },
+          {
+            "word": "take back the reins",
+            "meaning": "주도권을 되찾다, 통제권을 회복하다",
+            "context": "are finally taking back the reins of"
+          }
+        ]
+      },
+      {
+        "sentences": [
           "The rapid integration of AI companions is certainly blurring the lines between human and digital relationships, causing psychologists to take a closer look.",
           "While these apps undeniably keep people company, the jury is still out on their long-term effects on genuine human social interaction and emotional health."
         ],
@@ -7375,6 +7401,42 @@
       }
     ],
     "비즈니스 (Business)": [
+      {
+        "sentences": [
+          "As the Federal Reserve threw a wrench in market sentiment with hints of a rate hike, tech investors found themselves walking a tightrope.",
+          "Meanwhile, Mistral and Siemens decided to join forces, betting that pooling their resources would help them weather the storm of tightening regulations."
+        ],
+        "sentenceTranslations": [
+          "연방준비제도가 금리 인상 시사로 시장 분위기에 찬물을 끼얹으면서, 기술주 투자자들은 살얼음판을 걷는 처지에 놓였습니다.",
+          "한편 미스트랄과 지멘스는 강화되는 규정 속에서 폭풍우를 헤쳐나가는 데 자원 결합이 도움이 될 것이라 판단하고 손을 잡기로 했습니다."
+        ],
+        "translationHighlights": [
+          "찬물을 끼얹으면서",
+          "살얼음판을 걷는",
+          "폭풍우를 헤쳐나가는",
+          "손을 잡기로 했습니다"
+        ],
+        "newWords": [
+          {
+            "word": "throw a wrench in",
+            "meaning": "계획 등에 차질을 빚게 하다, 방해하다",
+            "meaningKo": "계획이나 진행에 갑작스러운 차질을 빚게 하다",
+            "context": "threw a wrench in market sentiment"
+          },
+          {
+            "word": "walk a tightrope",
+            "meaning": "살얼음판을 걷다, 아슬아슬한 상황에 처하다",
+            "meaningKo": "매우 신중해야 하는 위험한 상황에 처하다",
+            "context": "found themselves walking a tightrope"
+          },
+          {
+            "word": "weather the storm",
+            "meaning": "(어려운 시기를) 무사히 넘기다, 견뎌내다",
+            "meaningKo": "힘든 상황이나 위기를 잘 극복해 내다",
+            "context": "help them weather the storm"
+          }
+        ]
+      },
       {
         "sentences": [
           "The surging demand for NVIDIA's AI GPUs is undeniably putting the wind in its sails, fundamentally reshaping corporate strategies across the tech landscape.",
@@ -14949,6 +15011,38 @@
     "여행 (Travel)": [
       {
         "sentences": [
+          "Before jetting off to Europe this winter, make sure to jump through the newly required ETIAS hoops to avoid any last-minute pre-clearance headaches.",
+          "Meanwhile, seasoned travelers are beating the crowds by steering clear of Tokyo and heading to charming secondary spots like Kanazawa instead."
+        ],
+        "sentenceTranslations": [
+          "이번 겨울 유럽으로 떠나기 전에, 막판 사전 승인으로 인한 골치 아픈 일을 피하려면 새로 도입된 ETIAS의 까다로운 절차들을 반드시 거치세요.",
+          "한편, 노련한 여행자들은 도쿄를 피해 가네자와 같은 매력적인 소도시로 향함으로써 인파를 성공적으로 피하고 있습니다."
+        ],
+        "translationHighlights": [
+          "까다로운 절차들을 거치다",
+          "골치 아픈 일",
+          "인파를 피하다"
+        ],
+        "newWords": [
+          {
+            "word": "jump through hoops",
+            "meaning": "온갖 까다로운 절차나 난관을 겪다",
+            "context": "make sure to jump through the newly required ETIAS hoops"
+          },
+          {
+            "word": "beat the crowds",
+            "meaning": "붐비는 인파를 피해 앞서가다",
+            "context": "seasoned travelers are beating the crowds"
+          },
+          {
+            "word": "steer clear of",
+            "meaning": "(문제나 장소를) 멀리하다, 피하다",
+            "context": "steering clear of Tokyo"
+          }
+        ]
+      },
+      {
+        "sentences": [
           "Lufthansa Group is truly putting its money where its mouth is by significantly accelerating its Sustainable Aviation Fuel (SAF) commitments, demonstrating a serious push for greener skies.",
           "Recognizing that eco-conscious travel is not just a passing fad but the writing on the wall for the industry, they are moving quickly to meet the growing consumer demand."
         ],
@@ -22312,6 +22406,39 @@
       }
     ],
     "스포츠 및 취미 (Sports & Hobbies)": [
+      {
+        "sentences": [
+          "Race organizers worked round the clock to pull out all the stops, ensuring the artificial snowmaking protocols at Val d'Isere saved the course just in time for the World Cup.",
+          "Riding the wave of the massive surge in craft-based pastimes, Hobbycraft's latest retail report proved that punch-needle starter kits are flying off the shelves."
+        ],
+        "sentenceTranslations": [
+          "경주 주최측은 모든 수단을 동원해 밤낮없이 일한 덕분에 발디제르의 인공 제설 작업이 월드컵 직전에 경기 코스를 극적으로 살려낼 수 있었습니다.",
+          "공예 기반 취미의 엄청난 인기에 편승하여, 하비크래프트의 최신 소매 보고서는 펀치 니들 입문 키트가 날개돋이처럼 팔리고 있음을 증명했습니다."
+        ],
+        "translationHighlights": [
+          "모든 수단을 동원해",
+          "밤낮없이 일한 덕분에",
+          "인기에 편승하여",
+          "날개돋이처럼 팔리고 있음을"
+        ],
+        "newWords": [
+          {
+            "word": "pull out all the stops",
+            "meaning": "모든 수단을 동원하다, 총력을 기울이다",
+            "context": "worked round the clock to pull out all the stops"
+          },
+          {
+            "word": "ride the wave",
+            "meaning": "시대의 흐름[인기]에 편승하다",
+            "context": "Riding the wave of the massive surge"
+          },
+          {
+            "word": "fly off the shelves",
+            "meaning": "상품이 날개돋이처럼 팔리다",
+            "context": "punch-needle starter kits are flying off the shelves"
+          }
+        ]
+      },
       {
         "sentences": [
           "With Ferrari finally turning the corner and securing their best Constructors' finish in nearly a decade, expectations are now sky-high for their 2027 title challenge.",
