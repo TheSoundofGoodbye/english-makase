@@ -3,6 +3,39 @@
     "일상 (Daily Life)": [
       {
         "sentences": [
+          "Burnt out by the endless ping of notifications, urban professionals are driving in droves to off-grid cabins where they can finally pull the plug on relentless digital noise.",
+          "Rather than just skimming through another superficial itinerary, these weary travelers are paying top dollar to step off the grid and let their fractured attention spans heal."
+        ],
+        "sentenceTranslations": [
+          "끝없는 알림 소리에 지친 도시 직업인들은 쉼 없이 울리는 디지털 소음에서 드디어 완전히 벗어날 수 있는 오프 그리드 오지로 떼 지어 몰려들고 있습니다.",
+          "이 지친 여행객들은 그저 겉핥기식 일정을 대충 훑어보는 대신, 세상과 완전히 단절된 채 산산조각 난 집중력을 회복하기 위해 거금을 아낌없이 지불하고 있습니다."
+        ],
+        "translationHighlights": [
+          "완전히 벗어나다",
+          "떼 지어 몰려들다",
+          "거금을 지불하다",
+          "세상과 단절된 채"
+        ],
+        "newWords": [
+          {
+            "word": "pull the plug",
+            "meaning": "전원을 뽑다, (활동·지원 등을) 중단하다[끝내다]",
+            "context": "pull the plug on relentless digital noise"
+          },
+          {
+            "word": "in droves",
+            "meaning": "떼 지어, 몰려들어",
+            "context": "are driving in droves to off-grid cabins"
+          },
+          {
+            "word": "pay top dollar",
+            "meaning": "거금을 치르다, 큰돈을 지불하다",
+            "context": "are paying top dollar to step off the grid"
+          }
+        ]
+      },
+      {
+        "sentences": [
           "To break free from algorithmic feeds, many London professionals are pulling the plug on all personal devices from Friday evening to Saturday night.",
           "By establishing these strict boundaries, remote workers are finally taking back the reins of their fractured attention spans."
         ],
@@ -7401,6 +7434,38 @@
       }
     ],
     "비즈니스 (Business)": [
+      {
+        "sentences": [
+          "As the Federal Reserve threw cold water on market expectations by holding interest rates steady, venture capital firms decided to double down on specialized vertical AI applications in Europe.",
+          "While financial volatility looms large, Volkswagen is moving the goalposts in its supply chain strategy to completely insulate production lines from geopolitical trade friction."
+        ],
+        "sentenceTranslations": [
+          "연방준비제도가 기준금리를 동결하며 시장의 기대에 찬물을 끼얹자, 벤처캐피털 회사들은 유럽의 특화된 버티컬 AI 애플리케이션에 과감한 투자를 단행하기로 했습니다.",
+          "금융 시장의 변동성이 크게 대두되는 가운데, 폭스바겐은 생산 라인을 지정학적 무역 갈등으로부터 완전히 보호하기 위해 공급망 전략의 기준을 재정립하고 있습니다."
+        ],
+        "translationHighlights": [
+          "찬물을 끼얹자",
+          "과감한 투자를 단행하기로",
+          "기준을 재정립하고 있습니다"
+        ],
+        "newWords": [
+          {
+            "word": "throw cold water on",
+            "meaning": "찬물을 끼얹다, 기대나 열정을 꺾다",
+            "context": "threw cold water on market expectations"
+          },
+          {
+            "word": "double down on",
+            "meaning": "~에 과감히 투자하다, 더 적극적으로 밀고 나가다",
+            "context": "decided to double down on specialized vertical AI"
+          },
+          {
+            "word": "move the goalposts",
+            "meaning": "규칙이나 기준을 바꾸다 (상황을 유리하게 변경하다)",
+            "context": "Volkswagen is moving the goalposts in its supply chain strategy"
+          }
+        ]
+      },
       {
         "sentences": [
           "As the Federal Reserve threw a wrench in market sentiment with hints of a rate hike, tech investors found themselves walking a tightrope.",
@@ -15011,6 +15076,38 @@
     "여행 (Travel)": [
       {
         "sentences": [
+          "With the EU finally putting paid to years of speculation by locking in the EITAS spring 2027 rollout, major airlines are now scrambling to iron out any digital integration glitches before the rush.",
+          "Meanwhile, Kyoto officials are taking the bull by the horns to manage tourist overflow by introducing a reservation-only system at the Arashiyama Bamboo Grove next month."
+        ],
+        "sentenceTranslations": [
+          "EU가 2027년 봄 EITAS 도입을 확정 지어 수년간의 억측에 마침내 종지부를 찍으면서, 주요 항공사들은 혼잡을 앞두고 디지털 통합상의 오류를 해결하기 위해 분주히 움직이고 있습니다.",
+          "한편, 교토시 관계자들은 다음 달부터 아라시야마 대나무숲에 예약제 시스템을 도입하여 관광객 밀집 문제를 정면으로 해결하고 있습니다."
+        ],
+        "translationHighlights": [
+          "종지부를 찍다",
+          "분주히 움직이다",
+          "정면으로 해결하다"
+        ],
+        "newWords": [
+          {
+            "word": "put paid to",
+            "meaning": "~에 종지부를 찍다, 완전히 끝내다",
+            "context": "putting paid to years of speculation"
+          },
+          {
+            "word": "iron out",
+            "meaning": "(문제점 등을) 해결하다, 바로잡다",
+            "context": "iron out any digital integration glitches"
+          },
+          {
+            "word": "take the bull by the horns",
+            "meaning": "곤란한 일을 정면으로 해결하다, 과감하게 대처하다",
+            "context": "taking the bull by the horns to manage tourist overflow"
+          }
+        ]
+      },
+      {
+        "sentences": [
           "Before jetting off to Europe this winter, make sure to jump through the newly required ETIAS hoops to avoid any last-minute pre-clearance headaches.",
           "Meanwhile, seasoned travelers are beating the crowds by steering clear of Tokyo and heading to charming secondary spots like Kanazawa instead."
         ],
@@ -22406,6 +22503,39 @@
       }
     ],
     "스포츠 및 취미 (Sports & Hobbies)": [
+      {
+        "sentences": [
+          "As the Counter-Strike 2 World Championships in Riyadh pull out all the stops for this weekend's pivotal Group Stage matches, viewership has already shattered expectations.",
+          "Capitalizing on this surging momentum, Patagonia is doubling down on its used-gear trade-in program to ride the wave of eco-conscious consumers."
+        ],
+        "sentenceTranslations": [
+          "이번 주말 결정적인 조별 리그 경기를 앞두고 리야드에서 열린 카운터 스트라이크 2 세계 선수권 대회가 온갖 노력을 기울이면서, 시청자 수가 이미 예상을 훨씬 뛰어넘었습니다.",
+          "이러한 급상승하는 기세를 발판 삼아, 파타고니아는 친환경 소비자의 물결에 편승하기 위해 중고 장비 보상판매 프로그램을 대폭 강화하고 있습니다."
+        ],
+        "translationHighlights": [
+          "온갖 노력을 기울이다",
+          "예상을 훨씬 뛰어넘다",
+          "기세를 발판 삼아",
+          "물결에 편승하기 위해"
+        ],
+        "newWords": [
+          {
+            "word": "pull out all the stops",
+            "meaning": "온갖 노력을 다하다, 최선을 다하다",
+            "context": "pull out all the stops for this weekend's pivotal Group Stage matches"
+          },
+          {
+            "word": "double down on",
+            "meaning": "~에 훨씬 더 집중하다, 강화하다",
+            "context": "Patagonia is doubling down on its used-gear trade-in program"
+          },
+          {
+            "word": "ride the wave",
+            "meaning": "유행이나 호조에 편승하다",
+            "context": "to ride the wave of eco-conscious consumers"
+          }
+        ]
+      },
       {
         "sentences": [
           "Race organizers worked round the clock to pull out all the stops, ensuring the artificial snowmaking protocols at Val d'Isere saved the course just in time for the World Cup.",
