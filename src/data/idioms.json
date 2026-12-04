@@ -7436,6 +7436,38 @@
     "비즈니스 (Business)": [
       {
         "sentences": [
+          "As global equity markets took a sudden hit from the Fed's hawkish stance, NevaSilicon decided to double down on its neural processing architecture to weather the storm.",
+          "Despite the prevailing market gloom, the semiconductor startup managed to steer the ship toward a massive $450 million Series C funding round."
+        ],
+        "sentenceTranslations": [
+          "연준의 매파적 기조로 글로벌 증시가 갑작스러운 타격을 입자, 네바실리콘은 폭풍우를 견뎌내기 위해 신경 처리 아키텍처에 과감히 승부수를 던지기로 결정했습니다.",
+          "지배적인 시장의 암울함 속에서도, 해당 반도체 스타트업은 4억 5천만 달러 규모의 시리즈 C 투자 유치를 성공적으로 이끌어냈습니다."
+        ],
+        "translationHighlights": [
+          "매파적 기조",
+          "과감히 승부수를 던지다",
+          "성공적으로 이끌어내다"
+        ],
+        "newWords": [
+          {
+            "word": "double down on",
+            "meaning": "~에 과감히 승부수를 던지다, 더 강력하게 추진하다",
+            "context": "decided to double down on its neural processing architecture"
+          },
+          {
+            "word": "weather the storm",
+            "meaning": "위기를 무사히 넘기다, 폭풍우를 견뎌내다",
+            "context": "to weather the storm"
+          },
+          {
+            "word": "steer the ship",
+            "meaning": "상황을 이끌어가다, 주도하여 헤쳐 나가다",
+            "context": "managed to steer the ship toward a massive"
+          }
+        ]
+      },
+      {
+        "sentences": [
           "As the Federal Reserve threw cold water on market expectations by holding interest rates steady, venture capital firms decided to double down on specialized vertical AI applications in Europe.",
           "While financial volatility looms large, Volkswagen is moving the goalposts in its supply chain strategy to completely insulate production lines from geopolitical trade friction."
         ],
