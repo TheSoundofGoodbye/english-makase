@@ -3,6 +3,39 @@
     "일상 (Daily Life)": [
       {
         "sentences": [
+          "As urban centers pioneer wellness credits to offset soaring healthcare costs, companies are jumping on the bandwagon and rolling out four-day workweek options.",
+          "Rather than treating employee burnout after the fact, forward-thinking employers are nipping it in the bud by shifting focus toward daily lifestyle maintenance."
+        ],
+        "sentenceTranslations": [
+          "대도시들이 치솟는 의료비를 상쇄하기 위해 웰빙 세액 공제를 선도함에 따라, 기업들도 대세에 편승하여 주 4일 근무 옵션을 도입하고 있습니다.",
+          "사후에 직원들의 번아웃을 치료하는 대신, 선구적인 고용주들은 일상적인 라이프스타일 유지로 초점을 전환함으로써 문제를 사전에 싹부터 잘라내고 있습니다."
+        ],
+        "translationHighlights": [
+          "대세에 편승하여",
+          "치솟는 의료비를 상쇄하기 위해",
+          "사후에 치료하는 대신",
+          "사전에 싹부터 잘라내고"
+        ],
+        "newWords": [
+          {
+            "word": "jump on the bandwagon",
+            "meaning": "대세에 편승하다, 유행을 따르다",
+            "context": "companies are jumping on the bandwagon and rolling out four-day workweek options"
+          },
+          {
+            "word": "after the fact",
+            "meaning": "사후에, 일이 벌어진 후에",
+            "context": "Rather than treating employee burnout after the fact"
+          },
+          {
+            "word": "nip in the bud",
+            "meaning": "(문제 등을) 사전에 싹부터 잘라내다, 미연에 방지하다",
+            "context": "forward-thinking employers are nipping it in the bud"
+          }
+        ]
+      },
+      {
+        "sentences": [
           "Burnt out by the endless ping of notifications, urban professionals are driving in droves to off-grid cabins where they can finally pull the plug on relentless digital noise.",
           "Rather than just skimming through another superficial itinerary, these weary travelers are paying top dollar to step off the grid and let their fractured attention spans heal."
         ],
@@ -7434,6 +7467,32 @@
       }
     ],
     "비즈니스 (Business)": [
+      {
+        "sentences": [
+          "As European markets traded cautiously amid rate cut signals, CoreWeave doubled down on its APAC ambitions by greenlighting a massive $2.3 billion Tokyo expansion.",
+          "Capitalizing on the surging demand for localized generative AI, the firm is skating to where the puck is going to be as sovereign cloud adoption sweeps the region."
+        ],
+        "sentenceTranslations": [
+          "유럽 시장이 금리 인하 신호 속에서 경계감을 보이며 거래되는 동안, 코어위브는 23억 달러 규모의 거대한 도쿄 확장 계획을 승인하며 아태지역 진출 야심에 더욱 박차를 가했습니다.",
+          "현지화된 생성형 AI에 대한 급증하는 수요를 활용하여, 이 기업은 주권형 클라우드 도입이 지역 전역을 휩쓸고 있는 가운데 미래의 수요가 향할 곳을 선제적으로 공략하고 있습니다."
+        ],
+        "translationHighlights": [
+          "박차를 가했습니다",
+          "미래의 수요가 향할 곳을 선제적으로 공략하고 있습니다"
+        ],
+        "newWords": [
+          {
+            "word": "double down",
+            "meaning": "투자를 늘리다, 강화하다, 박차를 가하다",
+            "context": "CoreWeave doubled down on its APAC ambitions"
+          },
+          {
+            "word": "skate to where the puck is going to be",
+            "meaning": "미래의 변화를 미리 예측하고 선제적으로 대응하다",
+            "context": "the firm is skating to where the puck is going to be"
+          }
+        ]
+      },
       {
         "sentences": [
           "As global equity markets took a sudden hit from the Fed's hawkish stance, NevaSilicon decided to double down on its neural processing architecture to weather the storm.",
@@ -15108,6 +15167,38 @@
     "여행 (Travel)": [
       {
         "sentences": [
+          "As global passenger traffic has officially gone through the roof, popular destinations are scrambling to catch up with the surge.",
+          "Implementing a dynamic pricing model at historic temples might ruffle a few feathers among travelers, but it's a necessary step to protect local heritage."
+        ],
+        "sentenceTranslations": [
+          "전 세계 여객 교통량이 공식적으로 사상 최고치를 경과함에 따라, 인기 여행지들은 급증하는 수요를 맞추느라 분주히 대책을 세우고 있다.",
+          "역사적인 사찰에 변동 가격제를 도입하는 것은 여행객들의 반발을 살 수도 있지만, 지역 유산을 보호하기 위해서는 반드시 필요한 조치이다."
+        ],
+        "translationHighlights": [
+          "사상 최고치를 경과함",
+          "분주히 대책을 세우다",
+          "반발을 살 수도 있지만"
+        ],
+        "newWords": [
+          {
+            "word": "gone through the roof",
+            "meaning": "치솟다, 사상 최고치를 기록하다",
+            "context": "global passenger traffic has officially gone through the roof"
+          },
+          {
+            "word": "scramble to catch up",
+            "meaning": "황급히 따라잡으려 하다, 분주히 대책을 세우다",
+            "context": "popular destinations are scrambling to catch up"
+          },
+          {
+            "word": "ruffle a few feathers",
+            "meaning": "발끈하게 하다, 심기를 건드리다, 반발을 사다",
+            "context": "might ruffle a few feathers among travelers"
+          }
+        ]
+      },
+      {
+        "sentences": [
           "With the EU finally putting paid to years of speculation by locking in the EITAS spring 2027 rollout, major airlines are now scrambling to iron out any digital integration glitches before the rush.",
           "Meanwhile, Kyoto officials are taking the bull by the horns to manage tourist overflow by introducing a reservation-only system at the Arashiyama Bamboo Grove next month."
         ],
@@ -22535,6 +22626,38 @@
       }
     ],
     "스포츠 및 취미 (Sports & Hobbies)": [
+      {
+        "sentences": [
+          "As ski mountaineering makes its historic debut as a full medal event for the 2030 Winter Games, athletes are going the extra mile in their conditioning to hit the ground running.",
+          "Meanwhile, Team Liquid's flawless 3-0 sweep against G2 Esports proved they are firing on all cylinders when it counts the most."
+        ],
+        "sentenceTranslations": [
+          "스키 등산이 2030 동계 올림픽 정식 종목으로 역사적인 데뷔를 함에 따라, 선수들은 완벽한 출발을 위해 체력 단련에 남다른 노력을 기울이고 있다.",
+          "한편, 팀 리퀴드가 G2 e스포츠를 상대로 거둔 완벽한 3대 0 승리는 그들이 가장 중요한 순간에 모든 역량을 최고조로 발휘하고 있음을 증명했다."
+        ],
+        "translationHighlights": [
+          "남다른 노력을 기울이고 있다",
+          "완벽한 출발",
+          "모든 역량을 최고조로 발휘하고 있다"
+        ],
+        "newWords": [
+          {
+            "word": "go the extra mile",
+            "meaning": "남보다 훨씬 더 노력하다, 온 힘을 다하다",
+            "context": "athletes are going the extra mile in their conditioning"
+          },
+          {
+            "word": "hit the ground running",
+            "meaning": "거침없이 바로 시작하다, 순조롭게 출발하다",
+            "context": "to hit the ground running"
+          },
+          {
+            "word": "fire on all cylinders",
+            "meaning": "모든 역량을 최대한 발휘하다, 전력을 다해 원활히 돌아가다",
+            "context": "they are firing on all cylinders"
+          }
+        ]
+      },
       {
         "sentences": [
           "As the Counter-Strike 2 World Championships in Riyadh pull out all the stops for this weekend's pivotal Group Stage matches, viewership has already shattered expectations.",
