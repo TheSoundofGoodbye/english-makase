@@ -3,6 +3,33 @@
     "일상 (Daily Life)": [
       {
         "sentences": [
+          "To cut through the digital noise and combat burnout, companies are pulling the plug on endless meetings by designating mandatory no-meeting Wednesdays.",
+          "While juggling persistent cost-of-living pressures, young professionals are leaning on AI-driven micro-budgeting apps to keep their heads above water."
+        ],
+        "sentenceTranslations": [
+          "디지털 피로를 해소하고 번아웃에 대처하기 위해, 기업들은 의무적인 '회의 없는 수요일'을 지정함으로써 끝없는 회의를 중단하고 있습니다.",
+          "지속되는 생활비 압박 속에서도, 젊은 직장인들은 AI 기반의 소액 예산 관리 앱에 의존하며 겨우겨우 생계를 꾸려나하고 있습니다."
+        ],
+        "translationHighlights": [
+          "디지털 피로를 해소하고",
+          "끝없는 회의를 중단하고",
+          "겨우겨우 생계를 꾸려나하고 있습니다"
+        ],
+        "newWords": [
+          {
+            "word": "pull the plug on",
+            "meaning": "~를 중단하다, 끝내다",
+            "context": "companies are pulling the plug on endless meetings"
+          },
+          {
+            "word": "keep one's head above water",
+            "meaning": "(경제적 어려움 등에서) 겨우 버텨내다, 간신히 빚을 면하다",
+            "context": "to keep their heads above water"
+          }
+        ]
+      },
+      {
+        "sentences": [
           "As urban centers pioneer wellness credits to offset soaring healthcare costs, companies are jumping on the bandwagon and rolling out four-day workweek options.",
           "Rather than treating employee burnout after the fact, forward-thinking employers are nipping it in the bud by shifting focus toward daily lifestyle maintenance."
         ],
@@ -7467,6 +7494,39 @@
       }
     ],
     "비즈니스 (Business)": [
+      {
+        "sentences": [
+          "As global markets adopted a wait-and-see attitude following the ECB's surprise inflation signal, venture capitalists decided to test the waters with a massive $450 million fund for quantum-AI startups.",
+          "Led by pioneers who refuse to rest on their laurels, the London tech hub is positioning itself right at the cutting edge of enterprise strategy."
+        ],
+        "sentenceTranslations": [
+          "ECB의 뜻밖의 인플레이션 신호에 따라 글로벌 시장이 관망세를 보이는 가운데, 벤처 캐피털리스트들은 4억 5천만 달러라는 거대 펀드를 통해 양자-AI 스타트업 시장의 분위기를 살피기로 결정했습니다.",
+          "안주하지 않고 끊임없이 도전하는 개척자들이 이끄는 런던 테크 허브는 기업 전략의 최전선에 스스로를 위치시키고 있습니다."
+        ],
+        "translationHighlights": [
+          "관망세를 보이는",
+          "분위기를 살피기로 결정했습니다",
+          "안주하지 않고",
+          "최전선에 위치시키고 있습니다"
+        ],
+        "newWords": [
+          {
+            "word": "wait-and-see attitude",
+            "meaning": "관망세, 상황을 지켜보는 태도",
+            "context": "As global markets adopted a wait-and-see attitude..."
+          },
+          {
+            "word": "test the waters",
+            "meaning": "분위기를 살피다, 간을 보다, 시험 삼아 해보다",
+            "context": "...venture capitalists decided to test the waters with a massive..."
+          },
+          {
+            "word": "rest on one's laurels",
+            "meaning": "안주하다, 현재의 영예에 만족하다",
+            "context": "Led by pioneers who refuse to rest on their laurels..."
+          }
+        ]
+      },
       {
         "sentences": [
           "As European markets traded cautiously amid rate cut signals, CoreWeave doubled down on its APAC ambitions by greenlighting a massive $2.3 billion Tokyo expansion.",
@@ -15167,6 +15227,33 @@
     "여행 (Travel)": [
       {
         "sentences": [
+          "To beat the crowds swarming popular hotspots like Kyoto, smart travelers are taking the road less traveled to explore hidden gems in Tohoku.",
+          "With European carriers riding a wave of early bookings for 2027, the travel industry is gearing up for another blockbuster year."
+        ],
+        "sentenceTranslations": [
+          "교토 같은 인기 명소에 몰리는 인파를 피해, 현명한 여행객들은 덜 알려진 도호쿠의 숨은 명소를 탐방하기 위해 인적이 드문 길을 택하고 있습니다.",
+          "유럽 항공사들이 2027년 조기 예약의 호황을 누리면서, 여행 업계는 또 한 번의 대박 해를 맞이할 준비를 하고 있습니다."
+        ],
+        "translationHighlights": [
+          "인파를 피해",
+          "인적이 드문 길을 택하다",
+          "호황을 누리다"
+        ],
+        "newWords": [
+          {
+            "word": "take the road less traveled",
+            "meaning": "남들이 잘 가지 않는 길을 가다, 인적이 드문 곳을 탐방하다",
+            "context": "smart travelers are taking the road less traveled"
+          },
+          {
+            "word": "ride a wave of",
+            "meaning": "기세를 타다, 호황을 누리다",
+            "context": "European carriers riding a wave of early bookings"
+          }
+        ]
+      },
+      {
+        "sentences": [
           "As global passenger traffic has officially gone through the roof, popular destinations are scrambling to catch up with the surge.",
           "Implementing a dynamic pricing model at historic temples might ruffle a few feathers among travelers, but it's a necessary step to protect local heritage."
         ],
@@ -22626,6 +22713,33 @@
       }
     ],
     "스포츠 및 취미 (Sports & Hobbies)": [
+      {
+        "sentences": [
+          "After months of grueling scrims and near misses, Team Liquid's late-game shotcalling finally clicked during the global invitational, allowing them to turn the tables on T1.",
+          "Capitalizing on this momentum, outdoor retailers are hoping the early winter storm on Mount Hood will give their backcountry skiing gear sales a much-needed shot in the arm."
+        ],
+        "sentenceTranslations": [
+          "수개월간의 혹독한 연습 경기와 아쉬운 실패 끝에, 팀 리퀴드의 후반 오더링이 마침내 글로벌 인비테이셔널에서 맞아떨어지며 T1을 상대로 판세를 뒤집을 수 있었습니다.",
+          "이러한 기세를 몰아, 아웃도어 유통업체들은 마운트 후드의 이른 겨울 폭설이 백컨트리 스키 장비 판매에 큰 활력을 불어넣어 주기를 기대하고 있습니다."
+        ],
+        "translationHighlights": [
+          "판세를 뒤집다",
+          "기세를 몰아",
+          "큰 활력을 불어넣다"
+        ],
+        "newWords": [
+          {
+            "word": "turn the tables",
+            "meaning": "판세를 뒤집다, 역전하다",
+            "context": "allowing them to turn the tables on T1"
+          },
+          {
+            "word": "a shot in the arm",
+            "meaning": "활력소, 기운을 북돋워 주는 것",
+            "context": "give their backcountry skiing gear sales a much-needed shot in the arm"
+          }
+        ]
+      },
       {
         "sentences": [
           "As ski mountaineering makes its historic debut as a full medal event for the 2030 Winter Games, athletes are going the extra mile in their conditioning to hit the ground running.",
