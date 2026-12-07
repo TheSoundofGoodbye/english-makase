@@ -3,6 +3,38 @@
     "일상 (Daily Life)": [
       {
         "sentences": [
+          "To escape the relentless grind of remote work burnout, many urban professionals have drawn a hard line in the sand by disabling work notifications after 7 PM.",
+          "By carving out some much-needed cognitive whitespace, this growing soft-life movement allows exhausted workers to finally step off the treadmill and reclaim their peace of mind."
+        ],
+        "sentenceTranslations": [
+          "재택근무 번아웃의 끊임없는 고달픔에서 벗어나기 위해, 많은 도시 직장인들은 오후 7시 이후 업무 알림을 끄며 확실한 선을 긋고 있습니다.",
+          "이러한 '소프트 라이프' 운동은 절실히 필요한 생각할 여백을 확보함으로써, 지친 직장인들이 마침내 쳇바퀴 같은 삶에서 벗어나 마음의 평화를 되찾을 수 있게 해줍니다."
+        ],
+        "translationHighlights": [
+          "확실한 선을 긋고",
+          "생각할 여백",
+          "쳇바퀴 같은 삶에서 벗어나"
+        ],
+        "newWords": [
+          {
+            "word": "draw a hard line in the sand",
+            "meaning": "확실한 선을 긋다, 더 이상 양보할 수 없는 한계를 정하다",
+            "context": "drawn a hard line in the sand"
+          },
+          {
+            "word": "cognitive whitespace",
+            "meaning": "생각할 여백, 머리를 비우고 쉴 수 있는 인지적 공간",
+            "context": "carving out some much-needed cognitive whitespace"
+          },
+          {
+            "word": "step off the treadmill",
+            "meaning": "끝없는 경쟁이나 바쁘기만 한 일상(쳇바퀴)에서 벗어나다",
+            "context": "step off the treadmill"
+          }
+        ]
+      },
+      {
+        "sentences": [
           "To cut through the digital noise and combat burnout, companies are pulling the plug on endless meetings by designating mandatory no-meeting Wednesdays.",
           "While juggling persistent cost-of-living pressures, young professionals are leaning on AI-driven micro-budgeting apps to keep their heads above water."
         ],
@@ -7494,6 +7526,38 @@
       }
     ],
     "비즈니스 (Business)": [
+      {
+        "sentences": [
+          "As Frankfurt dropped unexpected inflation figures, global markets found themselves walking a tightrope right out of the gate.",
+          "Capitalizing on this shift, Siemens and Anthropic are joining forces to steal a march on competitors by embedding industrial AI deep into the supply chain."
+        ],
+        "sentenceTranslations": [
+          "프랑크푸르트에서 예상치 못한 인플레이션 수치가 발표되면서, 글로벌 시장은 장 초반부터 살얼음판을 걷는 듯한 신중한 행보를 보였습니다.",
+          "이러한 변화를 활용하여, 시멘스와 앤스로픽은 산업용 AI를 공급망 심장부에 이식함으로써 경쟁사들보다 한발 앞서 나가기 위해 손을 잡았습니다."
+        ],
+        "translationHighlights": [
+          "살얼음판을 걷는",
+          "장 초반부터",
+          "한발 앞서 나가기 위해"
+        ],
+        "newWords": [
+          {
+            "word": "walk a tightrope",
+            "meaning": "살얼음판을 걷다, 아슬아슬한 상황에 처하다",
+            "context": "global markets found themselves walking a tightrope"
+          },
+          {
+            "word": "right out of the gate",
+            "meaning": "시작하자마자, 장 초반부터",
+            "context": "right out of the gate"
+          },
+          {
+            "word": "steal a march on",
+            "meaning": "~보다 한발 앞서다, 선수 치다",
+            "context": "to steal a march on competitors"
+          }
+        ]
+      },
       {
         "sentences": [
           "As global markets adopted a wait-and-see attitude following the ECB's surprise inflation signal, venture capitalists decided to test the waters with a massive $450 million fund for quantum-AI startups.",
@@ -15227,6 +15291,39 @@
     "여행 (Travel)": [
       {
         "sentences": [
+          "To beat the crowds flocking to the main sights, Kyoto is rolling out a reservation-only transit pass to steer travelers off the beaten path.",
+          "Rather than slamming the brakes on tourism, local officials are trying to spread the wealth to quieter neighborhoods sustainably."
+        ],
+        "sentenceTranslations": [
+          "주요 명소로 몰려드는 인파를 피하기 위해, 교토시는 여행객들을 잘 알려지지 않은 명소로 유도하기 위한 예약제 교통권을 도입하고 있습니다.",
+          "관광 산업에 급브레이크를 밟기보다는, 지역 관리들이 지속 가능한 방식으로 더 조용한 동네들로 경제적 혜택을 골고루 나누려 하고 있습니다."
+        ],
+        "translationHighlights": [
+          "인파를 피하기 위해",
+          "잘 알려지지 않은 명소",
+          "급브레이크를 밟기보다는",
+          "혜택을 골고루 나누려 하고"
+        ],
+        "newWords": [
+          {
+            "word": "beat the crowds",
+            "meaning": "사람이 몰리는 것을 피하다, 붐비기 전에 가다",
+            "context": "To beat the crowds flocking to the main sights"
+          },
+          {
+            "word": "off the beaten path",
+            "meaning": "잘 알려지지 않은 곳에, 인적이 드문 곳으로",
+            "context": "to steer travelers off the beaten path"
+          },
+          {
+            "word": "slam the brakes on",
+            "meaning": "급제동을 걸다, 급격히 억제하다",
+            "context": "Rather than slamming the brakes on tourism"
+          }
+        ]
+      },
+      {
+        "sentences": [
           "To beat the crowds swarming popular hotspots like Kyoto, smart travelers are taking the road less traveled to explore hidden gems in Tohoku.",
           "With European carriers riding a wave of early bookings for 2027, the travel industry is gearing up for another blockbuster year."
         ],
@@ -22713,6 +22810,38 @@
       }
     ],
     "스포츠 및 취미 (Sports & Hobbies)": [
+      {
+        "sentences": [
+          "Team Liquid completely pulled the rug out from under T1 with a stunning 3-1 upset at the LoL finals in Seoul, sending shockwaves through the global esports community.",
+          "Capitalizing on that historic momentum, Coco Gauff has decided to pull out all the stops by teaming up with Brad Gilbert to dominate the 2027 WTA tour."
+        ],
+        "sentenceTranslations": [
+          "팀 리퀴드는 서울에서 열린 롤 결승전에서 T1을 상대로 3대 1의 놀라운 이변을 연출하며 그들의 발밑을 완전히 무너뜨렸고, 전 세계 이스포츠계에 큰 충격을 던졌습니다.",
+          "그 역사적인 기세를 이어받아, 코코 가우프는 2027년 WTA 투어를 제패하기 위해 브래드 길버트와 손을 잡고 가용할 수 있는 모든 수단을 총동원하기로 결정했습니다."
+        ],
+        "translationHighlights": [
+          "발밑을 완전히 무너뜨리다",
+          "이변을 연출하다",
+          "모든 수단을 총동원하다"
+        ],
+        "newWords": [
+          {
+            "word": "pull the rug out from under",
+            "meaning": "~의 발밑을 빼앗다, 갑자기 지원을 철회하거나 곤경에 빠뜨리다",
+            "context": "Team Liquid completely pulled the rug out from under T1"
+          },
+          {
+            "word": "send shockwaves through",
+            "meaning": "~에 큰 충격을 주다, 파장을 일으키다",
+            "context": "sending shockwaves through the global esports community"
+          },
+          {
+            "word": "pull out all the stops",
+            "meaning": "모든 수단을 동원하다, 최선을 다하다",
+            "context": "Coco Gauff has decided to pull out all the stops"
+          }
+        ]
+      },
       {
         "sentences": [
           "After months of grueling scrims and near misses, Team Liquid's late-game shotcalling finally clicked during the global invitational, allowing them to turn the tables on T1.",
