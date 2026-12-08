@@ -3,6 +3,38 @@
     "일상 (Daily Life)": [
       {
         "sentences": [
+          "To stop work bleeding into their personal lives by 7 PM, many remote employees are letting AI assistants draw a line in the sand.",
+          "Meanwhile, content creators are jumping on the bandwagon of fleeing noisy cities for quiet suburban homes with built-in podcasting nooks."
+        ],
+        "sentenceTranslations": [
+          "저녁 7시가 되면 일과 개인 삶이 뒤섞이는 것을 막기 위해, 많은 재택근무자들이 AI 비서를 통해 확실한 선을 긋고 있습니다.",
+          "한편, 콘텐츠 크리에이터들도 조용한 교외의 팟캐스팅 공간이 딸린 주택으로 이사하는 대열에 합류하고 있습니다."
+        ],
+        "translationHighlights": [
+          "일과 개인 삶이 뒤섞이는 것",
+          "확실한 선을 긋고 있습니다",
+          "대열에 합류하고 있습니다"
+        ],
+        "newWords": [
+          {
+            "word": "bleed into",
+            "meaning": "(시간·영역 등이) 침범하다, 스며들다, 뒤섞이다",
+            "context": "stop work bleeding into their personal lives"
+          },
+          {
+            "word": "draw a line in the sand",
+            "meaning": "확실한 선을 긋다, 한계를 명확히 하다",
+            "context": "AI assistants draw a line in the sand"
+          },
+          {
+            "word": "jump on the bandwagon",
+            "meaning": "시류에 편승하다, 유행을 따르다, 대열에 합류하다",
+            "context": "content creators are jumping on the bandwagon"
+          }
+        ]
+      },
+      {
+        "sentences": [
           "To escape the relentless grind of remote work burnout, many urban professionals have drawn a hard line in the sand by disabling work notifications after 7 PM.",
           "By carving out some much-needed cognitive whitespace, this growing soft-life movement allows exhausted workers to finally step off the treadmill and reclaim their peace of mind."
         ],
@@ -7526,6 +7558,38 @@
       }
     ],
     "비즈니스 (Business)": [
+      {
+        "sentences": [
+          "As the Federal Reserve threw cold water on market expectations with delayed rate cuts, tech investors are bracing themselves for a bumpy ride.",
+          "Amid the regulatory scrutiny in Brussels, Anthropic managed to buck the trend by securing a massive $4 billion funding round."
+        ],
+        "sentenceTranslations": [
+          "연방준비제도가 금리 인하 연기 가능성으로 시장의 기대에 찬물을 끼얹으면서, 기술주 투자자들은 험난한 여정에 대비하고 있습니다.",
+          "브뤼셀의 규제 당국 감시 속에서도, 앤스로픽은 40억 달러 규모의 대규모 투자 유치에 성공하며 역행하는 흐름을 보여주었습니다."
+        ],
+        "translationHighlights": [
+          "찬물을 끼얹다",
+          "험난한 여정에 대비하다",
+          "역행하다"
+        ],
+        "newWords": [
+          {
+            "word": "throw cold water on",
+            "meaning": "~에 찬물을 끼얹다, 김을 빼다",
+            "context": "As the Federal Reserve threw cold water on market expectations"
+          },
+          {
+            "word": "brace oneself for a bumpy ride",
+            "meaning": "험난한 과정(변동성)에 대비하다",
+            "context": "tech investors are bracing themselves for a bumpy ride"
+          },
+          {
+            "word": "buck the trend",
+            "meaning": "일반적인 추세나 흐름을 거스르다[역행하다]",
+            "context": "Anthropic managed to buck the trend by securing"
+          }
+        ]
+      },
       {
         "sentences": [
           "As Frankfurt dropped unexpected inflation figures, global markets found themselves walking a tightrope right out of the gate.",
@@ -15291,6 +15355,38 @@
     "여행 (Travel)": [
       {
         "sentences": [
+          "With global passenger traffic bouncing back with a vengeance, major airlines are still caught in a tight spot regarding widebody aircraft deliveries.",
+          "Fortunately, Japan's new digital pre-clearance system is expected to hit the ground running and cut down grueling immigration lines."
+        ],
+        "sentenceTranslations": [
+          "전 세계 여객 수요가 엄청나게 급증하면서, 주요 항공사들은 광동체 항공기 인도 문제로 여전히 진퇴양난에 빠져 있습니다.",
+          "다행히도 일본의 새로운 디지털 사전 심사 시스템이 순조롭게 출발하여 지루하게 늘어선 입국 심사 줄을 대폭 줄여줄 것으로 기대됩니다."
+        ],
+        "translationHighlights": [
+          "여객 수요가 엄청나게 급증하면서",
+          "진퇴양난에 빠져 있습니다",
+          "순조롭게 출발하여"
+        ],
+        "newWords": [
+          {
+            "word": "with a vengeance",
+            "meaning": "맹렬하게, 엄청나게, 몹시",
+            "context": "global passenger traffic bouncing back with a vengeance"
+          },
+          {
+            "word": "caught in a tight spot",
+            "meaning": "곤경에 처하다, 진퇴양난에 빠지다",
+            "context": "major airlines are still caught in a tight spot"
+          },
+          {
+            "word": "hit the ground running",
+            "meaning": "거침없이 시작하다, 순조롭게 출발하다",
+            "context": "digital pre-clearance system is expected to hit the ground running"
+          }
+        ]
+      },
+      {
+        "sentences": [
           "To beat the crowds flocking to the main sights, Kyoto is rolling out a reservation-only transit pass to steer travelers off the beaten path.",
           "Rather than slamming the brakes on tourism, local officials are trying to spread the wealth to quieter neighborhoods sustainably."
         ],
@@ -22810,6 +22906,32 @@
       }
     ],
     "스포츠 및 취미 (Sports & Hobbies)": [
+      {
+        "sentences": [
+          "To appeal to younger demographics, the committee decided to pull out all the stops by introducing six brand-new ski mountaineering events for the 2030 Winter Games.",
+          "Facing relentless early-game pressure from T1, Team Liquid had to think on their feet during the draft phase to pull off a thrilling victory in Seoul."
+        ],
+        "sentenceTranslations": [
+          "젊은 세대의 관심을 끌기 위해 위원회는 2030 동계 올림픽에 6개의 완전히 새로운 스키 등산 종목을 도입함으로써 모든 수단을 동원하기로 결정했습니다.",
+          "T1의 끊임없는 초반 압박에 직면하여, 팀 리퀴드는 서울에서 감격적인 승리를 거두기 위해 밴픽(드래프트) 단계에서 즉각적으로 기지를 발휘해야 했습니다."
+        ],
+        "translationHighlights": [
+          "모든 수단을 동원하기로",
+          "기지를 발휘해야"
+        ],
+        "newWords": [
+          {
+            "word": "pull out all the stops",
+            "meaning": "모든 수단을 동원하다, 온 힘을 다하다",
+            "context": "pull out all the stops by introducing"
+          },
+          {
+            "word": "think on one's feet",
+            "meaning": "임기응변으로 즉각 대처하다, 재치 있게 생각하다",
+            "context": "had to think on their feet during"
+          }
+        ]
+      },
       {
         "sentences": [
           "Team Liquid completely pulled the rug out from under T1 with a stunning 3-1 upset at the LoL finals in Seoul, sending shockwaves through the global esports community.",
