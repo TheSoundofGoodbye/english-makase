@@ -3,6 +3,38 @@
     "일상 (Daily Life)": [
       {
         "sentences": [
+          "With subscription fatigue finally coming to a head, households are tightening their belts and cutting out dead weight like unused streaming apps.",
+          "Rather than nickel-and-diming every little expense, people are pulling the plug on multiple recurring services all at once."
+        ],
+        "sentenceTranslations": [
+          "구독 피로감이 마침내 극에 달하면서, 가구들은 허리띠를 졸라매고 사용하지 않는 스트리밍 앱 같은 쓸모없는 비용을 잘라내고 있습니다.",
+          "자질구레한 지출 하나하나에 일일이 쪼잔하게 구는 것 대신, 사람들은 여러 개의 정기 결제 서비스를 한 번에 단호하게 끊어버리고 있습니다."
+        ],
+        "translationHighlights": [
+          "극에 달하다",
+          "허리띠를 졸라매다",
+          "단호하게 끊어버리다"
+        ],
+        "newWords": [
+          {
+            "word": "come to a head",
+            "meaning": "위기나 정점에 달하다, 극에 달하다",
+            "context": "subscription fatigue finally coming to a head"
+          },
+          {
+            "word": "tighten one's belt",
+            "meaning": "허리띠를 졸라매다, 지출을 줄이다",
+            "context": "households are tightening their belts"
+          },
+          {
+            "word": "pull the plug",
+            "meaning": "중단하다, 끝내다, (지원을) 끊다",
+            "context": "people are pulling the plug on multiple recurring services"
+          }
+        ]
+      },
+      {
+        "sentences": [
           "To stop work bleeding into their personal lives by 7 PM, many remote employees are letting AI assistants draw a line in the sand.",
           "Meanwhile, content creators are jumping on the bandwagon of fleeing noisy cities for quiet suburban homes with built-in podcasting nooks."
         ],
@@ -7558,6 +7590,38 @@
       }
     ],
     "비즈니스 (Business)": [
+      {
+        "sentences": [
+          "As the European Central Bank threw the markets a curveball with a surprise rate cut, venture capital firms decided to double down on late-stage AI startups despite lingering regulatory hurdles.",
+          "Echoing Goldman Sachs' warning that investors are no longer rewarding pure growth, market participants are keeping their powder dry until crucial inflation data is released."
+        ],
+        "sentenceTranslations": [
+          "유럽중앙은행이 깜짝 금리 인하로 시장에 예기치 않은 일격을 가한 가운데, 벤처캐피털 회사들은 규제 장벽이 남아 있음에도 불구하고 후기 단계 AI 스타트업에 과감한 승부를 걸기로 했습니다.",
+          "투자자들이 이제 단순한 성장에 더 이상 보상하지 않는다는 골드만삭스의 경고에 발맞추어, 시장 참여자들은 중요한 인플레이션 데이터가 발표될 때까지 자금을 아끼며 관망하고 있습니다."
+        ],
+        "translationHighlights": [
+          "예기치 않은 일격을 가하다",
+          "과감한 승부를 걸다",
+          "자금을 아끼며 관망하다"
+        ],
+        "newWords": [
+          {
+            "word": "throw someone a curveball",
+            "meaning": "예기치 않은 상황을 만들다, 난처하게 하다",
+            "context": "threw the markets a curveball"
+          },
+          {
+            "word": "double down",
+            "meaning": "더욱 강화하다, 과감하게 밀고 나가다",
+            "context": "decided to double down on late-stage AI startups"
+          },
+          {
+            "word": "keep one's powder dry",
+            "meaning": "만반의 준비를 하다, 기회를 엿보며 자금을 아끼다",
+            "context": "market participants are keeping their powder dry"
+          }
+        ]
+      },
       {
         "sentences": [
           "As the Federal Reserve threw cold water on market expectations with delayed rate cuts, tech investors are bracing themselves for a bumpy ride.",
@@ -15355,6 +15419,38 @@
     "여행 (Travel)": [
       {
         "sentences": [
+          "To steer clear of the hustle and bustle in Tokyo and Kyoto, savvy remote professionals are setting their sights on rural Japan's new digital nomad network.",
+          "By trading crowded tourist hotspots for countryside immersion, travelers can truly soak up the local culture while giving a much-needed boost to regional economies."
+        ],
+        "sentenceTranslations": [
+          "도쿄와 교토의 번잡함을 피하기 위해, 영리한 원격 근무자들은 일본 지방의 새로운 디지털 노마드 네트워크로 눈을 돌리고 있습니다.",
+          "복잡한 관광 명소 대신 시골 지역에서의 현지 생활을 선택함으로써, 여행자들은 지역 경제에 큰 활력을 불어넣는 동시에 현지 문화를 진정으로 만끽할 수 있습니다."
+        ],
+        "translationHighlights": [
+          "번잡함을 피하기 위해",
+          "눈을 돌리고 있습니다",
+          "현지 문화를 진정으로 만끽할 수 있습니다"
+        ],
+        "newWords": [
+          {
+            "word": "steer clear of",
+            "meaning": "피하다, 멀리하다",
+            "context": "To steer clear of the hustle and bustle in Tokyo"
+          },
+          {
+            "word": "set one's sights on",
+            "meaning": "~을 목표로 삼다, ~에 눈을 돌리다",
+            "context": "savvy remote professionals are setting their sights on rural Japan"
+          },
+          {
+            "word": "soak up",
+            "meaning": "(분위기, 문화 등을) 흠뻑 즐기다, 흡수하다",
+            "context": "travelers can truly soak up the local culture"
+          }
+        ]
+      },
+      {
+        "sentences": [
           "With global passenger traffic bouncing back with a vengeance, major airlines are still caught in a tight spot regarding widebody aircraft deliveries.",
           "Fortunately, Japan's new digital pre-clearance system is expected to hit the ground running and cut down grueling immigration lines."
         ],
@@ -22906,6 +23002,39 @@
       }
     ],
     "스포츠 및 취미 (Sports & Hobbies)": [
+      {
+        "sentences": [
+          "As snowboarder Chloe Kim prepares to pull out all the stops with her new cab 1260 in Aspen, Riot Games is doubling down on London by bringing the LoL Worlds finals back to the iconic O2 Arena.",
+          "Following record-shattering viewership, the esports powerhouse is riding high and aiming to blow everyone away with an even more electrifying championship experience."
+        ],
+        "sentenceTranslations": [
+          "스노보더 클로이 킴이 아스펜에서 새로운  cab 1260 기술로 모든 수단을 총동원해 준비하는 동안, 라이엇 게임즈는 롤드컵 결승전을 상징적인 O2 아레나로 다시 불러들이며 런던에 전력을 다하고 있습니다.",
+          "역대 최고 시청자 수를 기록한 이후, 이 이스포츠 거물은 기세를 몰아 훨씬 더 짜릿한 챔피언십 경험으로 모두를 압도할 준비를 하고 있습니다."
+        ],
+        "translationHighlights": [
+          "모든 수단을 총동원해",
+          "전력을 다하다",
+          "기세를 몰다",
+          "모두를 압도하다"
+        ],
+        "newWords": [
+          {
+            "word": "pull out all the stops",
+            "meaning": "모든 수단을 동원하다, 온 힘을 쏟다",
+            "context": "prepares to pull out all the stops with her new cab 1260"
+          },
+          {
+            "word": "double down on",
+            "meaning": "~에 전력을 기울이다, 더 과감하게 밀어붙이다",
+            "context": "Riot Games is doubling down on London"
+          },
+          {
+            "word": "ride high",
+            "meaning": "승승장구하다, 기세가 등등하다",
+            "context": "the esports powerhouse is riding high"
+          }
+        ]
+      },
       {
         "sentences": [
           "To appeal to younger demographics, the committee decided to pull out all the stops by introducing six brand-new ski mountaineering events for the 2030 Winter Games.",
