@@ -3,6 +3,38 @@
     "일상 (Daily Life)": [
       {
         "sentences": [
+          "Sick and tired of working from my bed, I decided to pack it in and move to a mid-sized Midwestern city for a change of pace.",
+          "Now that my home office isn't staring me in the face all weekend, I'm finally bouncing back from chronic burnout."
+        ],
+        "sentenceTranslations": [
+          "침대에서 일하는 것에 진절머리가 나서, 저는 결국 일을 정리하고 분위기 전환을 위해 중서부의 중소도시로 이사를 가기로 결심했습니다.",
+          "이제 주말 내내 홈오피스가 눈앞에 아른거리지 않으니, 드디어 만성적인 번아웃에서 회복하고 있습니다."
+        ],
+        "translationHighlights": [
+          "진절머리가 나서",
+          "분위기 전환",
+          "만성적인 번아웃에서 회복하고 있습니다"
+        ],
+        "newWords": [
+          {
+            "word": "pack it in",
+            "meaning": "일을 그만두다, 정리하다",
+            "context": "I decided to pack it in and move"
+          },
+          {
+            "word": "staring (someone) in the face",
+            "meaning": "(문제나 상황이) 눈앞에 확 드러나 있다, 피할 수 없이 다가와 있다",
+            "context": "my home office isn't staring me in the face"
+          },
+          {
+            "word": "bounce back",
+            "meaning": "(병·실패·번아웃 등에서) 다시 회복하다, 다시 일어서다",
+            "context": "I'm finally bouncing back from chronic burnout"
+          }
+        ]
+      },
+      {
+        "sentences": [
           "With subscription fatigue finally coming to a head, households are tightening their belts and cutting out dead weight like unused streaming apps.",
           "Rather than nickel-and-diming every little expense, people are pulling the plug on multiple recurring services all at once."
         ],
@@ -7590,6 +7622,38 @@
       }
     ],
     "비즈니스 (Business)": [
+      {
+        "sentences": [
+          "As the Federal Reserve threw a wrench in the markets with its hawkish pivot, Wall Street traders found themselves running on fumes by midday.",
+          "Amid this fragmented global trade environment, Siemens and Anthropic are steering the ship toward autonomous manufacturing to weather the storm."
+        ],
+        "sentenceTranslations": [
+          "연방준비제도가 매파적 입장으로 선회하며 시장에 급제동을 걸자, 월스트리트 트레이더들은 정오가 되기도 전에 체력이 바닥난 상태에 직면했다.",
+          "이러한 분절된 글로벌 무역 환경 속에서 지멘스와 앤스로픽은 풍파를 이겨내기 위해 자율형 제조업을 향해 방향을 잡고 있다."
+        ],
+        "translationHighlights": [
+          "급제동을 걸자",
+          "체력이 바닥난 상태",
+          "풍파를 이겨내기 위해"
+        ],
+        "newWords": [
+          {
+            "word": "throw a wrench in",
+            "meaning": "계획 등에 차질을 빚게 하다, 방해하다",
+            "newWords": "As the Federal Reserve threw a wrench in the markets"
+          },
+          {
+            "word": "run on fumes",
+            "meaning": "간신히 버티다, 기력이 다하다",
+            "newWords": "traders found themselves running on fumes by midday"
+          },
+          {
+            "word": "weather the storm",
+            "meaning": "역경을 헤쳐 나가다, 위기를 넘기다",
+            "newWords": "to weather the storm"
+          }
+        ]
+      },
       {
         "sentences": [
           "As the European Central Bank threw the markets a curveball with a surprise rate cut, venture capital firms decided to double down on late-stage AI startups despite lingering regulatory hurdles.",
@@ -15419,6 +15483,38 @@
     "여행 (Travel)": [
       {
         "sentences": [
+          "With global passenger traffic surging this season, airlines are pulling out all the stops to accommodate the sudden boom in intra-Asian routes.",
+          "Travelers heading to Japan will soon sail through airport security thanks to a cutting-edge digital pre-clearance system designed to clear the bottleneck."
+        ],
+        "sentenceTranslations": [
+          "이번 시즌 글로벌 여객 교통량이 급증함에 따라, 항공사들은 아시아 역내 노선의 갑작스러운 호황을 수용하기 위해 총력을 기울이고 있습니다.",
+          "일본으로 향하는 여행객들은 병목 현상을 해소하도록 설계된 최첨단 디지털 사전 심사 시스템 덕분에 곧 공항 보안 검색을 손쉽게 통과하게 될 것입니다."
+        ],
+        "translationHighlights": [
+          "총력을 기울이다",
+          "손쉽게 통과하다",
+          "병목 현상을 해소하다"
+        ],
+        "newWords": [
+          {
+            "word": "pulling out all the stops",
+            "meaning": "모든 수단을 동원하다, 총력을 기울이다",
+            "context": "airlines are pulling out all the stops to accommodate"
+          },
+          {
+            "word": "sail through",
+            "meaning": "거침없이 통과하다, 술술 해내다",
+            "context": "Travelers heading to Japan will soon sail through airport security"
+          },
+          {
+            "word": "clear the bottleneck",
+            "meaning": "병목 현상을 해소하다, 정체를 풀다",
+            "context": "system designed to clear the bottleneck"
+          }
+        ]
+      },
+      {
+        "sentences": [
           "To steer clear of the hustle and bustle in Tokyo and Kyoto, savvy remote professionals are setting their sights on rural Japan's new digital nomad network.",
           "By trading crowded tourist hotspots for countryside immersion, travelers can truly soak up the local culture while giving a much-needed boost to regional economies."
         ],
@@ -23002,6 +23098,32 @@
       }
     ],
     "스포츠 및 취미 (Sports & Hobbies)": [
+      {
+        "sentences": [
+          "With the Milan-Cortina Winter Games looming, Mikaela Shiffrin is gearing up to pull out all the stops across all five alpine skiing disciplines.",
+          "Echoing this high-stakes competitive spirit, outdoor brands are striking while the iron is hot by launching climate-resilient gear for the backcountry."
+        ],
+        "sentenceTranslations": [
+          "밀라노-코르티나 동계 올림픽이 다가옴에 따라, 미카엘라 시프린은 5개 알파인 스키 전 종목에서 모든 수단을 총동원할 준비를 하고 있습니다.",
+          "이러한 긴장감 넘치는 경쟁 정신에 발맞춰, 아웃도어 브랜드들은 오지용 기후 적응형 장비를 출시하며 절호의 기회를 놓치지 않고 잡고 있습니다."
+        ],
+        "translationHighlights": [
+          "모든 수단을 총동원할",
+          "절호의 기회를 놓치지 않고 잡고 있습니다"
+        ],
+        "newWords": [
+          {
+            "word": "pull out all the stops",
+            "meaning": "모든 수단을 총동원하다, 최선을 다하다",
+            "context": "pull out all the stops across all five alpine skiing disciplines"
+          },
+          {
+            "word": "strike while the iron is hot",
+            "meaning": "기회를 놓치지 않다, 쇠는 달궈졌을 때 치다",
+            "context": "outdoor brands are striking while the iron is hot"
+          }
+        ]
+      },
       {
         "sentences": [
           "As snowboarder Chloe Kim prepares to pull out all the stops with her new cab 1260 in Aspen, Riot Games is doubling down on London by bringing the LoL Worlds finals back to the iconic O2 Arena.",
