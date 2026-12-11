@@ -3,6 +3,38 @@
     "일상 (Daily Life)": [
       {
         "sentences": [
+          "To shake off the relentless burnout of remote work, many professionals are drawing a hard line between their digital communication channels and domestic spaces.",
+          "At the same time, tech workers are voting with their feet by joining neighborhood analog clubs where smartphones must be checked at the door."
+        ],
+        "sentenceTranslations": [
+          "재택근무의 끝없는 번아웃을 떨쳐내기 위해, 많은 직장인들이 디지털 소통 채널과 가정 공간 사이에 확실한 선을 긋고 있습니다.",
+          "동시에, 테크 업계 종사자들은 스마트폰을 문 앞에 맡겨야 하는 동네 아날로그 클럽에 가입함으로써 적극적으로 의사를 표현하고 있습니다."
+        ],
+        "translationHighlights": [
+          "번아웃을 떨쳐내기 위해",
+          "확실한 선을 긋고 있습니다",
+          "적극적으로 의사를 표현하고 있습니다"
+        ],
+        "newWords": [
+          {
+            "word": "shake off",
+            "meaning": "떨쳐내다, 극복하다",
+            "context": "To shake off the relentless burnout of remote work"
+          },
+          {
+            "word": "draw a hard line",
+            "meaning": "확실한 선을 긋다, 엄격한 기준을 세우다",
+            "context": "drawing a hard line between their digital communication channels"
+          },
+          {
+            "word": "vote with one's feet",
+            "meaning": "발로 투표하다, 행동으로 불만이나 지지를 표시하다",
+            "context": "tech workers are voting with their feet by joining"
+          }
+        ]
+      },
+      {
+        "sentences": [
           "Sick and tired of working from my bed, I decided to pack it in and move to a mid-sized Midwestern city for a change of pace.",
           "Now that my home office isn't staring me in the face all weekend, I'm finally bouncing back from chronic burnout."
         ],
@@ -7622,6 +7654,38 @@
       }
     ],
     "비즈니스 (Business)": [
+      {
+        "sentences": [
+          "With the European Central Bank pulling the trigger on an unexpected rate cut, markets had to pivot on a dime to reprice risk.",
+          "Capitalizing on this sudden liquidity shift, Skild AI secured a massive funding round, stealing a march on competitors in the physical-world AI race."
+        ],
+        "sentenceTranslations": [
+          "유럽중앙은행이 전격적인 금리 인하를 단행함에 따라, 시장은 위험 가격을 재산정하기 위해 즉각적으로 방향을 선회해야 했습니다.",
+          "이러한 갑작스러운 유동성 변화를 활용하여, Skild AI는 대규모 투자 유치에 성공하며 물리적 세계 AI 경쟁에서 경쟁사들보다 한발 앞서 나갔습니다."
+        ],
+        "translationHighlights": [
+          "전격적인 금리 인하",
+          "즉각적으로 방향을 선회",
+          "한발 앞서 나가다"
+        ],
+        "newWords": [
+          {
+            "word": "pull the trigger",
+            "meaning": "중대한 결정이나 행동을 실행에 옮기다",
+            "context": "pull the trigger on an unexpected rate cut"
+          },
+          {
+            "word": "pivot on a dime",
+            "meaning": "순식간에 방향을 바꾸다, 급선회하다",
+            "context": "markets had to pivot on a dime"
+          },
+          {
+            "word": "steal a march on",
+            "meaning": "~보다 한발 앞서다, 선수 치다",
+            "context": "stealing a march on competitors"
+          }
+        ]
+      },
       {
         "sentences": [
           "As the Federal Reserve threw a wrench in the markets with its hawkish pivot, Wall Street traders found themselves running on fumes by midday.",
@@ -15483,6 +15547,33 @@
     "여행 (Travel)": [
       {
         "sentences": [
+          "Before booking your flight to Europe, you need to jump through a few bureaucratic hoops to secure the new ETIAS travel authorization.",
+          "Major airlines are already raising red flags about potential boarding gate bottlenecks during this digital transition."
+        ],
+        "sentenceTranslations": [
+          "유럽행 항공권을 예약하기 전에, 새로운 ETIAS 여행 허가서를 받기 위해 몇 가지 번거로운 행정 절차를 거쳐야 합니다.",
+          "대형 항공사들은 이번 디지털 전환 과정에서 탑승구 혼잡이 발생할 가능성에 대해 이미 경고를 보내고 있습니다."
+        ],
+        "translationHighlights": [
+          "번거로운 행정 절차를 거치다",
+          "경고를 보내다",
+          "탑승구 혼잡"
+        ],
+        "newWords": [
+          {
+            "word": "jump through a few bureaucratic hoops",
+            "meaning": "불필요하게 복잡하고 까다로운 행정 절차를 거치다",
+            "context": "you need to jump through a few bureaucratic hoops to secure"
+          },
+          {
+            "word": "raise red flags",
+            "meaning": "위험이나 문제점에 대해 경고를 하다",
+            "context": "Major airlines are already raising red flags about potential"
+          }
+        ]
+      },
+      {
+        "sentences": [
           "With global passenger traffic surging this season, airlines are pulling out all the stops to accommodate the sudden boom in intra-Asian routes.",
           "Travelers heading to Japan will soon sail through airport security thanks to a cutting-edge digital pre-clearance system designed to clear the bottleneck."
         ],
@@ -23098,6 +23189,39 @@
       }
     ],
     "스포츠 및 취미 (Sports & Hobbies)": [
+      {
+        "sentences": [
+          "As French downhill champion Cyprien Sarrazin set a blistering pace in training ahead of the Val d'Isère World Cup, he signaled to his rivals that he is gunning for gold on the grueling Face de Bellevarde course.",
+          "Meanwhile, as Stonemaier Games' latest legacy title flies off the shelves with over 50,000 global pre-orders, the tabletop gaming community is truly riding high this December."
+        ],
+        "sentenceTranslations": [
+          "프랑스의 활강 스키 챔피언시프리앙 사라쟁이 발디제르 월드컵을 앞둔 훈련에서 눈부신 속도를 기록하며, 험난한 파스 드 벨바르 코스에서 금메달을 단단히 노리고 있음을 라이벌들에게 알렸다.",
+          "한편, 스토니마이어 게임즈의 최신 레거시 게임이 전 세계적으로 5만 장 넘는 사전 예약과 함께 날개돋이듯 팔려나가면서, 보드게임 커뮤니티는 이번 12월에 그야말로 최고의 전성기를 누리고 있다."
+        ],
+        "translationHighlights": [
+          "눈부신 속도를 기록하며",
+          "금메달을 단단히 노리고 있음을",
+          "날개돋이듯 팔려나가면서",
+          "최고의 전성기를 누리고 있다"
+        ],
+        "newWords": [
+          {
+            "word": "gunning for",
+            "meaning": "~을 단단히 노리다, 쟁취하려 하다",
+            "context": "he is gunning for gold on the grueling Face de Bellevarde course"
+          },
+          {
+            "word": "fly off the shelves",
+            "meaning": "날개돋이듯 팔리다, 순식간에 매진되다",
+            "context": "Stonemaier Games' latest legacy title flies off the shelves"
+          },
+          {
+            "word": "ride high",
+            "meaning": "기세가 등등하다, 최고의 전성기를 누리다",
+            "context": "the tabletop gaming community is truly riding high"
+          }
+        ]
+      },
       {
         "sentences": [
           "With the Milan-Cortina Winter Games looming, Mikaela Shiffrin is gearing up to pull out all the stops across all five alpine skiing disciplines.",
