@@ -3,6 +3,38 @@
     "일상 (Daily Life)": [
       {
         "sentences": [
+          "To cope with relentless remote work burnout, professionals are biting the bullet and booking digital detox retreats where going off the grid is seen as the ultimate luxury.",
+          "At the same time, people are trying to tighten their purse strings against mindless micro-purchases on delivery apps by adopting strict algorithmic budgeting tools."
+        ],
+        "sentenceTranslations": [
+          "끊임없는 원격 근무 번아웃에 대처하기 위해 직장인들은 눈 질 질 감고 결단을 내려 디지털 디톡스 휴양지를 예약하고 있으며, 여기서 완전히 연락을 끊는 것은 최고의 사치로 여겨집니다.",
+          "동시에 사람들은 엄격한 알고리즘 예산 책정 도구를 도입하여 배달 앱에서의 생각 없는 소액 지출에 맞서 지갑을 굳게 닫으려 노력하고 있습니다."
+        ],
+        "translationHighlights": [
+          "눈 질끈 감고 결단을 내려",
+          "완전히 연락을 끊는 것",
+          "지갑을 굳게 닫으려 노력하고 있습니다"
+        ],
+        "newWords": [
+          {
+            "word": "bite the bullet",
+            "meaning": "꺼려지거나 힘든 일을 꾹 참 고 하다[결단을 내리다]",
+            "context": "professionals are biting the bullet and booking digital detox retreats"
+          },
+          {
+            "word": "off the grid",
+            "meaning": "세상과 연락을 끊고, 전기도 쓰지 않는 독립된 삶을 사는",
+            "context": "where going off the grid is seen as the ultimate luxury"
+          },
+          {
+            "word": "tighten one's purse strings",
+            "meaning": "지출을 줄이다, 예산을 꽉 조이다",
+            "context": "people are trying to tighten their purse strings against mindless micro-purchases"
+          }
+        ]
+      },
+      {
+        "sentences": [
           "To shake off the relentless burnout of remote work, many professionals are drawing a hard line between their digital communication channels and domestic spaces.",
           "At the same time, tech workers are voting with their feet by joining neighborhood analog clubs where smartphones must be checked at the door."
         ],
@@ -7654,6 +7686,39 @@
       }
     ],
     "비즈니스 (Business)": [
+      {
+        "sentences": [
+          "As the Federal Reserve threw a wrench in market expectations by holding rates steady, venture capitalists began doubling down on autonomous agent infrastructure.",
+          "Investors are steering clear of legacy SaaS as capital flees the sector, fundamentally changing the game for tech startups."
+        ],
+        "sentenceTranslations": [
+          "연방준비제도가 금리를 동결함으로써 시장의 기대에 찬물을 끼얹자, 벤처 캐피털리스트들은 자율 에이전트 인프라에 투자를 대폭 확대하기 시작했습니다.",
+          "투자자들은 자금이 해당 부문에서 이탈함에 따라 구형 SaaS를 멀리하고 있으며, 이는 테크 스타트업들의 판도를 근본적으로 바꾸고 있습니다."
+        ],
+        "translationHighlights": [
+          "찬물을 끼얹자",
+          "투자를 대폭 확대하기 시작했습니다",
+          "멀리하고 있으며",
+          "판도를 근본적으로 바꾸고 있습니다"
+        ],
+        "newWords": [
+          {
+            "word": "throw a wrench in",
+            "meaning": "계획 등에 차질을 빚게 하다, 찬물을 끼얹다",
+            "context": "threw a wrench in market expectations"
+          },
+          {
+            "word": "double down on",
+            "meaning": "~에 투자를 대폭 강화하다, 집중하다",
+            "context": "doubling down on autonomous agent infrastructure"
+          },
+          {
+            "word": "steer clear of",
+            "meaning": "~을 멀리하다, 피하다",
+            "context": "steering clear of legacy SaaS"
+          }
+        ]
+      },
       {
         "sentences": [
           "With the European Central Bank pulling the trigger on an unexpected rate cut, markets had to pivot on a dime to reprice risk.",
@@ -15547,6 +15612,33 @@
     "여행 (Travel)": [
       {
         "sentences": [
+          "As Kyoto rolls out neighborhood-level booking apps to curb overtourism, striking the right balance between preserving local residents' peace and welcoming global travelers is a tough balancing act.",
+          "Meanwhile, with a 14% surge in premium-economy bookings, airlines are riding the wave of expanding visa-free agreements to capture the booming market in Southeast Asia."
+        ],
+        "sentenceTranslations": [
+          "교토시가 오버투어리즘을 억제하기 위해 지역별 예약 앱을 도입함에 따라, 지역 주민들의 평온을 지키는 것과 전 세계 여행객을 환영하는 것 사이에서 적절한 균형을 찾는 것은 어려운 줄타기입니다.",
+          "한편, 프리미엄 이코노미 예약이 14% 급증함 동반하여, 항공사들은 동남아시아의 호황을 누리는 시장을 선점하기 위해 확대되는 무비자 협정의 호조를 타고 있습니다."
+        ],
+        "translationHighlights": [
+          "어려운 줄타기",
+          "호조를 타고 있다",
+          "오버투어리즘을 억제하기 위해"
+        ],
+        "newWords": [
+          {
+            "word": "a tough balancing act",
+            "meaning": "까다로운 균형 맞추기, 양립하기 어려운 두 가지 사이에서 조화를 이루는 일",
+            "context": "is a tough balancing act"
+          },
+          {
+            "word": "ride the wave",
+            "meaning": "시대의 흐름이나 호황을 타다, 순풍에 돛을 달다",
+            "context": "airlines are riding the wave of expanding"
+          }
+        ]
+      },
+      {
+        "sentences": [
           "Before booking your flight to Europe, you need to jump through a few bureaucratic hoops to secure the new ETIAS travel authorization.",
           "Major airlines are already raising red flags about potential boarding gate bottlenecks during this digital transition."
         ],
@@ -23189,6 +23281,38 @@
       }
     ],
     "스포츠 및 취미 (Sports & Hobbies)": [
+      {
+        "sentences": [
+          "Team Liquid brought their A-game to Berlin today, wiping the floor with G2 Esports in a decisive 3-1 victory at the League of Legends Winter Championship.",
+          "Meanwhile, winter sports enthusiasts are stepping up to the plate, with backcountry permit applications for Rocky Mountain National Park skyrocketing by 45%."
+        ],
+        "sentenceTranslations": [
+          "팀 리퀴드가 오늘 베를린에서 열린 리그 오브 레전드 윈터 챔피언십에서 G2 e스포츠를 상대로 3대 1의 압도적인 승리를 거두며 실력을 십분 발휘했습니다.",
+          "한편, 겨울 스포츠 애호가들이 적극적으로 나서면서 로키산맥 국립공원의 오지 백컨트리 입산 허가 신청 건수가 무려 45%나 급증했습니다."
+        ],
+        "translationHighlights": [
+          "실력을 십분 발휘하며",
+          "압도적인 승리를 거두며",
+          "적극적으로 나서면서"
+        ],
+        "newWords": [
+          {
+            "word": "bring one's A-game",
+            "meaning": "최상의 실력을 발휘하다, 전력을 다하다",
+            "context": "Team Liquid brought their A-game to Berlin today"
+          },
+          {
+            "word": "wipe the floor with",
+            "meaning": "(상대를) 완전히 박살내다, 압도적으로 이기다",
+            "context": "wiping the floor with G2 Esports"
+          },
+          {
+            "word": "step up to the plate",
+            "meaning": "책임을 지고 나서다, 적극적으로 행동하다",
+            "context": "winter sports enthusiasts are stepping up to the plate"
+          }
+        ]
+      },
       {
         "sentences": [
           "As French downhill champion Cyprien Sarrazin set a blistering pace in training ahead of the Val d'Isère World Cup, he signaled to his rivals that he is gunning for gold on the grueling Face de Bellevarde course.",
