@@ -3,6 +3,39 @@
     "일상 (Daily Life)": [
       {
         "sentences": [
+          "To drown out the relentless algorithmic hum of remote work, a growing wave of Gen Z professionals in London are pulling the plug every Friday evening.",
+          "By carving out device-free sanctuaries in partnership with the British Library, they are finally managing to keep techno-stress at bay."
+        ],
+        "sentenceTranslations": [
+          "재택근무의 끊이지 않는 알고리즘의 소음을 잠재우기 위해, 런던의 Z세대 직장인들 사이에서 매주 금요일 저녁마다 완전히 디지털 기기의 전원을 꺼버리는 추세가 확산되고 있습니다.",
+          "대영도서관과의 협력을 통해 전자기기 없는 안식처를 따로 마련함으로써, 그들은 마침내 테크노 스트레스를 성공적으로 막아내고 있습니다."
+        ],
+        "translationHighlights": [
+          "알고리즘의 소음",
+          "전원을 완전히 끄다",
+          "안식처를 따로 마련하다",
+          "스트레스를 막아내다"
+        ],
+        "newWords": [
+          {
+            "word": "pull the plug",
+            "meaning": "전원을 완전히 끄다, 중단하다, 손을 떼다",
+            "context": "are pulling the plug every Friday evening"
+          },
+          {
+            "word": "carve out",
+            "meaning": "(시간·공간 등을) 따로 마련하다[개척하다]",
+            "context": "By carving out device-free sanctuaries"
+          },
+          {
+            "word": "at bay",
+            "meaning": "(위험·문제가 다가오지 못하도록) 막아[저지해] 둔",
+            "context": "keep techno-stress at bay"
+          }
+        ]
+      },
+      {
+        "sentences": [
           "To cope with relentless remote work burnout, professionals are biting the bullet and booking digital detox retreats where going off the grid is seen as the ultimate luxury.",
           "At the same time, people are trying to tighten their purse strings against mindless micro-purchases on delivery apps by adopting strict algorithmic budgeting tools."
         ],
@@ -7686,6 +7719,38 @@
       }
     ],
     "비즈니스 (Business)": [
+      {
+        "sentences": [
+          "As the Federal Reserve signaled a potential rate stabilization, the markets gave the green light, setting the stage for a crucial inflation print.",
+          "Anthropic and Siemens are joining forces to steal a march on OpenAI by deploying autonomous industrial agents across European manufacturing hubs."
+        ],
+        "sentenceTranslations": [
+          "연방준비제도가 금리 안정화 가능성을 시사함에 따라 시장은 청신호를 켰고, 중대한 물가 지표 발표를 위한 무대를 마련했습니다.",
+          "앤스로픽과 지멘스는 유럽 전역의 제조 거점에 자율형 산업용 에이전트를 배치함으로써 오픈AI보다 한발 앞서 나가기 위해 손을 잡고 있습니다."
+        ],
+        "translationHighlights": [
+          "청신호를 켰고",
+          "무대를 마련했습니다",
+          "한발 앞서 나가기 위해"
+        ],
+        "newWords": [
+          {
+            "word": "give the green light",
+            "meaning": "청신호를 켜다, 승인하다, 진행을 허락하다",
+            "context": "the markets gave the green light"
+          },
+          {
+            "word": "set the stage for",
+            "meaning": "~의 발판을 마련하다, 무대를 마련하다",
+            "context": "setting the stage for a crucial inflation print"
+          },
+          {
+            "word": "steal a march on",
+            "meaning": "~보다 한발 앞서다, 선수 치다",
+            "context": "to steal a march on OpenAI"
+          }
+        ]
+      },
       {
         "sentences": [
           "As the Federal Reserve threw a wrench in market expectations by holding rates steady, venture capitalists began doubling down on autonomous agent infrastructure.",
@@ -15612,6 +15677,33 @@
     "여행 (Travel)": [
       {
         "sentences": [
+          "As the weak yen continues to drive a massive influx of sightseers, Kyoto is caught between a rock and a hard place regarding overtourism.",
+          "City officials are desperately trying to rein in the congestion by banning private tour buses from the historic Gion district."
+        ],
+        "sentenceTranslations": [
+          "약세인 엔화가 대규모 관광객 유입을 계속해서 이끄는 가운데, 교토시는 오버투어یسم 문제와 관련하여 진퇴양난에 빠져 있습니다.",
+          "시 당국은 역사적인 기온 지구에서의 사설 관광버스 운행을 금지함으로써 극심한 혼잡을 통제하려고 필사적으로 노력하고 있습니다."
+        ],
+        "translationHighlights": [
+          "진퇴양난에 빠져 있다",
+          "대규모 관광객 유입",
+          "혼잡을 통제하다"
+        ],
+        "newWords": [
+          {
+            "word": "caught between a rock and a hard place",
+            "meaning": "진퇴양난에 빠진, 이러지도 저러지도 못하는",
+            "context": "Kyoto is caught between a rock and a hard place regarding overtourism."
+          },
+          {
+            "word": "rein in",
+            "meaning": "~을 통제하다, 억제하다",
+            "context": "City officials are desperately trying to rein in the congestion"
+          }
+        ]
+      },
+      {
+        "sentences": [
           "As Kyoto rolls out neighborhood-level booking apps to curb overtourism, striking the right balance between preserving local residents' peace and welcoming global travelers is a tough balancing act.",
           "Meanwhile, with a 14% surge in premium-economy bookings, airlines are riding the wave of expanding visa-free agreements to capture the booming market in Southeast Asia."
         ],
@@ -23281,6 +23373,33 @@
       }
     ],
     "스포츠 및 취미 (Sports & Hobbies)": [
+      {
+        "sentences": [
+          "Trailing early in the series, T1 pulled out all the stops to orchestrate a brilliant comeback strategy and clinch their historic sixth world title.",
+          "Capitalizing on the sudden blizzard, outdoor enthusiasts in the Pacific Northwest have gone gangbusters buying up backcountry skiing gear."
+        ],
+        "sentenceTranslations": [
+          "시리즈 초반에 뒤처져 있던 T1은 기사회생의 전략을 짜내기 위해 모든 수단을 동원했고, 결국 역사적인 여섯 번째 월드 챔피언 타이틀을 거머쥐었습니다.",
+          "갑작스러운 폭설을 틈타 태평양 북서부 지역의 아웃도어 동호인들이 백컨트리 스키 장비를 폭발적으로 사들이고 있습니다."
+        ],
+        "translationHighlights": [
+          "모든 수단을 동원하다",
+          "역사적인 월드 챔피언 타이틀을 거머쥐다",
+          "폭발적으로 사들이고 있다"
+        ],
+        "newWords": [
+          {
+            "word": "pull out all the stops",
+            "meaning": "모든 수단과 방법을 동원하다, 온 힘을 쏟다",
+            "context": "T1 pulled out all the stops to orchestrate a brilliant comeback strategy"
+          },
+          {
+            "word": "go gangbusters",
+            "meaning": "폭발적으로 성장하다, 엄청나게 잘 팔리다[열광하다]",
+            "context": "outdoor enthusiasts have gone gangbusters buying up backcountry skiing gear"
+          }
+        ]
+      },
       {
         "sentences": [
           "Team Liquid brought their A-game to Berlin today, wiping the floor with G2 Esports in a decisive 3-1 victory at the League of Legends Winter Championship.",
