@@ -3,6 +3,33 @@
     "일상 (Daily Life)": [
       {
         "sentences": [
+          "To shake off digital exhaustion, many couples are hitting the reset button by overhauling their evening routines.",
+          "While navigating persistent inflation, they are keeping their finances above water through transparent micro-budgeting dashboards."
+        ],
+        "sentenceTranslations": [
+          "디지털 피로감을 털어내기 위해, 많은 커플들이 저녁 일상을 대수술하며 새로운 시작을 하고 있습니다.",
+          "지속되는 인플레이션을 헤쳐나가면서, 그들은 투명한 소액 예산 관리 대시보드를 통해 재정을 간신히 꾸려나고 있습니다."
+        ],
+        "translationHighlights": [
+          "디지털 피로감을 털어내기 위해",
+          "대수술하며 새로운 시작을 하고",
+          "재정을 간신히 꾸려나고"
+        ],
+        "newWords": [
+          {
+            "word": "hit the reset button",
+            "meaning": "새로운 시작을 하다, 완전히 새로 시작하다",
+            "context": "hitting the reset button by overhauling"
+          },
+          {
+            "word": "keep one's head above water",
+            "meaning": "간신히 빚을 면하다, (경제적으로) 현상 유지하다",
+            "context": "keeping their finances above water"
+          }
+        ]
+      },
+      {
+        "sentences": [
           "To drown out the relentless algorithmic hum of remote work, a growing wave of Gen Z professionals in London are pulling the plug every Friday evening.",
           "By carving out device-free sanctuaries in partnership with the British Library, they are finally managing to keep techno-stress at bay."
         ],
@@ -7719,6 +7746,39 @@
       }
     ],
     "비즈니스 (Business)": [
+      {
+        "sentences": [
+          "As the ECB's surprise rate hike threw a wrench in global market momentum, tech investors found themselves walking a tightrope between AI optimism and macroeconomic headwinds.",
+          "Despite venture capital contraction pulling the rug out from under many traditional startups, enterprise AI seed funding continued to buck the trend with impressive year-over-year gains."
+        ],
+        "sentenceTranslations": [
+          "유럽중앙은행의 갑작스러운 금리 인상으로 글로벌 시장의 상승세에 찬물이 끼얹어지면서, 기술 투자자들은 AI에 대한 낙관론과 거시경제적 역풍 사이에서 아슬아슬한 줄타기를 해야 했다.",
+          "벤처캐피털 시장의 위축으로 많은 전통 스타트업들이 한순간에 기반을 잃었음에도 불구하고, 기업용 AI 시드 투자는 인상적인 전년 대비 증가세를 기록하며 추세를 거슬렀다."
+        ],
+        "translationHighlights": [
+          "상승세에 찬물이 끼얹어지다",
+          "아슬아슬한 줄타기를 하다",
+          "기반을 잃다",
+          "추세를 거스르다"
+        ],
+        "newWords": [
+          {
+            "word": "throw a wrench in",
+            "meaning": "계획이나 진행에 찬물을 끼얹다, 차질을 빚게 하다",
+            "context": "threw a wrench in global market momentum"
+          },
+          {
+            "word": "walk a tightrope",
+            "meaning": "아슬아슬한 상황에서 줄타기를 하다, 양쪽 사이에서 조심스럽게 균형을 잡다",
+            "context": "walking a tightrope between AI optimism"
+          },
+          {
+            "word": "pull the rug out from under",
+            "meaning": "갑자기 (기반이나 지원을) 빼앗다, 곤경에 빠뜨리다",
+            "context": "pulling the rug out from under many traditional startups"
+          }
+        ]
+      },
       {
         "sentences": [
           "As the Federal Reserve signaled a potential rate stabilization, the markets gave the green light, setting the stage for a crucial inflation print.",
@@ -15677,6 +15737,38 @@
     "여행 (Travel)": [
       {
         "sentences": [
+          "With the EU finally rolling out its long-awaited Entry/Exit System today, travelers should be on their toes to navigate the new biometric checkpoints smoothly.",
+          "Instead of getting bogged down by traditional passport stamping, passengers can now breeze through immigration thanks to automated digital tracking."
+        ],
+        "sentenceTranslations": [
+          "오늘 유럽연합이 오랫동안 기다려온 출입국 시스템을 마침내 전면 도입함에 따라, 여행객들은 새로운 생체 인식 검문소를 원활하게 통과하기 위해 바짝 긴장하고 대비해야 합니다.",
+          "여권을 전통적인 방식으로 도장 찍느라 지체되는 대신, 이제 승객들은 자동화된 디지털 추적 덕분에 입국 심사대를 손쉽게 통과할 수 있습니다."
+        ],
+        "translationHighlights": [
+          "바짝 긴장하고 대비하다",
+          "지체되는 대신",
+          "손쉽게 통과할 수 있다"
+        ],
+        "newWords": [
+          {
+            "word": "on one's toes",
+            "meaning": "바짝 긴장하여 대비하는, 민첩하게 대처하는",
+            "context": "travelers should be on their toes to navigate the new biometric checkpoints"
+          },
+          {
+            "word": "bogged down",
+            "meaning": "(일이나 문제 등에) 얽매여 꼼짝 못 하게 된, 지체된",
+            "context": "Instead of getting bogged down by traditional passport stamping"
+          },
+          {
+            "word": "breeze through",
+            "meaning": "(시험이나 절차 등을) 술술 해내다, 손쉽게 통과하다",
+            "context": "passengers can now breeze through immigration"
+          }
+        ]
+      },
+      {
+        "sentences": [
           "As the weak yen continues to drive a massive influx of sightseers, Kyoto is caught between a rock and a hard place regarding overtourism.",
           "City officials are desperately trying to rein in the congestion by banning private tour buses from the historic Gion district."
         ],
@@ -23373,6 +23465,38 @@
       }
     ],
     "스포츠 및 취미 (Sports & Hobbies)": [
+      {
+        "sentences": [
+          "With venue construction hitting the home stretch at 98 percent capacity, the Milano Cortina 2026 Winter Games are gearing up to knock it out of the park with a record 116 medal events.",
+          "Meanwhile, Team Vitality went for broke in Abu Dhabi, clinching the Counter-Strike 2 BLAST Premier World Final trophy after a dominant 3-1 series victory over FaZe Clan."
+        ],
+        "sentenceTranslations": [
+          "경기장 건설이 98퍼센트의 공정률로 막바지에 다다르면서, 2026 밀라노·코르티나담페초 동계 올림픽은 역대 최다인 116개의 메달 종목으로 대성공을 거둘 준비를 마쳤습니다.",
+          "한편, 팀 비탈리티는 아부다비에서 페이즈 클랜을 상대로 3-1의 압도적인 세트 승리를 거두며 CS2 블래스트 프리미어 월드 파이널 트로피를 차지하기 위해 모든 것을 걸었습니다."
+        ],
+        "translationHighlights": [
+          "막바지에 다다르다",
+          "대성공을 거두다",
+          "모든 것을 걸다"
+        ],
+        "newWords": [
+          {
+            "word": "hit the home stretch",
+            "meaning": "(어떤 일의) 마지막 단계에 접어들다, 막바지에 이르다",
+            "context": "With venue construction hitting the home stretch"
+          },
+          {
+            "word": "knock it out of the park",
+            "meaning": "대성공을 거두다, 엄청난 실력을 발휘하다",
+            "context": "gear up to knock it out of the park"
+          },
+          {
+            "word": "go for broke",
+            "meaning": "전재산을 걸다, 수단과 방법을 가리지 않고 사활을 걸다",
+            "context": "Team Vitality went for broke in Abu Dhabi"
+          }
+        ]
+      },
       {
         "sentences": [
           "Trailing early in the series, T1 pulled out all the stops to orchestrate a brilliant comeback strategy and clinch their historic sixth world title.",
