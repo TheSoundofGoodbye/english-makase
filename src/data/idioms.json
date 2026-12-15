@@ -3,6 +3,39 @@
     "일상 (Daily Life)": [
       {
         "sentences": [
+          "As modern professionals jump on the bandwagon of four-day workweeks, companies clinging to rigid office mandates are left high and dry.",
+          "Workers are voting with their feet to dodge exhausting commutes, forcing traditional employers to read the writing on the wall."
+        ],
+        "sentenceTranslations": [
+          "요즘 직장인들이 주 4일 근무 열풍에 합류하면서, 고지식한 사무실 출근 지침을 고수하는 기업들은 낭패를 보고 있다.",
+          "직장인들은 지긋지긋한 출퇴근길을 피하고자 행동으로 불만을 표출하고 있고, 이는 전통적인 고용주들로 하여금 시대의 흐름을 직시하게 만들고 있다."
+        ],
+        "translationHighlights": [
+          "열풍에 합류하다",
+          "낭패를 보다",
+          "행동으로 불만을 표출하다",
+          "시대의 흐름을 직시하다"
+        ],
+        "newWords": [
+          {
+            "word": "jump on the bandwagon",
+            "meaning": "유행에 편승하다, 열풍에 합류하다",
+            "context": "jump on the bandwagon of four-day workweeks"
+          },
+          {
+            "word": "left high and dry",
+            "meaning": "오도 가도 못하게 되다, 낭패를 보게 되다",
+            "context": "are left high and dry"
+          },
+          {
+            "word": "vote with one's feet",
+            "meaning": "(이탈이나 거부 등) 행동으로 의사를 표시하다",
+            "context": "Workers are voting with their feet"
+          }
+        ]
+      },
+      {
+        "sentences": [
           "To shake off digital exhaustion, many couples are hitting the reset button by overhauling their evening routines.",
           "While navigating persistent inflation, they are keeping their finances above water through transparent micro-budgeting dashboards."
         ],
@@ -7746,6 +7779,41 @@
       }
     ],
     "비즈니스 (Business)": [
+      {
+        "sentences": [
+          "As the EU antitrust chief gave Microsoft's multi-billion-dollar acquisition the green light under strict conditions, tech investors felt they were finally out of the woods regarding regulatory crackdowns.",
+          "Riding the coattails of Nvidia's record-breaking keynote, Wall Street analysts doubled down on their bullish stances, arguing that next-gen edge AI is set to rewrite the rulebook."
+        ],
+        "sentenceTranslations": [
+          "EU 반독점 수장이 마이크로소프트의 수십억 달러 규모 인수에 엄격한 조건 하에 승인을 내리자, 기술주 투자자들은 규제 단속에 대한 우려를 마침내 벗어났다고 느꼈다.",
+          "엔비디아의 기록적인 기조연설의 후광을 업고, 월스트리트 애널리스트들은 강세론을 더욱 강화하며 차세대 엣지 AI가 게임의 규칙을 완전히 새로 쓰게 될 것이라고 주장했다."
+        ],
+        "translationHighlights": [
+          "우려를 벗어나다",
+          "후광을 업고",
+          "게임을 새로 쓰다"
+        ],
+        "newWords": [
+          {
+            "word": "out of the woods",
+            "meaning": "(위험이나 곤란한 상황을) 벗어나다",
+            "meaningKo": "(위험이나 곤란한 상황을) 벗어나다",
+            "context": "tech investors felt they were finally out of the woods regarding regulatory crackdowns."
+          },
+          {
+            "word": "ride on the coattails of",
+            "meaning": "~의 성공(후광)에 편승하다",
+            "meaningKo": "~의 성공(후광)에 편승하다",
+            "context": "Riding the coattails of Nvidia's record-breaking keynote"
+          },
+          {
+            "word": "rewrite the rulebook",
+            "meaning": "판도를 바꾸다, 규칙을 완전히 새로 쓰다",
+            "meaningKo": "판도를 바꾸다, 규칙을 완전히 새로 쓰다",
+            "context": "next-gen edge AI is set to rewrite the rulebook."
+          }
+        ]
+      },
       {
         "sentences": [
           "As the ECB's surprise rate hike threw a wrench in global market momentum, tech investors found themselves walking a tightrope between AI optimism and macroeconomic headwinds.",
