@@ -3,6 +3,33 @@
     "일상 (Daily Life)": [
       {
         "sentences": [
+          "Instead of running the rat race for a grueling forty-year sprint, modern urbanites are hitting the reset button by embracing micro-retirements.",
+          "Navigating the gaps in health insurance and pensions across seasonal contracts can be tricky, but these professionals are willing to take the plunge for a cyclical model of well-being."
+        ],
+        "sentenceTranslations": [
+          "힘겨운 40년 동안의 쳇바퀴 같은 삶을 사는 대신, 현대 도시인들은 마이크로 리서치(단기 안식년)를 받아들이며 인생의 리셋 버튼을 누르고 있습니다.",
+          "시즌별 계약직 근무 기간 동안 건강보험과 연금의 공백기를 헤쳐나가는 것은 까다로울 수 있지만, 이 전문가들은 선순환적 웰빙 모델을 위해 기꺼이 과감한 도전을 감행하고 있습니다."
+        ],
+        "translationHighlights": [
+          "쳇바퀴 같은 삶",
+          "리셋 버튼을 누르다",
+          "과감한 도전을 감행하다"
+        ],
+        "newWords": [
+          {
+            "word": "hit the reset button",
+            "meaning": "새롭게 시작하다, 리셋 버튼을 누르다",
+            "context": "modern urbanites are hitting the reset button by embracing micro-retirements"
+          },
+          {
+            "word": "take the plunge",
+            "meaning": "과감히 뛰어들다, 결단을 내리다",
+            "context": "these professionals are willing to take the plunge for a cyclical model"
+          }
+        ]
+      },
+      {
+        "sentences": [
           "As modern professionals jump on the bandwagon of four-day workweeks, companies clinging to rigid office mandates are left high and dry.",
           "Workers are voting with their feet to dodge exhausting commutes, forcing traditional employers to read the writing on the wall."
         ],
@@ -7779,6 +7806,33 @@
       }
     ],
     "비즈니스 (Business)": [
+      {
+        "sentences": [
+          "With President Lagarde throwing a curveball by cutting rates amid sluggish consumer demand, European markets reacted swiftly as the DAX surged.",
+          "At the same time, Washington is playing hardball with its latest semiconductor export controls to maintain its technological edge."
+        ],
+        "sentenceTranslations": [
+          "라가르드 총재가 부진한 소비자 수요 속에서 금리를 인하하는 예기치 않은 승부수를 던지자, 유럽 시장은 DAX 지수가 급등하며 기민하게 반응했습니다.",
+          "동시에 워싱턴은 기술적 우위를 유지하기 위해 최신 반도체 수출 통제로 강경한 태도를 취하고 있습니다."
+        ],
+        "translationHighlights": [
+          "예기치 않은 승부수를 던지다",
+          "기민하게 반응하다",
+          "강경한 태도를 취하다"
+        ],
+        "newWords": [
+          {
+            "word": "throw a curveball",
+            "meaning": "예상치 못한 변화를 주다, 허를 찌르다",
+            "context": "President Lagarde throwing a curveball by cutting rates"
+          },
+          {
+            "word": "play hardball",
+            "meaning": "강경하게 나오다, 밀어붙이다",
+            "context": "Washington is playing hardball with its latest semiconductor export controls"
+          }
+        ]
+      },
       {
         "sentences": [
           "As the EU antitrust chief gave Microsoft's multi-billion-dollar acquisition the green light under strict conditions, tech investors felt they were finally out of the woods regarding regulatory crackdowns.",
