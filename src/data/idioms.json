@@ -3,6 +3,37 @@
     "일상 (Daily Life)": [
       {
         "sentences": [
+          "As relentless remote work burnout makes employees pull the plug on constant connectivity, Headspace has seen a massive surge in users seeking digital boundaries.",
+          "Rather than locking cash into rigid retirement funds, gig workers are opting for dynamic safety nets to ride out the financial ebbs and flows of freelance life."
+        ],
+        "sentenceTranslations": [
+          "끊임없는 재택근무 번아웃으로 인해 직원들이 상시 연결 상태를 차단하기 시작하면서, 섭스페이스는 디지털 경계를 찾는 사용자들의 엄청난 급증을 목격했습니다.",
+          "현금을 묶어두는 굳건한 은퇴 자금 대신, 긱 워커들은 프리랜서 삶의 재정적 기복을 무사히 넘기기 위해 유동적인 안전망을 선택하고 있습니다."
+        ],
+        "translationHighlights": [
+          "상시 연결 상태를 차단하기",
+          "재정적 기복을 무사히 넘기기"
+        ],
+        "newWords": [
+          {
+            "word": "pull the plug",
+            "meaning": "중단하다, 끝내다, 차단하다",
+            "context": "makes employees pull the plug on constant connectivity"
+          },
+          {
+            "word": "ride out",
+            "meaning": "(어려운 시기를) 무사히 넘기다, 견뎌내다",
+            "context": "to ride out the financial ebbs and flows"
+          },
+          {
+            "word": "ebbs and flows",
+            "meaning": "기복, 성쇠, 밀고 당김",
+            "context": "the financial ebbs and flows of freelance life"
+          }
+        ]
+      },
+      {
+        "sentences": [
           "Instead of running the rat race for a grueling forty-year sprint, modern urbanites are hitting the reset button by embracing micro-retirements.",
           "Navigating the gaps in health insurance and pensions across seasonal contracts can be tricky, but these professionals are willing to take the plunge for a cyclical model of well-being."
         ],
@@ -7806,6 +7837,33 @@
       }
     ],
     "비즈니스 (Business)": [
+      {
+        "sentences": [
+          "As the Federal Reserve pulled off a soft landing with a measured rate cut, global markets caught a second wind and rallied sharply.",
+          "Capitalizing on this momentum, ASML shot the lights out in its latest earnings report, fueled by insatiable demand for cutting-edge lithography."
+        ],
+        "sentenceTranslations": [
+          "연방준비제도가 신중한 금리 인하로 연착륙을 성공적으로 이끌어내자, 글로벌 시장은 다시 활력을 되찾고 급등세를 보였습니다.",
+          "이러한 모멘텀을 발판 삼아, ASML은 최첨단 노광 장비에 대한 팹리스 및 제조사들의 끊임없는 수요에 힘입어 최상급의 실적 대박을 터뜨렸습니다."
+        ],
+        "translationHighlights": [
+          "연착륙을 성공적으로 이끌어내자",
+          "다시 활력을 되찾고",
+          "실적 대박을 터뜨렸습니다"
+        ],
+        "newWords": [
+          {
+            "word": "catch a second wind",
+            "meaning": "기운을 차리다, 활력을 되찾다",
+            "context": "global markets caught a second wind and rallied sharply"
+          },
+          {
+            "word": "shoot the lights out",
+            "meaning": "기대 이상으로 대성공을 거두다, 실적을 대박 내다",
+            "context": "ASML shot the lights out in its latest earnings report"
+          }
+        ]
+      },
       {
         "sentences": [
           "With President Lagarde throwing a curveball by cutting rates amid sluggish consumer demand, European markets reacted swiftly as the DAX surged.",
@@ -15859,6 +15917,38 @@
     "여행 (Travel)": [
       {
         "sentences": [
+          "With global aviation finally turning the corner and surpassing pre-pandemic passenger milestones, eager travelers are wasting no time packing their bags.",
+          "However, as local authorities roll out new entry caps to rein in overtourism at heritage hotspots, visitors must stay on their toes to avoid last-minute itinerary hiccups."
+        ],
+        "sentenceTranslations": [
+          "전 세계 항공 업계가 드디어 부진을 털고 팬데믹 이전 승객 기록을 넘어서면서, 열정적인 여행객들이 서둘러 짐을 꾸리고 있습니다.",
+          "하지만 현지 당국이 주요 유적지의 오버투어리즘을 통제하기 위해 새로운 입장 제한 조치를 시행함에 따라, 방문객들은 막판 일정 차질을 피하기 위해 바짝 긴장해야 합니다."
+        ],
+        "translationHighlights": [
+          "부진을 털고",
+          "오버투어리즘을 통제하기 위해",
+          "바짝 긴장해야 합니다"
+        ],
+        "newWords": [
+          {
+            "word": "turn the corner",
+            "meaning": "위기를 넘기다, 불황을 벗어나 회복세로 돌아서다",
+            "context": "With global aviation finally turning the corner and surpassing..."
+          },
+          {
+            "word": "rein in",
+            "meaning": "통제하다, 억제하다",
+            "context": "...to rein in overtourism at heritage hotspots..."
+          },
+          {
+            "word": "stay on one's toes",
+            "meaning": "바짝 긴장하다, 민첩하게 대처하다",
+            "context": "...visitors must stay on their toes to avoid last-minute..."
+          }
+        ]
+      },
+      {
+        "sentences": [
           "With the EU finally rolling out its long-awaited Entry/Exit System today, travelers should be on their toes to navigate the new biometric checkpoints smoothly.",
           "Instead of getting bogged down by traditional passport stamping, passengers can now breeze through immigration thanks to automated digital tracking."
         ],
@@ -23587,6 +23677,32 @@
       }
     ],
     "스포츠 및 취미 (Sports & Hobbies)": [
+      {
+        "sentences": [
+          "After weeks of grueling practice sessions, Team Liquid's players finally hit their stride during the crucial team fights at Katowice.",
+          "At the Denver winter market, outdoor gear brands pulled out all the stops to showcase their sustainable equipment for the upcoming season."
+        ],
+        "sentenceTranslations": [
+          "수주간의 고된 연습 끝에, 팀 리퀴드 선수들은 카토비체에서 열린 결정적인 한타 싸움 중에 마침내 최고의 경기력을 발휘하기 시작했습니다.",
+          "덴버 겨울 박람회에서 아웃도어 장비 브랜드들은 다가오는 시즌을 위한 친환경 장비를 선보이기 위해 온 정성을 다해 총력을 기울였습니다."
+        ],
+        "translationHighlights": [
+          "최고의 경기력을 발휘하기 시작하다",
+          "온 정성을 다해 총력을 기울이다"
+        ],
+        "newWords": [
+          {
+            "word": "hit their stride",
+            "meaning": "본격적으로 실력을 발휘하다, 기조를 잡다",
+            "context": "Team Liquid's players finally hit their stride"
+          },
+          {
+            "word": "pull out all the stops",
+            "meaning": "온 힘을 다하다, 가능한 모든 수단을 동원하다",
+            "context": "outdoor gear brands pulled out all the stops"
+          }
+        ]
+      },
       {
         "sentences": [
           "With venue construction hitting the home stretch at 98 percent capacity, the Milano Cortina 2026 Winter Games are gearing up to knock it out of the park with a record 116 medal events.",
