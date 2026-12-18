@@ -3,6 +3,40 @@
     "일상 (Daily Life)": [
       {
         "sentences": [
+          "Drained by endless swiping on traditional platforms, urban professionals are finally calling it a day on mindless dating and jumping on the bandwagon of asynchronous apps.",
+          "Instead of burning the candle at both ends for romance, they are now dipping their toes into curated offline-first windows to protect their mental well-being."
+        ],
+        "sentenceTranslations": [
+          "기존 플랫폼에서의 끝없는 화면 넘기기에 지쳐, 도시 직장인들은 마침내 무의미한 연애에 마침표를 찍고 비동기식 앱이라는 새로운 유행에 동참하고 있습니다.",
+          "로맨스를 위해 밤낮으로 에너지를 쏟아붓는 대신, 이제 그들은 정신 건강을 지키기 위해 엄선된 오프라인 우선 시간대에 살짝 발을 담그고 있습니다."
+        ],
+        "translationHighlights": [
+          "마침내 무의미한 연애에 마침표를 찍고",
+          "새로운 유행에 동참하고 있습니다",
+          "밤낮으로 에너지를 쏟아붓는 대신",
+          "살짝 발을 담그고 있습니다"
+        ],
+        "newWords": [
+          {
+            "word": "call it a day",
+            "meaning": "활동을 그만두다, 끝내다",
+            "saturating": "are finally calling it a day on mindless dating",
+            "context": "urban professionals are finally calling it a day on mindless dating"
+          },
+          {
+            "word": "jump on the bandwagon",
+            "meaning": "유행에 동참하다, 편승하다",
+            "context": "jumping on the bandwagon of asynchronous apps"
+          },
+          {
+            "word": "burn the candle at both ends",
+            "meaning": "몸을 돌보지 않고 무리하게 일하다/지내다",
+            "context": "Instead of burning the candle at both ends for romance"
+          }
+        ]
+      },
+      {
+        "sentences": [
           "As relentless remote work burnout makes employees pull the plug on constant connectivity, Headspace has seen a massive surge in users seeking digital boundaries.",
           "Rather than locking cash into rigid retirement funds, gig workers are opting for dynamic safety nets to ride out the financial ebbs and flows of freelance life."
         ],
@@ -7837,6 +7871,33 @@
       }
     ],
     "비즈니스 (Business)": [
+      {
+        "sentences": [
+          "As European regulators slapped Nvidia with a staggering €2.4 billion antitrust fine over enterprise AI bundling, tech investors were left holding the bag amid sliding profit margins.",
+          "Semiconductor heavyweights must now tread very carefully and clean up their act to avoid further regulatory crackdowns in foreign markets."
+        ],
+        "sentenceTranslations": [
+          "유럽 규제 당국이 기업용 AI 번들링을 문제 삼아 엔비디아에 무려 24억 유로라는 막대한 반독점 벌금을 부과하면서, 기술주 투자자들은 수익성 하락 속에서 고스란히 손실을 떠안게 되었습니다.",
+          "이제 반도체 대기업들은 해외 시장에서 추가적인 규제 단속을 피하기 위해 매우 조심스럽게 행동하며 처신을 바로잡아야 합니다."
+        ],
+        "translationHighlights": [
+          "손실을 떠안게 되다",
+          "처신을 바로잡다",
+          "규제 단속"
+        ],
+        "newWords": [
+          {
+            "word": "left holding the bag",
+            "meaning": "책임을 떠안게 되다, 손해를 고스란히 보게 되다",
+            "context": "investors were left holding the bag amid sliding profit margins"
+          },
+          {
+            "word": "clean up one's act",
+            "meaning": "처신을 바로잡다, 행실을 고치다",
+            "context": "Semiconductor heavyweights must now tread very carefully and clean up their act"
+          }
+        ]
+      },
       {
         "sentences": [
           "As the Federal Reserve pulled off a soft landing with a measured rate cut, global markets caught a second wind and rallied sharply.",
@@ -15917,6 +15978,38 @@
     "여행 (Travel)": [
       {
         "sentences": [
+          "With the EU finally rolling out ETIAS today, savvy travelers are getting their pre-travel clearance sorted well in advance to avoid being caught on the hop at the departure gate.",
+          "Despite the new automated verification checks coming into play, major airlines are still seeing a significant uptick in shoulder-season bookings, proving that climate-conscious tourists are willing to roll with the punches."
+        ],
+        "sentenceTranslations": [
+          "오늘 EU가 마침내 ETIAS를 전면 시행함에 따라, 요령 있는 여행객들은 출국 게이트에서 허를 찌르는 상황을 피하기 위해 사전에 여행 허가를 미리 확실히 준비하고 있습니다.",
+          "새로운 자동 승객 확인 절차가 도입되었음에도 불구하고, 주요 항공사들은 여전히 어깨 시즌 예약의 상당한 증가를 보이고 있으며, 이는 기후 변화에 민감한 관광객들이 예상치 못한 변화에 유연하게 대처할 의지가 있음을 증명합니다."
+        ],
+        "translationHighlights": [
+          "허를 찌르는 상황을 피하기 위해",
+          "사전에 미리 확실히 준비하고",
+          "예상치 못한 변화에 유연하게 대처할"
+        ],
+        "newWords": [
+          {
+            "word": "caught on the hop",
+            "meaning": "불의의 습격을 받다, 허를 찌르다, 당황하다",
+            "context": "avoid being caught on the hop at the departure gate"
+          },
+          {
+            "word": "come into play",
+            "meaning": "작용하기 시작하다, 도입되다, 시행되다",
+            "context": "automated verification checks coming into play"
+          },
+          {
+            "word": "roll with the punches",
+            "meaning": "(어려움 속에서) 상황에 순응하다, 유연하게 대처하다",
+            "context": "willing to roll with the punches"
+          }
+        ]
+      },
+      {
+        "sentences": [
           "With global aviation finally turning the corner and surpassing pre-pandemic passenger milestones, eager travelers are wasting no time packing their bags.",
           "However, as local authorities roll out new entry caps to rein in overtourism at heritage hotspots, visitors must stay on their toes to avoid last-minute itinerary hiccups."
         ],
@@ -23677,6 +23770,39 @@
       }
     ],
     "스포츠 및 취미 (Sports & Hobbies)": [
+      {
+        "sentences": [
+          "Despite unseasonably warm December weather melting the usual winter backdrop, race organizers worked around the clock to pull a rabbit out of a hat and secure the Saslong course for the World Cup.",
+          "Meanwhile, Arsenal's defense has been firing on all cylinders this season, proving that their tactical discipline is second to none as they head into the winter break."
+        ],
+        "sentenceTranslations": [
+          "평년과 달리 포근한 12월 날씨로 인해 전형적인 겨울 풍경이 사라졌음에도 불구하고, 대회 조직위원회는 밤낮없이 애써 기적적으로 묘수를 찾아내어 월드컵을 위한 사슬롱 코스를 지켜냈다.",
+          "한편, 아스널의 수비진은 이번 시즌 전력을 다해 최고의 기량을 뽐내고 있으며, 이는 겨울 휴식기에 접어드는 그들의 전술적 규율이 그 누구보다 뛰어나다는 것을 증명해 준다."
+        ],
+        "translationHighlights": [
+          "기적적으로 묘수를 찾아내어",
+          "밤낮없이 애써",
+          "전력을 다해 최고의 기량을 뽐내고 있으며",
+          "그 누구보다 뛰어난"
+        ],
+        "newWords": [
+          {
+            "word": "pull a rabbit out of a hat",
+            "meaning": "위기에서 벗어나기 위해 (마법처럼) 뜻밖의 묘수나 해결책을 찾아내다",
+            "context": "work around the clock to pull a rabbit out of a hat"
+          },
+          {
+            "word": "fire on all cylinders",
+            "meaning": "모든 힘을 다해 최고조로 원활하게 작동하다[기량이 절정에 이르다]",
+            "context": "Arsenal's defense has been firing on all cylinders"
+          },
+          {
+            "word": "second to none",
+            "meaning": "누구[무엇]에게도 뒤지지 않는, 최고인",
+            "context": "their tactical discipline is second to none"
+          }
+        ]
+      },
       {
         "sentences": [
           "After weeks of grueling practice sessions, Team Liquid's players finally hit their stride during the crucial team fights at Katowice.",
