@@ -3,6 +3,34 @@
     "일상 (Daily Life)": [
       {
         "sentences": [
+          "Ditching the daily grind for a cabin without Wi-Fi lets you pull the plug on constant notifications and finally hear yourself think.",
+          "Instead of getting sucked down the rabbit hole of endless scrolling on Phone-Free Sundays, residents are trading screen time for real-world connections."
+        ],
+        "sentenceTranslations": [
+          "와이파이가 없는 오두막으로 일상을 탈출하면 끊임없는 알림에서 벗어나 완전히 휴식을 취하며 온전히 자신만의 생각에 잠길 수 있습니다.",
+          "폰 프리 선데이즈 동안 끝없는 스크롤 지옥에 빠져드는 대신, 주민들은 화면을 보는 시간을 줄이고 현실 세계의 교류를 나누고 있습니다."
+        ],
+        "translationHighlights": [
+          "끊임없는 알림에서 벗어나",
+          "완전히 휴식을 취하며",
+          "스크롤 지옥에 빠져드는",
+          "현실 세계의 교류"
+        ],
+        "newWords": [
+          {
+            "word": "pull the plug",
+            "meaning": "전원을 뽑다, (활동·기기 등의) 작동을 멈추다, 중단하다",
+            "context": "let's you pull the plug on constant notifications"
+          },
+          {
+            "word": "down the rabbit hole",
+            "meaning": "걷잡을 수 없이 빠져드는, 헤어나기 힘든 혼란에 빠진 상황",
+            "context": "getting sucked down the rabbit hole of endless scrolling"
+          }
+        ]
+      },
+      {
+        "sentences": [
           "Drained by endless swiping on traditional platforms, urban professionals are finally calling it a day on mindless dating and jumping on the bandwagon of asynchronous apps.",
           "Instead of burning the candle at both ends for romance, they are now dipping their toes into curated offline-first windows to protect their mental well-being."
         ],
@@ -7871,6 +7899,33 @@
       }
     ],
     "비즈니스 (Business)": [
+      {
+        "sentences": [
+          "As the Federal Reserve signaled a potential rate hike pause, Wall Street was riding high heading into the weekend.",
+          "Capitalizing on this upbeat market mood, Siemens and Anthropic broke new ground by embedding secure AI into European manufacturing plants."
+        ],
+        "sentenceTranslations": [
+          "연방준비제도가 금리 인상 중단 가능성을 시사함에 따라, 월스트리트는 주말을 앞두고 한껏 고조된 분위기를 누렸습니다.",
+          "이러한 낙관적인 시장 분위기를 발판 삼아, 지멘스와 앤스로픽은 유럽 제조업 공장에 보안이 강화된 AI를 도입함으로써 새로운 지평을 열었습니다."
+        ],
+        "translationHighlights": [
+          "금리 인상 중단 가능성",
+          "한껏 고조된 분위기",
+          "새로운 지평을 열다"
+        ],
+        "newWords": [
+          {
+            "word": "riding high",
+            "meaning": "기분 좋게 승승장구하는, 한껏 고조된",
+            "context": "Wall Street was riding high heading into the weekend"
+          },
+          {
+            "word": "break new ground",
+            "meaning": "새로운 지평을 열다, 신기원을 이루다",
+            "context": "Siemens and Anthropic broke new ground by embedding secure AI"
+          }
+        ]
+      },
       {
         "sentences": [
           "As European regulators slapped Nvidia with a staggering €2.4 billion antitrust fine over enterprise AI bundling, tech investors were left holding the bag amid sliding profit margins.",
@@ -15978,6 +16033,33 @@
     "여행 (Travel)": [
       {
         "sentences": [
+          "Before you book your next European getaway, you'll need to jump through a few administrative hoops to secure your ETIAS digital pre-clearance.",
+          "Major airlines are already spreading the word to ensure travelers don't get caught flat-footed at the boarding gate over the new €7 entry rule."
+        ],
+        "sentenceTranslations": [
+          "유럽 여행을 예약하기 전에, ETIAS 디지털 사전 승인을 받으려면 몇 가지 까다로운 행정 절차를 거쳐야 합니다.",
+          "대형 항공사들은 새로운 7유로 입국 규정 때문에 여행객들이 탑승구에서 멍하니 당황하는 일이 없도록 이미 적극적으로 알리고 있습니다."
+        ],
+        "translationHighlights": [
+          "까다로운 행정 절차를 거치다",
+          "사전 승인을 받다",
+          "당황하다"
+        ],
+        "newWords": [
+          {
+            "word": "jump through a few administrative hoops",
+            "meaning": "까다로운 행정 절차나 규제를 거치다",
+            "context": "you'll need to jump through a few administrative hoops to secure your ETIAS"
+          },
+          {
+            "word": "get caught flat-footed",
+            "meaning": "준비가 안 되어 당황하다, 넋을 놓다",
+            "context": "ensure travelers don't get caught flat-footed at the boarding gate"
+          }
+        ]
+      },
+      {
+        "sentences": [
           "With the EU finally rolling out ETIAS today, savvy travelers are getting their pre-travel clearance sorted well in advance to avoid being caught on the hop at the departure gate.",
           "Despite the new automated verification checks coming into play, major airlines are still seeing a significant uptick in shoulder-season bookings, proving that climate-conscious tourists are willing to roll with the punches."
         ],
@@ -23770,6 +23852,33 @@
       }
     ],
     "스포츠 및 취미 (Sports & Hobbies)": [
+      {
+        "sentences": [
+          "With the Milano-Cortina Winter Games just around the corner, sports fans are pulling out all the stops to secure tickets to the alpine events.",
+          "Meanwhile, Team Vitality went for broke in the Counter-Strike 2 finals, delivering a stunning 3-2 victory in front of a packed arena."
+        ],
+        "sentenceTranslations": [
+          "밀라노-코르티나 동계 올림픽이 코앞으로 다가오면서, 스포츠 팬들은 알파인 경기 티켓을 확보하기 위해 온갖 수단을 동원하고 있습니다.",
+          "한편, 팀 비탈리티는 카운터 스트라이크 2 결승전에서 전력을 다해 만원 관중 앞에서 3대 2의 짜릿한 승리를 거머쥐었습니다."
+        ],
+        "translationHighlights": [
+          "온갖 수단을 동원하다",
+          "전력을 다하다",
+          "짜릿한 승리를 거머쥐다"
+        ],
+        "newWords": [
+          {
+            "word": "pulling out all the stops",
+            "meaning": "온갖 수단을 동원하다, 할 수 있는 모든 것을 다하다",
+            "context": "sports fans are pulling out all the stops to secure tickets"
+          },
+          {
+            "word": "went for broke",
+            "meaning": "전력을 다하다, 모든 것을 걸고 도전하다",
+            "context": "Team Vitality went for broke in the Counter-Strike 2 finals"
+          }
+        ]
+      },
       {
         "sentences": [
           "Despite unseasonably warm December weather melting the usual winter backdrop, race organizers worked around the clock to pull a rabbit out of a hat and secure the Saslong course for the World Cup.",
