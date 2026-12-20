@@ -3,6 +3,33 @@
     "일상 (Daily Life)": [
       {
         "sentences": [
+          "Burnt out by remote work, many young professionals are voting with their feet and ditching London for the coastal calm of Margate.",
+          "Financial advisors are urging movers to batten down the hatches before regional infrastructure upgrades push up utility bills next year."
+        ],
+        "sentenceTranslations": [
+          "재택근무로 번아웃을 겪은 많은 청년 전문직 종사자들이 행동으로 의사를 표현하며 런던을 떠나 마게이트의 해안가 평온함으로 향하고 있습니다.",
+          "재무 자문가들은 내년에 지역 인프라 업그레이드로 공과금이 오르기 전에 이주민들에게 미리 대비를 단단히 하라고 촉구하고 있습니다."
+        ],
+        "translationHighlights": [
+          "행동으로 의사를 표현하다",
+          "대비를 단단히 하다",
+          "청년 전문직 종사자들"
+        ],
+        "newWords": [
+          {
+            "word": "vote with one's feet",
+            "meaning": "(이유나 불만을 나타내기 위해) 행동으로 의사를 표시하다, 떠나다",
+            "context": "many young professionals are voting with their feet and ditching London"
+          },
+          {
+            "word": "batten down the hatches",
+            "meaning": "(위기나 어려움에 대비해) 대비를 단단히 하다, 만반의 준비를 하다",
+            "context": "urging movers to batten down the hatches before regional infrastructure upgrades"
+          }
+        ]
+      },
+      {
+        "sentences": [
           "Ditching the daily grind for a cabin without Wi-Fi lets you pull the plug on constant notifications and finally hear yourself think.",
           "Instead of getting sucked down the rabbit hole of endless scrolling on Phone-Free Sundays, residents are trading screen time for real-world connections."
         ],
@@ -7899,6 +7926,38 @@
       }
     ],
     "비즈니스 (Business)": [
+      {
+        "sentences": [
+          "To buffer against escalating trade tensions over critical mineral tariffs, the European Commission decided to shell out a massive €4.2 billion subsidy package to jump-start domestic semiconductor manufacturing.",
+          "As venture capital firms immediately pivoted toward regional deep-tech startups, savvy investors sensed which way the wind was blowing and capitalized on the hardware manufacturing boom."
+        ],
+        "sentenceTranslations": [
+          "핵심 광물 관세를 둘러싼 무역 긴장 고조에 대비하기 위해, 유럽집행위원회는 국내 반도체 제조를 급부상시키기 위해 거액의 42억 유로 규모 보조금 패키지를 풀기로 결정했습니다.",
+          "벤처캐피탈사들이 즉각 지역 딥테크 스타트업으로 선회함에 따라, 노련한 투자자들은 바람이 어느 방향으로 부는지 감지하고 하드웨어 제조 호황을 적극 활용했습니다."
+        ],
+        "translationHighlights": [
+          "무역 긴장 고조에 대비하기 위해",
+          "거액의 보조금 패키지를 풀기로",
+          "바람이 어느 방향으로 부는지 감지하고"
+        ],
+        "newWords": [
+          {
+            "word": "shell out",
+            "meaning": "(돈을 마지못해) 털어내다, 지불하다",
+            "context": "decided to shell out a massive €4.2 billion subsidy package"
+          },
+          {
+            "word": "jump-start",
+            "meaning": "급부상시키다, 활력을 불어넣다",
+            "context": "to jump-start domestic semiconductor manufacturing"
+          },
+          {
+            "word": "which way the wind is blowing",
+            "meaning": "세상 돌아가는 형세, 대세가 어느 쪽으로 기 기울는지",
+            "context": "sensed which way the wind was blowing"
+          }
+        ]
+      },
       {
         "sentences": [
           "As the Federal Reserve signaled a potential rate hike pause, Wall Street was riding high heading into the weekend.",
@@ -16033,6 +16092,32 @@
     "여행 (Travel)": [
       {
         "sentences": [
+          "As record-breaking autumn crowds swamp Kyoto, local officials are walking a tightrope between welcoming a tourism boom and preserving residents' peace of mind.",
+          "Travelers heading to Europe next month must also get used to a whole new ball game, with automated biometric systems replacing traditional passport stamps at Schengen airports."
+        ],
+        "sentenceTranslations": [
+          "기록적인 가을 인파가 교토를 뒤덮으면서, 지역 관료들은 관광 붐을 환영하는 것과 주민들의 평온을 지키는 것 사이에서 아슬아슬한 줄다리기를 하고 있습니다.",
+          "다음 달 유럽으로 향하는 여행객들도 셰겐 지역 공항에서 전통적인 여권 도장을 대체하는 자동 생체 인식 시스템과 함께 완전히 새로운 국면을 맞이하게 될 것입니다."
+        ],
+        "translationHighlights": [
+          "아슬아슬한 줄다리기를 하고 있습니다",
+          "완전히 새로운 국면"
+        ],
+        "newWords": [
+          {
+            "word": "walk a tightrope",
+            "meaning": "아슬아슬한 줄타기를 하다, 양립하기 어려운 두 입장 사이에서 위태롭게 균형을 잡다",
+            "context": "local officials are walking a tightrope between"
+          },
+          {
+            "word": "a whole new ball game",
+            "meaning": "완전히 새로운 상황, 완전히 달라진 국면",
+            "context": "get used to a whole new ball game"
+          }
+        ]
+      },
+      {
+        "sentences": [
           "Before you book your next European getaway, you'll need to jump through a few administrative hoops to secure your ETIAS digital pre-clearance.",
           "Major airlines are already spreading the word to ensure travelers don't get caught flat-footed at the boarding gate over the new €7 entry rule."
         ],
@@ -23852,6 +23937,38 @@
       }
     ],
     "스포츠 및 취미 (Sports & Hobbies)": [
+      {
+        "sentences": [
+          "Team Liquid pulled off a stunning upset by stealing the thunder from T1 in a nail-biting 3-2 IEM Katowice final.",
+          "Riding high on that momentum, winter sports fans in Colorado are hitting the slopes as Arapahoe Basin welcomes the holiday rush."
+        ],
+        "sentenceTranslations": [
+          "팀 리퀴드가 숨막히는 3대 2 IEM 카토비체 결승전에서 T1의 스포트라이트를 빼앗으며 놀라운 반전을 이뤄냈습니다.",
+          "그 기세를 몰아, 콜로라도의 겨울 스포츠 팬들은 아라파호 베이슨이 연휴 러시를 맞이함에 따라 슬로프를 향해 달려가고 있습니다."
+        ],
+        "translationHighlights": [
+          "스포트라이트를 빼앗다",
+          "기세를 몰아",
+          "슬로프를 향해 달려가다"
+        ],
+        "newWords": [
+          {
+            "word": "steal the thunder",
+            "meaning": "~의 주목을 빼앗다, 관중의 인기를 가로채다",
+            "context": "stealing the thunder from T1"
+          },
+          {
+            "word": "ride high",
+            "meaning": "(성공 등으로) 기세가 등등하다, 잘 나가다",
+            "context": "Riding high on that momentum"
+          },
+          {
+            "word": "hit the slopes",
+            "meaning": "스키나 스노보드를 타러 가다",
+            "context": "are hitting the slopes"
+          }
+        ]
+      },
       {
         "sentences": [
           "With the Milano-Cortina Winter Games just around the corner, sports fans are pulling out all the stops to secure tickets to the alpine events.",
