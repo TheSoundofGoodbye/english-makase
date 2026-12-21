@@ -3,6 +3,38 @@
     "일상 (Daily Life)": [
       {
         "sentences": [
+          "To keep work encroaching on my personal time at bay, I rely on an AI-driven time-blocking app that acts as a cognitive shield.",
+          "During weekend community dinners at our local analog club, everyone locks their smartphones away to unplug and truly be in the present moment."
+        ],
+        "sentenceTranslations": [
+          "일이 사생활을 침범하는 것을 막기 위해, 저는 인지적 방패 역할을 하는 AI 기반 시간 관리 앱을 애용합니다.",
+          "우리 동네 아날로그 클럽의 주말 커뮤니티 저녁 모임 동안, 모든 사람들은 스마트폰을 잠금장치에 넣고 디지털 세상에서 벗어나 온전히 현재에 집중합니다."
+        ],
+        "translationHighlights": [
+          "침범하는 것을 막기 위해",
+          "인지적 방패 역할",
+          "온전히 현재에 집중"
+        ],
+        "newWords": [
+          {
+            "word": "keep at bay",
+            "meaning": "~가 가까이 못 오게 막다, 저지하다",
+            "context": "To keep work encroaching on my personal time at bay"
+          },
+          {
+            "word": "cognitive shield",
+            "meaning": "인지적 방패 (정신적 과부하를 막아주는 수단)",
+            "context": "acts as a cognitive shield"
+          },
+          {
+            "word": "unplug",
+            "meaning": "(디지털 기기 사용을 중단하고) 휴식을 취하다",
+            "context": "to unplug and truly be"
+          }
+        ]
+      },
+      {
+        "sentences": [
           "Burnt out by remote work, many young professionals are voting with their feet and ditching London for the coastal calm of Margate.",
           "Financial advisors are urging movers to batten down the hatches before regional infrastructure upgrades push up utility bills next year."
         ],
@@ -7926,6 +7958,33 @@
       }
     ],
     "비즈니스 (Business)": [
+      {
+        "sentences": [
+          "As Anthropic and Siemens join forces to deploy autonomous agents, industry leaders are pulling out all the stops to secure their manufacturing supply chains.",
+          "Rather than resting on their laurels with basic chatbots, tech executives are driving heavy-industry productivity gains through groundbreaking enterprise partnerships."
+        ],
+        "sentenceTranslations": [
+          "앤스로픽과 지멘스가 자율형 에이전트를 배치하기 위해 손을 잡으면서, 업계 리더들은 제조 공급망을 확보하기 위해 온갖 수단을 동원하고 있습니다.",
+          "기본적인 챗봇에 안주하는 대신, 기술 임원들은 획기적인 기업 파트너십을 통해 중공업 생산성 향상을 이끌어내고 있습니다."
+        ],
+        "translationHighlights": [
+          "온갖 수단을 동원하다",
+          "안주하는 대신",
+          "생산성 향상을 이끌어내다"
+        ],
+        "newWords": [
+          {
+            "word": "pulling out all the stops",
+            "meaning": "온갖 수단을 동원하다, 최선을 다하다",
+            "context": "industry leaders are pulling out all the stops"
+          },
+          {
+            "word": "resting on one's laurels",
+            "meaning": "현재의 성과나 명성에 안주하다",
+            "context": "Rather than resting on their laurels with basic chatbots"
+          }
+        ]
+      },
       {
         "sentences": [
           "To buffer against escalating trade tensions over critical mineral tariffs, the European Commission decided to shell out a massive €4.2 billion subsidy package to jump-start domestic semiconductor manufacturing.",
@@ -16092,6 +16151,38 @@
     "여행 (Travel)": [
       {
         "sentences": [
+          "Before booking your next remote work stint in Europe, make sure to jump through the bureaucratic hoops required by the newly launched ETIAS.",
+          "As more digital nomads lean into slow travel, airlines are seeing bookings go through the roof for extended winter getaways."
+        ],
+        "sentenceTranslations": [
+          "유럽에서 원격 근무를 할 계획을 세우기 전에, 새로 도입된 ETIAS가 요구하는 복잡한 행정 절차를 반드시 거치시기 바랍니다.",
+          "더 많은 디지털 노마드들이 여유로운 여행을 선호함에 따라, 항공사들은 장기 겨울 휴가 상품 예약이 폭증하는 것을 목격하고 있습니다."
+        ],
+        "translationHighlights": [
+          "행정 절차를 거치다",
+          "여유로운 여행을 선호하다",
+          "예약이 폭증하다"
+        ],
+        "newWords": [
+          {
+            "word": "jump through the bureaucratic hoops",
+            "meaning": "복잡한 관료적 절차나 규제를 힘들게 거치다",
+            "context": "make sure to jump through the bureaucratic hoops required by the newly launched ETIAS"
+          },
+          {
+            "word": "lean into",
+            "meaning": "~에 적극적으로 적응하다, 기꺼이 받아들이다",
+            "context": "As more digital nomads lean into slow travel"
+          },
+          {
+            "word": "go through the roof",
+            "meaning": "(가격, 수치 등이) 하늘 높은 줄 모르게 치솟다, 폭증하다",
+            "context": "airlines are seeing bookings go through the roof"
+          }
+        ]
+      },
+      {
+        "sentences": [
           "As record-breaking autumn crowds swamp Kyoto, local officials are walking a tightrope between welcoming a tourism boom and preserving residents' peace of mind.",
           "Travelers heading to Europe next month must also get used to a whole new ball game, with automated biometric systems replacing traditional passport stamps at Schengen airports."
         ],
@@ -23937,6 +24028,33 @@
       }
     ],
     "스포츠 및 취미 (Sports & Hobbies)": [
+      {
+        "sentences": [
+          "As competitive video gaming finally steps into the Olympic spotlight, industry veterans are betting that the upcoming Riyadh events will raise the bar for global tournaments.",
+          "Meanwhile, the legendary training grounds in Kaptagat are working around the clock to ensure that the next generation of distance runners hits the ground running."
+        ],
+        "sentenceTranslations": [
+          "경쟁형 비디오 게임이 마침내 올림픽 스포트라이트를 받게 됨에 따라, 업계 베테랑들은 다가오는 리야드 대회가 글로벌 토너먼트의 기준을 한층 더 높일 것으로 기대하고 있습니다.",
+          "한편, 카프타갓의 전설적인 훈련 캠프는 차세대 장거리 달리선수들이 곧바로 순조롭게 출발할 수 있도록 24시간 내내 노력하고 있습니다."
+        ],
+        "translationHighlights": [
+          "올림픽 스포트라이트를 받게",
+          "기준을 한층 더 높일",
+          "순조롭게 출발할"
+        ],
+        "newWords": [
+          {
+            "word": "raise the bar",
+            "meaning": "기준을 높이다, 수준을 끌어올리다",
+            "context": "raise the bar for global tournaments"
+          },
+          {
+            "word": "hit the ground running",
+            "meaning": "지체 없이 순조롭게(바로) 시작하다",
+            "context": "hits the ground running"
+          }
+        ]
+      },
       {
         "sentences": [
           "Team Liquid pulled off a stunning upset by stealing the thunder from T1 in a nail-biting 3-2 IEM Katowice final.",
