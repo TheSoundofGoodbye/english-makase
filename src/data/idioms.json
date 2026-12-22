@@ -3,6 +3,39 @@
     "일상 (Daily Life)": [
       {
         "sentences": [
+          "To keep digital fatigue at bay while working remotely, she decided to pull the plug on constant notifications and embrace asynchronous communication.",
+          "Instead of running on fumes to meet unrealistic response times, urban professionals are finally learning to set firm boundaries for their mental well-being."
+        ],
+        "sentenceTranslations": [
+          "원격 근무 중 디지털 피로감을 멀리하기 위해, 그녀는 끊임없는 알림을 차단하고 비동기식 소통 방식을 받아들이기로 결심했다.",
+          "비현실적인 응답 시간을 맞추느라 녹초가 되는 대신, 대도시 직장인들은 마침내 정신 건강을 위해 확실한 경계를 설정하는 법을 배워가고 있다."
+        ],
+        "translationHighlights": [
+          "디지털 피로감",
+          "끊임없는 알림을 차단하고",
+          "녹초가 되는 대신",
+          "확실한 경계를 설정하는 법"
+        ],
+        "newWords": [
+          {
+            "word": "keep at bay",
+            "meaning": "막다, (위협·문제 등을) 접근하지 못하게 하다",
+            "context": "To keep digital fatigue at bay"
+          },
+          {
+            "word": "pull the plug",
+            "meaning": "(활동·지원 등을) 중단하다, 끝내다",
+            "context": "she decided to pull the plug on constant notifications"
+          },
+          {
+            "word": "run on fumes",
+            "meaning": "기운이 다 빠진 채 겨우 버티다, 녹초가 되다",
+            "context": "Instead of running on fumes"
+          }
+        ]
+      },
+      {
+        "sentences": [
           "To keep work encroaching on my personal time at bay, I rely on an AI-driven time-blocking app that acts as a cognitive shield.",
           "During weekend community dinners at our local analog club, everyone locks their smartphones away to unplug and truly be in the present moment."
         ],
@@ -7958,6 +7991,38 @@
       }
     ],
     "비즈니스 (Business)": [
+      {
+        "sentences": [
+          "As Anthropic shakes things up in its commercial division to rival OpenAI, enterprise tech leaders are reading the tea leaves to anticipate the next big market shift.",
+          "With the WTO throwing a wrench in global semiconductor supply chains, companies must think on their feet to navigate this regulatory curveball."
+        ],
+        "sentenceTranslations": [
+          "앤트로픽이 오픈에이아이와 경쟁하기 위해 영업 부문을 대대적으로 개편함에 따라, 기업 기술 리더들은 다음 시장 변화를 예측하기 위해 정세를 면밀히 살피고 있습니다.",
+          "WTO가 글로벌 반도체 공급망에 제동을 걸면서, 기업들은 이러한 규제적 변수에 대응하기 위해 기민하게 대처해야 합니다."
+        ],
+        "translationHighlights": [
+          "정세를 면밀히 살피고 있습니다",
+          "제동을 걸면서",
+          "기민하게 대처해야 합니다"
+        ],
+        "newWords": [
+          {
+            "word": "read the tea leaves",
+            "meaning": "미래의 동향이나 징조를 살피다, 정세를 예측하다",
+            "context": "enterprise tech leaders are reading the tea leaves to anticipate"
+          },
+          {
+            "word": "throw a wrench in",
+            "meaning": "~에 차질을 빚게 하다, 방해하다, 제동을 걸다",
+            "context": "With the WTO throwing a wrench in global semiconductor supply chains"
+          },
+          {
+            "word": "think on one's feet",
+            "meaning": "임기응변으로 기민하게 대처하다",
+            "context": "companies must think on their feet to navigate this"
+          }
+        ]
+      },
       {
         "sentences": [
           "As Anthropic and Siemens join forces to deploy autonomous agents, industry leaders are pulling out all the stops to secure their manufacturing supply chains.",
@@ -16149,6 +16214,38 @@
       }
     ],
     "여행 (Travel)": [
+      {
+        "sentences": [
+          "As Japan's inbound tourism figures went through the roof this year, historic districts like Gion are bearing the brunt of chronic overcrowding.",
+          "To get ahead of the curve, authorities are implementing mandatory digital reservations to steer travelers toward lesser-known regional spots."
+        ],
+        "sentenceTranslations": [
+          "올해 일본의 인바운드 관광 수치가 치솟으면서 교토의 기온 같은 역사적 지구들은 만성적인 과잉 관광의 직격탄을 맞고 있습니다.",
+          "한 발 앞서 대처하기 위해 당국은 여행자들을 잘 알려지지 않은 지역 명소로 분산시키기 위해 의무적인 디지털 예약 제도를 도입하고 있습니다."
+        ],
+        "translationHighlights": [
+          "치솟으면서",
+          "직격탄을 맞고 있습니다",
+          "한 발 앞서 대처하기 위해"
+        ],
+        "newWords": [
+          {
+            "word": "go through the roof",
+            "meaning": "치솟다, 급등하다",
+            "context": "tourism figures went through the roof"
+          },
+          {
+            "word": "bear the brunt of",
+            "meaning": "(-의) 직격탄을 맞다, (피해 등을) 정면으로 받다",
+            "context": "historic districts like Gion are bearing the brunt of"
+          },
+          {
+            "word": "get ahead of the curve",
+            "meaning": "남보다 한 발 앞서다, 선제적으로 대응하다",
+            "context": "To get ahead of the curve, authorities"
+          }
+        ]
+      },
       {
         "sentences": [
           "Before booking your next remote work stint in Europe, make sure to jump through the bureaucratic hoops required by the newly launched ETIAS.",
