@@ -3,6 +3,33 @@
     "일상 (Daily Life)": [
       {
         "sentences": [
+          "To stem the rising tide of chronic burnout, urban professionals in London and New York are burning the candle at both ends no longer, opting instead for a four-day focus block.",
+          "As Spotify and Unilever roll out mandatory offline policies, employees are finally learning to draw a hard line in the sand regarding their digital boundaries."
+        ],
+        "sentenceTranslations": [
+          "만성 번아웃의 급증세를 막기 위해, 런던과 뉴욕의 도시 직장인들은 더 이상 양쪽 끝에 불을 붙이며 무리하게 일하지 않고, 대신 4일 집중 블록 제도를 선택하고 있습니다.",
+          "스포티파이와 유니레버가 의무적인 퇴근 후 오프라인 정책을 시행함에 따라, 직원들은 마침내 디지털 경계에 관해 단호한 선을 긋는 법을 배워가고 있습니다."
+        ],
+        "translationHighlights": [
+          "만성 번아웃의 급증세를 막기",
+          "더 이상 무리하게 일하지 않고",
+          "단호한 선을 긋다"
+        ],
+        "newWords": [
+          {
+            "word": "burn the candle at both ends",
+            "meaning": "몸을 돌보지 않고 무리하게 일하다, 밤낮으로 일하다",
+            "context": "are burning the candle at both ends no longer"
+          },
+          {
+            "word": "draw a hard line in the sand",
+            "meaning": "확고한 기준(한계)을 설정하다, 단호한 선을 긋다",
+            "context": "learning to draw a hard line in the sand"
+          }
+        ]
+      },
+      {
+        "sentences": [
           "To keep digital fatigue at bay while working remotely, she decided to pull the plug on constant notifications and embrace asynchronous communication.",
           "Instead of running on fumes to meet unrealistic response times, urban professionals are finally learning to set firm boundaries for their mental well-being."
         ],
@@ -7991,6 +8018,38 @@
       }
     ],
     "비즈니스 (Business)": [
+      {
+        "sentences": [
+          "As the Federal Reserve throws cold water on aggressive rate-cut expectations for early 2027, Anthropic and Siemens are joining forces to steal a march on competitors by deploying autonomous industrial agents.",
+          "By shifting from experimental trials to full-scale factory integration, these enterprises are skating to where the puck is going to be, effectively bypassing traditional supply chain bottlenecks."
+        ],
+        "sentenceTranslations": [
+          "연방준비제도가 2027년 초 공격적인 금리 인하 기대에 찬물을 끼얹는 가운데, 앤스로픽과 지멘스는 자율형 산업용 에이전트를 배치함으로써 경쟁사들보다 한발 앞서 나가기 위해 손을 잡고 있습니다.",
+          "실험적 시험 단계에서 전면적인 공장 통합으로 전환함에 따라, 이 기업들은 공이 굴러갈 곳을 미리 내다보고 움직이며 전통적인 공급망 병목 현상을 효과적으로 우회하고 있습니다."
+        ],
+        "translationHighlights": [
+          "찬물을 끼얹다",
+          "한발 앞서 나가다",
+          "미래를 내다보고 미리 움직이다"
+        ],
+        "newWords": [
+          {
+            "word": "throw cold water on",
+            "meaning": "~에 찬물을 끼얹다, 의욕을 꺾다",
+            "context": "As the Federal Reserve throws cold water on aggressive rate-cut expectations"
+          },
+          {
+            "word": "steal a march on",
+            "meaning": "남보다 한발 앞서다, 선수 치다",
+            "context": "join forces to steal a march on competitors"
+          },
+          {
+            "word": "skate to where the puck is going to be",
+            "meaning": "미래의 변화를 미리 예측하고 선제적으로 대응하다",
+            "context": "these enterprises are skating to where the puck is going to be"
+          }
+        ]
+      },
       {
         "sentences": [
           "As Anthropic shakes things up in its commercial division to rival OpenAI, enterprise tech leaders are reading the tea leaves to anticipate the next big market shift.",
@@ -16216,6 +16275,38 @@
     "여행 (Travel)": [
       {
         "sentences": [
+          "As airlines iron out the kinks with the newly launched ETIAS system this holiday weekend, travelers are advised to secure their pre-travel clearance well in advance.",
+          "Although navigating these digital verification prompts might cause a few hiccups at major hubs like Frankfurt, the shift will ultimately grease the wheels of long-term border security."
+        ],
+        "sentenceTranslations": [
+          "이번 연휴 주말에 새로 도입된 ETIAS 시스템의 시행착오를 항공사들이 원만히 해결하는 동안, 여행객들은 미리 여행 전 승인(ETIAS)을 확실히 받아둘 것이 권장됩니다.",
+          "프랑크푸르트 같은 주요 공항에서 이러한 디지털 확인 절차를 거치며 약간의 차질이 빚어질 수도 있지만, 결국 이 변화는 장기적인 국경 보안을 더욱 원활하게 만들어 줄 것입니다."
+        ],
+        "translationHighlights": [
+          "시행착오를 원만히 해결하다",
+          "약간의 차질",
+          "더욱 원활하게 만들다"
+        ],
+        "newWords": [
+          {
+            "word": "iron out the kinks",
+            "meaning": "문제점이나 시행착오를 해결하다, 바로잡다",
+            "context": "As airlines iron out the kinks with the newly launched ETIAS system"
+          },
+          {
+            "word": "have a few hiccups",
+            "meaning": "사소한 차질이나 문제가 생기다",
+            "context": "might cause a few hiccups at major hubs"
+          },
+          {
+            "word": "grease the wheels",
+            "meaning": "진행을 원활하게 하다, 수월하게 돌아가게 하다",
+            "context": "ultimately grease the wheels of long-term border security"
+          }
+        ]
+      },
+      {
+        "sentences": [
           "As Japan's inbound tourism figures went through the roof this year, historic districts like Gion are bearing the brunt of chronic overcrowding.",
           "To get ahead of the curve, authorities are implementing mandatory digital reservations to steer travelers toward lesser-known regional spots."
         ],
@@ -24125,6 +24216,39 @@
       }
     ],
     "스포츠 및 취미 (Sports & Hobbies)": [
+      {
+        "sentences": [
+          "As winter sports gear sales go through the roof ahead of the Milan-Cortina Games, recreational ski touring has officially hit the big time.",
+          "Riding the crest of a wave after their 3-0 sweep against T1 at IEM Katowice, Team Liquid proved their macro rotations are firing on all cylinders."
+        ],
+        "sentenceTranslations": [
+          "밀라노-코르티나 대회를 앞두고 겨울 스포츠 장비 판매량이 치솟으면서, 레저용 스키 투어링이 드디어 대중적으로 큰 성공을 거두고 있습니다.",
+          "IEM 카토비체에서 T1을 상대로 3대 0 완승을 거두며 기세를 몰아간 팀 리퀴드는 매크로 운영 능력이 완전히 최고조에 달했음을 증명했습니다."
+        ],
+        "translationHighlights": [
+          "판매량이 치솟으면서",
+          "대중적으로 큰 성공을 거두고 있습니다",
+          "기세를 몰아간",
+          "최고조에 달했음을"
+        ],
+        "newWords": [
+          {
+            "word": "go through the roof",
+            "meaning": "치솟다, 엄청나게 오르다",
+            "context": "winter sports gear sales go through the roof"
+          },
+          {
+            "word": "hit the big time",
+            "meaning": "대성공을 거두다, 주류 무대에 데뷔하다",
+            "context": "ski touring has officially hit the big time"
+          },
+          {
+            "word": "fire on all cylinders",
+            "meaning": "완벽하게 원활히 돌아가다, 최고조로 작동하다",
+            "context": "macro rotations are firing on all cylinders"
+          }
+        ]
+      },
       {
         "sentences": [
           "As competitive video gaming finally steps into the Olympic spotlight, industry veterans are betting that the upcoming Riyadh events will raise the bar for global tournaments.",
