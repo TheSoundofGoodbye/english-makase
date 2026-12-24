@@ -3,6 +3,39 @@
     "일상 (Daily Life)": [
       {
         "sentences": [
+          "With skyrocketing utility bills tightening our belts this winter, learning to optimize a smart thermostat is a drop in the ocean, but every little bit counts.",
+          "Instead of taking a financial hit from the heating spike, we should leverage home automation to keep our budgets afloat."
+        ],
+        "sentenceTranslations": [
+          "이번 겨울 치솟는 공과금으로 지갑이 얇아진 상황에서, 스마트 온도 조절기를 최적화하는 것은 새 발의 피일 수 있지만 티끌 모아 태산입니다.",
+          "난방비 폭탄을 맞고 재정적 타격을 입는 대신, 홈 자동화를 활용하여 우리의 예산을 건실하게 유지해야 합니다."
+        ],
+        "translationHighlights": [
+          "지갑이 얇아진 상황",
+          "새 발의 피",
+          "재정적 타격을 입는 대신",
+          "예산을 건실하게 유지하다"
+        ],
+        "newWords": [
+          {
+            "word": "tighten our belts",
+            "meaning": "비용을 줄이다, 지갑을 닫다",
+            "context": "utility bills tightening our belts this winter"
+          },
+          {
+            "word": "a drop in the ocean",
+            "meaning": "새 발의 피, 아주 적은 양",
+            "context": "thermostat is a drop in the ocean"
+          },
+          {
+            "word": "take a hit",
+            "meaning": "타격을 입다, 손실을 보다",
+            "context": "taking a financial hit from the heating spike"
+          }
+        ]
+      },
+      {
+        "sentences": [
           "To stem the rising tide of chronic burnout, urban professionals in London and New York are burning the candle at both ends no longer, opting instead for a four-day focus block.",
           "As Spotify and Unilever roll out mandatory offline policies, employees are finally learning to draw a hard line in the sand regarding their digital boundaries."
         ],
@@ -8018,6 +8051,38 @@
       }
     ],
     "비즈니스 (Business)": [
+      {
+        "sentences": [
+          "As OpenAI and SoftBank join forces to build advanced chip facilities in Southeast Asia, tech giants are leaving nothing to chance by securing dedicated silicon infrastructure ahead of the curve.",
+          "With global supply chains undergoing a seismic shift, industry leaders realize that waiting for regulatory hurdles to clear would mean missing the boat on next-generation artificial intelligence."
+        ],
+        "sentenceTranslations": [
+          "OpenAI와 소프트뱅크가 동남아시아에 첨단 반도체 시설을 짓기 위해 손을 잡으면서, 거대 기술 기업들은 한발 앞서 전용 실리콘 인프라를 확보함으로써 만일의 사태에 철저히 대비하고 있습니다.",
+          "글로벌 공급망이 대지진과 같은 대변혁을 겪는 상황에서, 업계 리더들은 규제 장벽이 해소되기를 기다리는 것이 차세대 인공지능 분야에서 절호의 기회를 놓치는 것임을 깨닫고 있습니다."
+        ],
+        "translationHighlights": [
+          "만일의 사태에 철저히 대비하다",
+          "한발 앞서",
+          "절호의 기회를 놓치다"
+        ],
+        "newWords": [
+          {
+            "word": "leave nothing to chance",
+            "meaning": "만일의 사태에 철저히 대비하다, 우연에 맡기지 않다",
+            "context": "tech giants are leaving nothing to chance by securing dedicated silicon infrastructure"
+          },
+          {
+            "word": "ahead of the curve",
+            "meaning": "남보다 앞서서, 시대의 흐름을 앞서",
+            "context": "securing dedicated silicon infrastructure ahead of the curve"
+          },
+          {
+            "word": "miss the boat",
+            "meaning": "(절호의) 기회를 놓치다",
+            "context": "would mean missing the boat on next-generation artificial intelligence"
+          }
+        ]
+      },
       {
         "sentences": [
           "As the Federal Reserve throws cold water on aggressive rate-cut expectations for early 2027, Anthropic and Siemens are joining forces to steal a march on competitors by deploying autonomous industrial agents.",
@@ -16275,6 +16340,33 @@
     "여행 (Travel)": [
       {
         "sentences": [
+          "Airlines are racing against the clock to integrate self-service kiosks before the EU's long-delayed biometric border system creates catastrophic bottlenecks next winter.",
+          "Meanwhile, Kyoto's municipal government is taking matters into its own hands by expanding resident-only bus zones to curb record-breaking tourist congestion."
+        ],
+        "sentenceTranslations": [
+          "항공사들은 유럽연합의 거듭 연기된 생체 인식 국경 시스템이 내년 겨울 대참사를 빚을 만한 병목 현상을 일으키기 전에 셀프서비스 키오스크를 통합하느라 시간 다툼을 벌이고 있습니다.",
+          "한편, 교토시 정부는 사태를 직접 수습하기 위해 주민 전용 버스 구역을 추가로 확대하여 기록적인 관광객 혼잡을 억제하고 있습니다."
+        ],
+        "translationHighlights": [
+          "시간 다툼을 벌이다",
+          "사태를 직접 수습하다",
+          "혼잡을 억제하다"
+        ],
+        "newWords": [
+          {
+            "word": "race against the clock",
+            "meaning": "시간 다투어 서두르다",
+            "context": "Airlines are racing against the clock to integrate self-service kiosks"
+          },
+          {
+            "word": "take matters into one's own hands",
+            "meaning": "(남이 안 하니) 직접 나서서 처리하다, 사태를 직접 수습하다",
+            "context": "Kyoto's municipal government is taking matters into its own hands"
+          }
+        ]
+      },
+      {
+        "sentences": [
           "As airlines iron out the kinks with the newly launched ETIAS system this holiday weekend, travelers are advised to secure their pre-travel clearance well in advance.",
           "Although navigating these digital verification prompts might cause a few hiccups at major hubs like Frankfurt, the shift will ultimately grease the wheels of long-term border security."
         ],
@@ -24216,6 +24308,38 @@
       }
     ],
     "스포츠 및 취미 (Sports & Hobbies)": [
+      {
+        "sentences": [
+          "Team Liquid pulled off a nail-biter of a match against Fnatic at the Katowice playoffs last night, keeping fans on the edge of their seats until the very end.",
+          "Meanwhile, tabletop gaming enthusiasts came out of the woodwork as Gen Con badge sales shattered previous records in a matter of minutes."
+        ],
+        "sentenceTranslations": [
+          "팀 리퀴드가 어젯밤 카토비케 플레이오프에서 프나틱을 상대로 피를 말리는 명승부를 펼치며 팬들을 끝까지 손에 땀을 쥐게 만들었습니다.",
+          "한편, 젠컨 입장권 판매가 불과 몇 분 만에 기존 기록을 갈아치우면서 숨어 있던 보드게임 마니아들이 대거 모습을 드러냈습니다."
+        ],
+        "translationHighlights": [
+          "피를 말리는 명승부",
+          "손에 땀을 쥐게",
+          "숨어 있던 ~들이 대거 모습을 드러내다"
+        ],
+        "newWords": [
+          {
+            "word": "pull off a nail-biter",
+            "meaning": "아슬아슬하게(피를 말리며) 승리를 거두다",
+            "context": "Team Liquid pulled off a nail-biter of a match"
+          },
+          {
+            "word": "on the edge of one's seat",
+            "meaning": "손에 땀을 쥐고(흥분해서) 지켜보는",
+            "context": "keeping fans on the edge of their seats"
+          },
+          {
+            "word": "come out of the woodwork",
+            "meaning": "(평소엔 안 보이다가) 갑자기 튀어나오다[나타나다]",
+            "context": "tabletop gaming enthusiasts came out of the woodwork"
+          }
+        ]
+      },
       {
         "sentences": [
           "As winter sports gear sales go through the roof ahead of the Milan-Cortina Games, recreational ski touring has officially hit the big time.",
