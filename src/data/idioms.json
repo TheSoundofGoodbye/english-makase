@@ -3,6 +3,38 @@
     "일상 (Daily Life)": [
       {
         "sentences": [
+          "As holiday travel hit a fever pitch today, airports were bursting at the seams with millions of passengers navigating the festive bustle.",
+          "To stay afloat amid relentless seasonal inflation, a large chunk of consumers turned to buy-now-pay-later services to stretch every dollar."
+        ],
+        "sentenceTranslations": [
+          "오늘 휴가철 여행이 절정에 달하면서 공항은 북적거리는 승객들로 인산인해를 이루었다.",
+          "끊임없는 계절 물가 상승 속에서 재정을 유지하기 위해, 상당수의 소비자들이 선구매 후결제 서비스를 이용하여 쌈지돈을 아껴 썼다."
+        ],
+        "translationHighlights": [
+          "인산인해를 이루었다",
+          "재정을 유지하기 위해",
+          "쌈지돈을 아껴 썼다"
+        ],
+        "newWords": [
+          {
+            "word": "hit a fever pitch",
+            "meaning": "최고조에 달하다, 열기가 극에 달하다",
+            "context": "As holiday travel hit a fever pitch today"
+          },
+          {
+            "word": "bursting at the seams",
+            "meaning": "사람이 꽉 차서 터질 지경인, 대만원을 이루는",
+            "context": "airports were bursting at the seams"
+          },
+          {
+            "word": "stay afloat",
+            "meaning": "(경제적으로) 겨우 파산을 면하다, 재정을 유지하다",
+            "context": "To stay afloat amid relentless seasonal inflation"
+          }
+        ]
+      },
+      {
+        "sentences": [
           "With skyrocketing utility bills tightening our belts this winter, learning to optimize a smart thermostat is a drop in the ocean, but every little bit counts.",
           "Instead of taking a financial hit from the heating spike, we should leverage home automation to keep our budgets afloat."
         ],
@@ -8051,6 +8083,38 @@
       }
     ],
     "비즈니스 (Business)": [
+      {
+        "sentences": [
+          "As global markets closed out the year on a strong note, tech giants didn't rest on their laurels and instead doubled down on custom hardware deployment.",
+          "Reflecting on the shifting macroeconomic landscape, top strategists noted that corporate resilience consistently defied consensus expectations against all odds."
+        ],
+        "sentenceTranslations": [
+          "글로벌 증시가 견조한 분위기 속에 연말을 마감한 가운데, 기술 대기업들은 안주하지 않고 맞춤형 하드웨어 구축에 더욱 박차를 가했습니다.",
+          "변화하는 거시경제 환경을 반영하듯, 주요 전략가들은 기업의 회복력이 온갖 역경 속에서도 시장의 일반적 예상을 꾸준히 뛰어넘었다고 평가했습니다."
+        ],
+        "translationHighlights": [
+          "안주하지 않고",
+          "박차를 가했습니다",
+          "온갖 역경 속에서도"
+        ],
+        "newWords": [
+          {
+            "word": "rest on one's laurels",
+            "meaning": "과거의 성공에 안주하다",
+            "context": "tech giants didn't rest on their laurels"
+          },
+          {
+            "word": "double down on",
+            "meaning": "~에 훨씬 더 매진하다, 박차를 가하다",
+            "context": "doubled down on custom hardware deployment"
+          },
+          {
+            "word": "against all odds",
+            "meaning": "온갖 역경을 딛고, 예상외로",
+            "context": "defied consensus expectations against all odds"
+          }
+        ]
+      },
       {
         "sentences": [
           "As OpenAI and SoftBank join forces to build advanced chip facilities in Southeast Asia, tech giants are leaving nothing to chance by securing dedicated silicon infrastructure ahead of the curve.",
@@ -16340,6 +16404,33 @@
     "여행 (Travel)": [
       {
         "sentences": [
+          "As Europe rolls out its biometric Entry/Exit System, holiday travelers are adapting to the digital transition on the fly, keeping air traffic moving smoothly despite the tech upgrade.",
+          "Riding the crest of a record-breaking 8 percent surge in holiday bookings, global passenger demand proved remarkably resilient against any potential bottlenecks at the gates."
+        ],
+        "sentenceTranslations": [
+          "유럽연합이 생체 인식 출입국 관리 시스템을 도입함에 따라, 휴가철 여행객들은 기술 업그레이드에도 불구하고 즉석에서 디지털 전환에 적응하며 항공 교통을 원활하게 유지하고 있습니다.",
+          "휴가철 예약이 8%라는 기록적인 급증세의 정점을 타며, 전 세계 승객 수요는 게이트에서의 잠재적인 병목 현상에도 놀라울 정도로 탄력적인 모습을 입증했습니다."
+        ],
+        "translationHighlights": [
+          "즉석에서 적응하며",
+          "기록적인 급증세의 정점을 타며",
+          "놀라울 정도로 탄력적인"
+        ],
+        "newWords": [
+          {
+            "word": "on the fly",
+            "meaning": "즉석에서, 바쁘게 (미리 준비하지 않고 상황에 맞춰)",
+            "context": "travelers are adapting to the digital transition on the fly"
+          },
+          {
+            "word": "ride the crest of",
+            "meaning": "최고조에 달하다, 전성기를 타다",
+            "context": "Riding the crest of a record-breaking 8 percent surge"
+          }
+        ]
+      },
+      {
+        "sentences": [
           "Airlines are racing against the clock to integrate self-service kiosks before the EU's long-delayed biometric border system creates catastrophic bottlenecks next winter.",
           "Meanwhile, Kyoto's municipal government is taking matters into its own hands by expanding resident-only bus zones to curb record-breaking tourist congestion."
         ],
@@ -24308,6 +24399,33 @@
       }
     ],
     "스포츠 및 취미 (Sports & Hobbies)": [
+      {
+        "sentences": [
+          "As Mikaela Shiffrin carved her way to her record-extending 98th World Cup victory in St. Moritz, she proved she is still operating at the top of her game just ahead of the Olympic season.",
+          "Meanwhile, in Seoul, T1 completely stole the show with a dominant 2-0 sweep against Team Liquid during the dramatic group stage of the Esports World Championship."
+        ],
+        "sentenceTranslations": [
+          "미카엘라 쉬프린이 생모리츠에서 기록을 경신하며 통산 98번째 월드컵 우승을 향해 멋지게 질주하면서, 올림픽 시즌을 코앞에 두고 여전히 최고의 기량을 발휘하고 있음을 증명했습니다.",
+          "한편 서울에서는 리그 오브 레전드 월드 챔피언십의 극적인 조별 리그 경기 중 T1이 팀 리퀴드를 상대로 압도적인 2대 0 완승을 거두며 단연 주목을 사로잡았습니다."
+        ],
+        "translationHighlights": [
+          "최고의 기량을 발휘하다",
+          "기록을 경신하다",
+          "주목을 사로잡다"
+        ],
+        "newWords": [
+          {
+            "word": "at the top of one's game",
+            "meaning": "최고의 기량을 발휘하여, 가장 잘나가는",
+            "context": "operating at the top of her game"
+          },
+          {
+            "word": "steal the show",
+            "meaning": "이목을 집중시키다, 단연 돋보이다",
+            "context": "T1 completely stole the show"
+          }
+        ]
+      },
       {
         "sentences": [
           "Team Liquid pulled off a nail-biter of a match against Fnatic at the Katowice playoffs last night, keeping fans on the edge of their seats until the very end.",
