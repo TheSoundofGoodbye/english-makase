@@ -3,6 +3,38 @@
     "일상 (Daily Life)": [
       {
         "sentences": [
+          "To shake off digital burnout, Gen Z freelancers are ditching their screens and flocking to analog hubs in droves.",
+          "Rather than buying into fast fashion this holiday season, urbanites decided to buck the trend by organizing peer-to-peer clothing swaps."
+        ],
+        "sentenceTranslations": [
+          "디지털 번아웃을 떨쳐내기 위해, Z세대 프리랜서들이 화면을 멀리하고 아날로그 허브로 떼 지어 몰려들고 있습니다.",
+          "이번 연휴 시즌에 패스트 패션에 현혹되는 대신, 도시 거주자들이 의류 물물교환을 주최하며 기존 트렌드에 과감히 역행했습니다."
+        ],
+        "translationHighlights": [
+          "디지털 번아웃을 떨쳐내기 위해",
+          "떼 지어 몰려들고 있습니다",
+          "기존 트렌드에 과감히 역행했습니다"
+        ],
+        "newWords": [
+          {
+            "word": "shake off",
+            "meaning": "(나쁜 기운, 피로, 습관 등을) 떨쳐내다[벗어나다]",
+            "context": "To shake off digital burnout"
+          },
+          {
+            "word": "in droves",
+            "meaning": "떼 지어, 몰려들어서",
+            "context": "flocking to analog hubs in droves"
+          },
+          {
+            "word": "buck the trend",
+            "meaning": "역행하다, (일반적인 추세나 관행에) 반기를 들다",
+            "context": "decided to buck the trend"
+          }
+        ]
+      },
+      {
+        "sentences": [
           "As holiday travel hit a fever pitch today, airports were bursting at the seams with millions of passengers navigating the festive bustle.",
           "To stay afloat amid relentless seasonal inflation, a large chunk of consumers turned to buy-now-pay-later services to stretch every dollar."
         ],
@@ -8083,6 +8115,33 @@
       }
     ],
     "비즈니스 (Business)": [
+      {
+        "sentences": [
+          "Buoyed by the recent semiconductor trade pacts, the market is riding high as global trading resumes after the holiday lull.",
+          "Meanwhile, OpenAI's pivot to edge computing throws down the gauntlet for competitors racing to run foundational models locally."
+        ],
+        "sentenceTranslations": [
+          "최근 반도체 무역 협정에 고무되어, 시장은 휴일 소강상태 이후 글로벌 거래가 재개됨에 따라 한껏 고조되어 있습니다.",
+          "한편, 엣지 컴퓨팅으로의 오픈에이아이의 전략적 전환은 로컬 기기에서 파운데이션 모델을 구동하기 위해 경쟁하는 라이벌들에게 거센 도전장을 내밀고 있습니다."
+        ],
+        "translationHighlights": [
+          "한껏 고조되어 있습니다",
+          "거센 도전장을 내밀고 있습니다",
+          "전략적 전환"
+        ],
+        "newWords": [
+          {
+            "word": "riding high",
+            "meaning": "신나 있는, 기세가 등등한, 호조를 보이는",
+            "context": "the market is riding high as global trading resumes"
+          },
+          {
+            "word": "throws down the gauntlet",
+            "meaning": "도전장을 내밀다, 정정당당하게 싸움을 걸다",
+            "context": "OpenAI's pivot to edge computing throws down the gauntlet for competitors"
+          }
+        ]
+      },
       {
         "sentences": [
           "As global markets closed out the year on a strong note, tech giants didn't rest on their laurels and instead doubled down on custom hardware deployment.",
@@ -16404,6 +16463,38 @@
     "여행 (Travel)": [
       {
         "sentences": [
+          "To spread out the record-breaking influx of tourists and breathe new life into rural prefectures, the government is rolling out regional bullet train passes.",
+          "Major airlines are banking on this decentralization trend by opening direct secondary routes, steering travelers away from overcrowded hotspots."
+        ],
+        "sentenceTranslations": [
+          "기록적인 관광객 유입을 분산시키고 지방 소도시들에 새로운 활력을 불어넣기 위해, 정부가 광역 신칸센 패스를 출시하고 있습니다.",
+          "대형 항공사들은 여행객들을 과밀화된 명소에서 멀어지게 유도하며 직항 지방 노선을 개설하는 이 탈중앙화 트렌드에 기대를 걸고 있습니다."
+        ],
+        "translationHighlights": [
+          "기록적인 관광객 유입을 분산시키고",
+          "새로운 활력을 불어넣기 위해",
+          "탈중앙화 트렌드에 기대를 걸고 있습니다"
+        ],
+        "newWords": [
+          {
+            "word": "breathe new life into",
+            "meaning": "새로운 활력을 불어넣다, 생기를 불어넣다",
+            "context": "breathe new life into rural prefectures"
+          },
+          {
+            "word": "bank on",
+            "meaning": "~에 기대를 걸다, 확신하다",
+            "context": "Major airlines are banking on this decentralization trend"
+          },
+          {
+            "word": "steering ... away from",
+            "meaning": "~를 (~에서) 멀어지게 유도하다, 돌리다",
+            "context": "steering travelers away from overcrowded hotspots"
+          }
+        ]
+      },
+      {
+        "sentences": [
           "As Europe rolls out its biometric Entry/Exit System, holiday travelers are adapting to the digital transition on the fly, keeping air traffic moving smoothly despite the tech upgrade.",
           "Riding the crest of a record-breaking 8 percent surge in holiday bookings, global passenger demand proved remarkably resilient against any potential bottlenecks at the gates."
         ],
@@ -24399,6 +24490,37 @@
       }
     ],
     "스포츠 및 취미 (Sports & Hobbies)": [
+      {
+        "sentences": [
+          "By locking in Faker through the 2026 season, T1 has doubled down on its winning formula, ensuring the legendary mid-laner remains at the absolute helm of the team.",
+          "Meanwhile, as ticket sales for the Hahnenkamm races go through the roof, organizers are riding the crest of a wave with massive crowds flocking to Kitzbühel."
+        ],
+        "sentenceTranslations": [
+          "2026시즌까지 페이커와의 계약을 확정 지음으로써, T1은 승리 공식에 더욱 박차를 가하며 전설적인 미드라이너가 팀의 절대적인 지휘봉을 계속 잡도록 보장했습니다.",
+          "한편, 하넨캄 경기의 티켓 판매량이 치솟으면서 주최측은 엄청난 관중이 키츠뷔엘로 몰려드는 가운데 최고의 전성기를 누리고 있습니다."
+        ],
+        "translationHighlights": [
+          "승리 공식에 더욱 박차를 가하며",
+          "최고의 전성기를 누리고 있습니다"
+        ],
+        "newWords": [
+          {
+            "word": "double down on",
+            "meaning": "~에 훨씬 더 매진하다, 박차를 가하다",
+            "context": "T1 has doubled down on its winning formula"
+          },
+          {
+            "word": "at the helm",
+            "meaning": "지휘하여, 책임져서, 실권을 잡고",
+            "context": "remains at the absolute helm of the team"
+          },
+          {
+            "word": "ride the crest of a wave",
+            "meaning": "큰 성공을 거두다, 최고의 전성기를 누리다",
+            "context": "organizers are riding the crest of a wave"
+          }
+        ]
+      },
       {
         "sentences": [
           "As Mikaela Shiffrin carved her way to her record-extending 98th World Cup victory in St. Moritz, she proved she is still operating at the top of her game just ahead of the Olympic season.",
