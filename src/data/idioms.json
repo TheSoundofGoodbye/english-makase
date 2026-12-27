@@ -3,6 +3,38 @@
     "일상 (Daily Life)": [
       {
         "sentences": [
+          "Ditching the traditional rat race of chasing mortgages, millennials are trading square footage for experiential micro-vacations to protect their cognitive bandwidth.",
+          "Capitalizing on this massive shift away from heavy overhead, lifestyle brands are stepping up to the plate by offering minimalist tiny homes for digital detoxes."
+        ],
+        "sentenceTranslations": [
+          "주택담보대출을 쫓는 전통적인 쳇바퀴 같은 삶을 버리고, 밀레니얼 세대들은 인지적 여유를 지키기 위해 평수를 포기하고 경험 위주의 마이크로 휴가를 선택하고 있습니다.",
+          "막대한 고정 비용에서 벗어나려는 이러한 거대한 변화를 발판 삼아, 라이프스타일 브랜드들은 디지털 디톡스를 위한 미니멀리스트 소형 주택을 선보이며 적극적으로 나서고 있습니다."
+        ],
+        "translationHighlights": [
+          "쳇바퀴 같은 삶을 버리고",
+          "인지적 여유를 지키기 위해",
+          "적극적으로 나서고 있습니다"
+        ],
+        "newWords": [
+          {
+            "word": "rat race",
+            "meaning": "끝없는 경쟁, 쳇바퀴 돌듯 바쁘기만 한 삶",
+            "context": "Ditching the traditional rat race"
+          },
+          {
+            "word": "cognitive bandwidth",
+            "meaning": "생각하고 집중할 수 있는 정신적 여유[용량]",
+            "context": "to protect their cognitive bandwidth"
+          },
+          {
+            "word": "step up to the plate",
+            "meaning": "나서서 책임을 지다, 적극적으로 대처하다",
+            "context": "lifestyle brands are stepping up to the plate"
+          }
+        ]
+      },
+      {
+        "sentences": [
           "To shake off digital burnout, Gen Z freelancers are ditching their screens and flocking to analog hubs in droves.",
           "Rather than buying into fast fashion this holiday season, urbanites decided to buck the trend by organizing peer-to-peer clothing swaps."
         ],
@@ -8115,6 +8147,38 @@
       }
     ],
     "비즈니스 (Business)": [
+      {
+        "sentences": [
+          "As semiconductor shipments rebound and Anthropic joins forces with Siemens to roll out factory floor LLMs, market players are finally stepping out of the shadows of supply chain uncertainty.",
+          "While some skeptics advise holding back until the dust settles, forward-thinking enterprises are seizing the moment to bake real-time cognitive reasoning directly into industrial automation."
+        ],
+        "sentenceTranslations": [
+          "반도체 선적이 반등하고 앤스로픽이 지멘스와 손잡고 공장 현장용 LLM을 출시함에 따라, 시장 참여자들이 마침내 공급망 불확실성의 그늘에서 벗어나고 있습니다.",
+          "일부 회의론자들이 상황이 진정될 때까지 기다릴 것을 조언하는 반면, 선구적인 기업들은 실시간 인지 추론을 산업 자동화에 직접 녹여내며 기회를 붙잡고 있습니다."
+        ],
+        "translationHighlights": [
+          "그늘에서 벗어나고 있습니다",
+          "상황이 진정될 때까지",
+          "기회를 붙잡고 있습니다"
+        ],
+        "newWords": [
+          {
+            "word": "stepping out of the shadows",
+            "meaning": "어려움이나 불확실성에서 벗어나 활기를 되찾다",
+            "context": "market players are finally stepping out of the shadows of supply chain uncertainty"
+          },
+          {
+            "word": "until the dust settles",
+            "meaning": "상황이 진정되고 명확해질 때까지",
+            "context": "holding back until the dust settles"
+          },
+          {
+            "word": "seizing the moment",
+            "meaning": "절호의 기회를 포착하다, 순간을 놓치지 않고 잡다",
+            "context": "forward-thinking enterprises are seizing the moment"
+          }
+        ]
+      },
       {
         "sentences": [
           "Buoyed by the recent semiconductor trade pacts, the market is riding high as global trading resumes after the holiday lull.",
@@ -16463,6 +16527,38 @@
     "여행 (Travel)": [
       {
         "sentences": [
+          "As autumn visitor numbers in Japan blew the doors off pre-pandemic levels, travelers began flocking off the beaten path to explore charming secondary cities.",
+          "To cope with the influx, local authorities decided to take the bull by the horns by rolling out a smart reservation system in the historic Gion district."
+        ],
+        "sentenceTranslations": [
+          "일본의 가을 관광객 수가 팬데믹 이전 수준을 가볍게 경신하면서, 여행객들은 붐비는 곳을 벗어나 매력적인 중소 도시들을 탐방하기 시작했습니다.",
+          "밀려드는 관광객에 대처하기 위해, 지방 자치 단체는 역사적인 기온 지구에 스마트 예약 시스템을 도입하며 정면으로 난관을 해결하기로 결정했습니다."
+        ],
+        "translationHighlights": [
+          "가볍게 경신하다",
+          "붐비는 곳을 벗어나",
+          "정면으로 난관을 해결하다"
+        ],
+        "newWords": [
+          {
+            "word": "blow the doors off",
+            "meaning": "기대치나 이전 기록을 단숨에 훨씬 뛰어넘다[경신하다]",
+            "context": "visitor numbers in Japan blew the doors off pre-pandemic levels"
+          },
+          {
+            "word": "off the beaten path",
+            "meaning": "사람들이 잘 찾지 않는, 한적한, 대중적인 관광지에서 벗어난",
+            "context": "travelers began flocking off the beaten path"
+          },
+          {
+            "word": "take the bull by the horns",
+            "meaning": "어려운 상황을 회피하지 않고 정면으로 맞서다[과감히 해결하다]",
+            "context": "local authorities decided to take the bull by the horns"
+          }
+        ]
+      },
+      {
+        "sentences": [
           "To spread out the record-breaking influx of tourists and breathe new life into rural prefectures, the government is rolling out regional bullet train passes.",
           "Major airlines are banking on this decentralization trend by opening direct secondary routes, steering travelers away from overcrowded hotspots."
         ],
@@ -24490,6 +24586,38 @@
       }
     ],
     "스포츠 및 취미 (Sports & Hobbies)": [
+      {
+        "sentences": [
+          "Team Liquid pulled out all the stops during the tense five-game series to claim their second Worlds title, proving their synergy was firing on all cylinders.",
+          "Meanwhile, Arsenal is tightening its belt with a strict £45 million transfer cap this January to stay well within UEFA's financial sustainability lines."
+        ],
+        "sentenceTranslations": [
+          "팀 리퀴드는 긴장감 넘치는 5판 3선승제 경기에서 모든 역량을 총동원하여 두 번째 월즈 우승을 차지했고, 팀워크가 완벽하게 최고조로 작동하고 있음을 증명했습니다.",
+          "한편, 아스널은 UEFA의 재정 지속 가능성 규정을 철저히 준수하기 위해 다가오는 1월 이적시장에서 4,500만 파운드의 엄격한 예산 한도를 두고 지출을 꽉 조이고 있습니다."
+        ],
+        "translationHighlights": [
+          "모든 역량을 총동원하여",
+          "완벽하게 최고조로 작동하고",
+          "지출을 꽉 조이고 있습니다"
+        ],
+        "newWords": [
+          {
+            "word": "pull out all the stops",
+            "meaning": "모든 수단과 방법을 동원하다, 온 힘을 쏟다",
+            "context": "Team Liquid pulled out all the stops during the tense five-game series"
+          },
+          {
+            "word": "fire on all cylinders",
+            "meaning": "최상의 상태로 원활하게 돌아가다, 전력을 다해 작동하다",
+            "context": "proving their synergy was firing on all cylinders"
+          },
+          {
+            "word": "tighten one's belt",
+            "meaning": "허를 졸라매다, 지출을 줄이다, 긴축 재정을 하다",
+            "context": "Arsenal is tightening its belt with a strict £45 million transfer cap"
+          }
+        ]
+      },
       {
         "sentences": [
           "By locking in Faker through the 2026 season, T1 has doubled down on its winning formula, ensuring the legendary mid-laner remains at the absolute helm of the team.",
