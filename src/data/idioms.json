@@ -3,6 +3,39 @@
     "일상 (Daily Life)": [
       {
         "sentences": [
+          "To beat the winter blues and escape remote work isolation, urban professionals are flocking to local YMCAs, turning a quick fix for loneliness into a bustling daytime co-working hub.",
+          "While some are burning the candle at both ends to adjust their circadian rhythms with smart lighting, others are effortlessly padding their savings by rolling up their daily coffee expenses into Treasury bills."
+        ],
+        "sentenceTranslations": [
+          "겨울철 우울감을 극복하고 재택근무의 고립감에서 벗어나기 위해, 도시 직장인들이 지역 YMCA로 몰려들며 외로움을 달래기 위한 임시방편을 활기찬 주간 공유 오피스 허브로 탈바꿈시키고 있습니다.",
+          "어떤 이들은 스마트 조명으로 생체 리듬을 맞추려 주야로 애를 쓰는 반면, 또 다른 이들은 매일 마시는 커피 지출을 국채 투자로 전환하며 손쉽게 비상금을 불려 나가고 있습니다."
+        ],
+        "translationHighlights": [
+          "겨울철 우울감",
+          "임시방편",
+          "주야로 애를 쓰다",
+          "손쉽게 비상금을 불려 나가다"
+        ],
+        "newWords": [
+          {
+            "word": "beat the winter blues",
+            "meaning": "겨울철 우울감을 극복하다",
+            "context": "To beat the winter blues and escape remote work isolation"
+          },
+          {
+            "word": "burn the candle at both ends",
+            "meaning": "몸을 아끼지 않고 주야로 무리하게 일하다/애쓰다",
+            "context": "While some are burning the candle at both ends to adjust"
+          },
+          {
+            "word": "pad one's savings",
+            "meaning": "저축액을 불리다/두둑하게 하다",
+            "context": "effortlessly padding their savings by rolling up"
+          }
+        ]
+      },
+      {
+        "sentences": [
           "Ditching the traditional rat race of chasing mortgages, millennials are trading square footage for experiential micro-vacations to protect their cognitive bandwidth.",
           "Capitalizing on this massive shift away from heavy overhead, lifestyle brands are stepping up to the plate by offering minimalist tiny homes for digital detoxes."
         ],
@@ -24586,6 +24619,34 @@
       }
     ],
     "스포츠 및 취미 (Sports & Hobbies)": [
+      {
+        "sentences": [
+          "Team Liquid played their cards right during the IEM finals in Katowice, dismantling G2 Esports with a clinical 3-1 victory that left their opponents' economy in complete ruins.",
+          "Riding the crest of a wave from unprecedented winter tourism in Zermatt, outdoor outfitters watched their backcountry gear sales surge by fifteen percent this quarter."
+        ],
+        "sentenceTranslations": [
+          "팀 리퀴드는 카토비체에서 열린 IEM 결승전에서 적절한 전략을 구사하며 G2 e스포츠를 3대 1이라는 압도적인 승리로 제압했고, 그 결과 상대 팀의 자산 운용을 완전히 무너뜨렸습니다.",
+          "체르마트의 전례 없는 겨울 관광 열풍을 타고, 아웃도어 의류 업체들은 이번 분기 오지 탐험용 장비 판매량이 15퍼센트 급증하는 것을 지켜보았습니다."
+        ],
+        "translationHighlights": [
+          "적절한 전략을 구사하며",
+          "압도적인 승리로 제압했고",
+          "열풍을 타고",
+          "급증하는 것을 지켜보았습니다"
+        ],
+        "newWords": [
+          {
+            "word": "play one's cards right",
+            "meaning": "적절한 전략을 쓰다, 기회를 잘 살리다",
+            "context": "Team Liquid played their cards right during the IEM finals"
+          },
+          {
+            "word": "ride the crest of a wave",
+            "meaning": "한창 호황을 누리다, 성공의 파도를 타다",
+            "context": "Riding the crest of a wave from unprecedented winter tourism"
+          }
+        ]
+      },
       {
         "sentences": [
           "Team Liquid pulled out all the stops during the tense five-game series to claim their second Worlds title, proving their synergy was firing on all cylinders.",
