@@ -3,6 +3,38 @@
     "일상 (Daily Life)": [
       {
         "sentences": [
+          "To break free from algorithmic overload, a growing number of urban professionals are deciding to pull the plug every weekend.",
+          "Instead of getting sucked into the digital vortex, they are intentionally giving their screens the cold shoulder to combat modern fatigue."
+        ],
+        "sentenceTranslations": [
+          "알고리즘의 과부하에서 벗어나기 위해, 점점 더 많은 도시 전문직 종사자들이 매주 주말 디지털 기기와의 연결을 끊기로 결심하고 있습니다.",
+          "디지털 소용돌이에 휘말리는 대신, 그들은 현대적 피로감에 맞서기 위해 의도적으로 스마트폰 화면을 멀리하고 있습니다."
+        ],
+        "translationHighlights": [
+          "알고리즘의 과부하",
+          "연결을 끊기로 결심하다",
+          "스마트폰 화면을 멀리하고 있다"
+        ],
+        "newWords": [
+          {
+            "word": "pull the plug",
+            "meaning": "전원을 뽑다, (활동·지원 등을) 중단하다, 그만두다",
+            "context": "deciding to pull the plug every weekend"
+          },
+          {
+            "word": "get sucked into",
+            "meaning": "(-에) 말려들다, 푹 빠지게 되다",
+            "context": "Instead of getting sucked into the digital vortex"
+          },
+          {
+            "word": "give someone/something the cold shoulder",
+            "meaning": "냉대하다, 쌀쌀맞게 대하다, 멀리하다",
+            "context": "giving their screens the cold shoulder"
+          }
+        ]
+      },
+      {
+        "sentences": [
           "To beat the winter blues and escape remote work isolation, urban professionals are flocking to local YMCAs, turning a quick fix for loneliness into a bustling daytime co-working hub.",
           "While some are burning the candle at both ends to adjust their circadian rhythms with smart lighting, others are effortlessly padding their savings by rolling up their daily coffee expenses into Treasury bills."
         ],
@@ -8180,6 +8212,38 @@
       }
     ],
     "비즈니스 (Business)": [
+      {
+        "sentences": [
+          "As the EU's strict AI compliance levies began to bite this morning, enterprise giants realized they had to move the needle on regulatory adaptation rather than just raw top-line growth.",
+          "Meanwhile, climate-tech startups are riding the coattails of surging investor interest, securing massive funding rounds amidst a shifting market landscape."
+        ],
+        "sentenceTranslations": [
+          "오늘 아침 EU의 엄격한 인공지능 규제 부과금이 본격적인 타격을 주기 시작하면서, 대기업들은순매출 성장뿐만 아니라 규제 적응 측면에서도 가시적인 성과를 내야 한다는 사실을 깨달았습니다.",
+          "한편 기후 테크 스타트업들은 급증하는 투자자들의 관심에 편승하여, 급변하는 시장 환경 속에서도 대규모 투자 유치에 성공하고 있습니다."
+        ],
+        "translationHighlights": [
+          "타격을 주기 시작하다",
+          "가시적인 성과를 내다",
+          "편승하여"
+        ],
+        "newWords": [
+          {
+            "word": "begin to bite",
+            "meaning": "본격적인 타격을 주기 시작하다, 영향이 나타나다",
+            "context": "compliance levies began to bite this morning"
+          },
+          {
+            "word": "move the needle",
+            "meaning": "가시적인 변화를 만들어내다, 성과를 내다",
+            "context": "they had to move the needle on regulatory adaptation"
+          },
+          {
+            "word": "ride the coattails",
+            "meaning": "남의 성공이나 추세에 편승하다",
+            "context": "climate-tech startups are riding the coattails of surging investor interest"
+          }
+        ]
+      },
       {
         "sentences": [
           "As semiconductor shipments rebound and Anthropic joins forces with Siemens to roll out factory floor LLMs, market players are finally stepping out of the shadows of supply chain uncertainty.",
@@ -16560,6 +16624,39 @@
     "여행 (Travel)": [
       {
         "sentences": [
+          "As long-haul travel across Asia-Pacific bounces back with a vengeance, eco-conscious globetrotters are voting with their wallets by supporting airlines committed to sustainability.",
+          "Major carriers are stepping up to the plate to green their flight paths, proving that the aviation industry is finally moving the needle on carbon reduction."
+        ],
+        "sentenceTranslations": [
+          "아시아태평양 지역의 장거리 여행이 엄청난 기세로 반등함에 따라, 환경을 중시하는 전 세계 여행객들은 지속 가능성을 약속한 항공사를 적극 지지하며 행동으로 보여주고 있습니다.",
+          "주요 항공사들은 비행 경로를 친환경적으로 만들기 위해 적극적으로 나서고 있으며, 이는 항공 업계가 탄소 감축에 있어 마침내 실질적인 진전을 이루고 있음을 증명합니다."
+        ],
+        "translationHighlights": [
+          "엄청난 기세로 반등함",
+          "행동으로 보여주고 있습니다",
+          "적극적으로 나서고 있으며",
+          "실질적인 진전을 이루고 있음"
+        ],
+        "newWords": [
+          {
+            "word": "with a vengeance",
+            "meaning": "맹렬하게, 엄청나게, 쏜살같이",
+            "context": "bounces back with a vengeance"
+          },
+          {
+            "word": "vote with one's wallet",
+            "meaning": "구매 행위로 의사를 표시하다, 지지하다",
+            "context": "are voting with their wallets"
+          },
+          {
+            "word": "move the needle",
+            "meaning": "상황을 뚜렷하게 변화시키다, 진전을 보이다",
+            "context": "moving the needle on carbon reduction"
+          }
+        ]
+      },
+      {
+        "sentences": [
           "As autumn visitor numbers in Japan blew the doors off pre-pandemic levels, travelers began flocking off the beaten path to explore charming secondary cities.",
           "To cope with the influx, local authorities decided to take the bull by the horns by rolling out a smart reservation system in the historic Gion district."
         ],
@@ -24619,6 +24716,38 @@
       }
     ],
     "스포츠 및 취미 (Sports & Hobbies)": [
+      {
+        "sentences": [
+          "Team Liquid completely stole the show during the IEM Katowice playoffs last night by pulling off a flawless 3-1 victory over Fnatic.",
+          "Riding high on their recent momentum, the team is already setting their sights on the upcoming Olympic expansion for new sports categories."
+        ],
+        "sentenceTranslations": [
+          "팀 리퀴드는 어젯밤 IEM 카토비체 플레이오프에서 프나틱을 상대로 완벽한 3대 1 승리를 거두며 완전히 무대를 압도했습니다.",
+          "최근의 상승세를 타며 팀은 이미 다가오는 올림픽의 새로운 종목 확대를 향해 시선을 집중하고 있습니다."
+        ],
+        "translationHighlights": [
+          "무대를 압도했습니다",
+          "상승세를 타며",
+          "시선을 집중하고 있습니다"
+        ],
+        "newWords": [
+          {
+            "word": "steal the show",
+            "meaning": "큰 주목을 받다, 무대를 압도하다",
+            "context": "Team Liquid completely stole the show during the IEM Katowice"
+          },
+          {
+            "word": "ride high",
+            "meaning": "우수하다, 기세가 등등하다, 상승세를 타다",
+            "context": "Riding high on their recent momentum"
+          },
+          {
+            "word": "set one's sights on",
+            "meaning": "~을 목표로 삼다, ~에 시선을 두다",
+            "context": "the team is already setting their sights on"
+          }
+        ]
+      },
       {
         "sentences": [
           "Team Liquid played their cards right during the IEM finals in Katowice, dismantling G2 Esports with a clinical 3-1 victory that left their opponents' economy in complete ruins.",
