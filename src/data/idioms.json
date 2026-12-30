@@ -3,6 +3,33 @@
     "일상 (Daily Life)": [
       {
         "sentences": [
+          "To escape the relentless ping of work emails, exhausted urban professionals are hitting a brick wall with constant connectivity and embracing digital sabbaths.",
+          "Major wellness brands are stepping up to the plate by rolling out automated notification limiters to safeguard our precious downtime."
+        ],
+        "sentenceTranslations": [
+          "끊임없이 울려 대는 업무 이메일에서 벗어나기 위해, 지친 도시 직장인들은 상시 연결된 삶에 한계를 느끼며 디지털 안식일을 받아들이고 있습니다.",
+          "주요 웰니스 브랜드들이 소중한 휴식 시간을 지키기 위해 자동 알림 제한 기능을 도입하며 적극적으로 나서고 있습니다."
+        ],
+        "translationHighlights": [
+          "한계를 느끼며",
+          "적극적으로 나서고 있습니다",
+          "휴식 시간을 지키기 위해"
+        ],
+        "newWords": [
+          {
+            "word": "hit a brick wall",
+            "meaning": "더 이상 나아갈 수 없는 한계에 부딪히다",
+            "context": "are hitting a brick wall with constant connectivity"
+          },
+          {
+            "word": "step up to the plate",
+            "meaning": "(책임이나 문제 해결을 위해) 적극적으로 나서다",
+            "context": "Major wellness brands are stepping up to the plate"
+          }
+        ]
+      },
+      {
+        "sentences": [
           "To break free from algorithmic overload, a growing number of urban professionals are deciding to pull the plug every weekend.",
           "Instead of getting sucked into the digital vortex, they are intentionally giving their screens the cold shoulder to combat modern fatigue."
         ],
@@ -8212,6 +8239,32 @@
       }
     ],
     "비즈니스 (Business)": [
+      {
+        "sentences": [
+          "As global markets reopened after the holidays, tech stocks bounced back and hit the ground running, fueled by surging enterprise hardware demand.",
+          "Amidst shifting trade agreements, Aleph Alpha's strategic pivot to sovereign cloud infrastructure has definitely moved the needle for enterprise data security."
+        ],
+        "sentenceTranslations": [
+          "연휴 이후 글로벌 시장이 재개장하면서, 기술주는 급증하는 기업용 하드웨어 수요에 힘입어 힘차게 출발했습니다.",
+          "변화하는 무역 협정 속에서, 알레프 알파의 주권형 클라우드 인프라로의 전략적 피벗은 기업 데이터 보안에 확실히 유의미한 변화를 이끌어냈습니다."
+        ],
+        "translationHighlights": [
+          "힘차게 출발했습니다",
+          "유의미한 변화를 이끌어냈습니다"
+        ],
+        "newWords": [
+          {
+            "word": "hit the ground running",
+            "meaning": "거침없이 출발하다, 곧바로 활기차게 시작하다",
+            "context": "tech stocks bounced back and hit the ground running"
+          },
+          {
+            "word": "move the needle",
+            "meaning": "(상황이나 결과에서) 유의미한 변화를 만들어내다",
+            "context": "has definitely moved the needle for enterprise data security"
+          }
+        ]
+      },
       {
         "sentences": [
           "As the EU's strict AI compliance levies began to bite this morning, enterprise giants realized they had to move the needle on regulatory adaptation rather than just raw top-line growth.",
@@ -16624,6 +16677,38 @@
     "여행 (Travel)": [
       {
         "sentences": [
+          "As the EU officially rolls out ETIAS today, savvy travelers are getting their pre-travel clearance squared away well in advance.",
+          "Lufthansa is working around the clock to iron out any digital hiccups, ensuring passengers sail through the new border protocols without a hitch."
+        ],
+        "sentenceTranslations": [
+          "오늘 EU가 ETIAS를 공식적으로 도입함에 따라, 눈치 빠른 여행객들은 미리 사전에 여행 허가 절차를 확실히 마무리 짓고 있습니다.",
+          "루프트한자는 디지털상의 사소한 차질을 말끔히 해결하기 위해 24내내 총력을 기울이고 있으며, 승객들이 새로운 국경수칙을 아무런 문제 없이 수월하게 통과할 수 있도록 보장하고 있습니다."
+        ],
+        "translationHighlights": [
+          "미리 사전에 확실히 마무리 짓고",
+          "24내내 총력을 기울이고",
+          "아무런 문제 없이 수월하게 통과할 수 있도록"
+        ],
+        "newWords": [
+          {
+            "word": "squared away",
+            "meaning": "완전히 정리된, 확실히 마무리된",
+            "context": "getting their pre-travel clearance squared away"
+          },
+          {
+            "word": "iron out",
+            "meaning": "(문제·어려움 등을) 말끔히 해결하다, 조율하다",
+            "context": "to iron out any digital hiccups"
+          },
+          {
+            "word": "sail through",
+            "meaning": "(시험·절차 등을) 거침없이[수월하게] 통과하다",
+            "context": "ensuring passengers sail through the new border protocols"
+          }
+        ]
+      },
+      {
+        "sentences": [
           "As long-haul travel across Asia-Pacific bounces back with a vengeance, eco-conscious globetrotters are voting with their wallets by supporting airlines committed to sustainability.",
           "Major carriers are stepping up to the plate to green their flight paths, proving that the aviation industry is finally moving the needle on carbon reduction."
         ],
@@ -24716,6 +24801,39 @@
       }
     ],
     "스포츠 및 취미 (Sports & Hobbies)": [
+      {
+        "sentences": [
+          "As winter sports fans hit the ground running for the upcoming Milano-Cortina Olympic cycle, ticket sales for the Four Hills Tournament opener in Oberstdorf have already shattered expectations.",
+          "Meanwhile, Team Liquid's revamped League of Legends roster is pulling out all the stops during their bootcamp in Seoul to ensure their 2027 LCS season kickoff goes without a hitch."
+        ],
+        "sentenceTranslations": [
+          "밀라노-코르티나 올림픽 주간을 앞두고 동계 스포츠 팬들이 열정적으로 출발하면서, 오베르스트도르프에서 열리는 포르힐스 토너먼트 개막전 티켓 판매량이 이미 예상을 훨씬 뛰어넘었습니다.",
+          "한편, 팀 리퀴드의 개편된 리그 오브 레전드 로스터는 2027년 LCS 시즌 개막을 순조롭게 맞이하기 위해 서울 전지훈련 기간 동안 모든 노력을 기울이고 있습니다."
+        ],
+        "translationHighlights": [
+          "열정적으로 출발하다",
+          "예상을 훨씬 뛰어넘다",
+          "모든 노력을 기울이다",
+          "순조롭게 진행되다"
+        ],
+        "newWords": [
+          {
+            "word": "hit the ground running",
+            "meaning": "지체 없이 활기차게 시작하다, 곧바로 적극적으로 나서다",
+            "context": "As winter sports fans hit the ground running for the upcoming..."
+          },
+          {
+            "word": "pull out all the stops",
+            "meaning": "모든 수단을 동원하다, 온 힘을 쏟다",
+            "context": "...revamped League of Legends roster is pulling out all the stops during..."
+          },
+          {
+            "word": "go without a hitch",
+            "meaning": "아무런 문제 없이 순조롭게 진행되다",
+            "context": "...ensure their 2027 LCS season kickoff goes without a hitch."
+          }
+        ]
+      },
       {
         "sentences": [
           "Team Liquid completely stole the show during the IEM Katowice playoffs last night by pulling off a flawless 3-1 victory over Fnatic.",
