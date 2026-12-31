@@ -3,6 +3,39 @@
     "일상 (Daily Life)": [
       {
         "sentences": [
+          "To dig ourselves out of our holiday debt, a lot of urban professionals are turning to AI micro-budgeting apps to pinch pennies without feeling completely deprived.",
+          "Instead of making traditional New Year's resolutions that usually fall flat, we are embracing algorithmic financial mindfulness to get our finances back on track."
+        ],
+        "sentenceTranslations": [
+          "연휴 동안 생긴 빚에서 벗어나기 위해, 많은 도시 직장인들은 완전히 박탈감을 느끼지 않으면서도 푼돈을 아끼기 위해 인공지능 소액 예산 관리 앱에 의존하고 있습니다.",
+          "보통은 작심삼일로 끝나버리는 전통적인 새해 결심을 하는 대신, 우리는 재정을 다시 정상궤도에 올려놓기 위해 알고리즘 기반의 재정적 마음 챙김을 받아들이고 있습니다."
+        ],
+        "translationHighlights": [
+          "빚에서 벗어나다",
+          "박탈감을 느끼다",
+          "작심삼일로 끝나다",
+          "정상궤도에 올려놓다"
+        ],
+        "newWords": [
+          {
+            "word": "dig oneself out of",
+            "meaning": "(어려운 상황이나 빚 등에서) 빠져나오다, 헤어나오다",
+            "context": "To dig ourselves out of our holiday debt"
+          },
+          {
+            "word": "pinch pennies",
+            "meaning": "푼돈을 아끼다, 몹시 절약하다",
+            "context": "to pinch pennies without feeling completely deprived"
+          },
+          {
+            "word": "fall flat",
+            "meaning": "(계획이나 결심 등이) 실패하다, 효과를 보지 못하다",
+            "context": "New Year's resolutions that usually fall flat"
+          }
+        ]
+      },
+      {
+        "sentences": [
           "To escape the relentless ping of work emails, exhausted urban professionals are hitting a brick wall with constant connectivity and embracing digital sabbaths.",
           "Major wellness brands are stepping up to the plate by rolling out automated notification limiters to safeguard our precious downtime."
         ],
@@ -8239,6 +8272,39 @@
       }
     ],
     "비즈니스 (Business)": [
+      {
+        "sentences": [
+          "As the Federal Reserve threw a curveball by keeping interest rates steady at 4.25%, venture capitalists doubled down on NevaSilicon's quantum-resistant edge chips.",
+          "Despite navigating a fractured global trade landscape, corporate leaders are pulling out all the stops to localize supply chains and defy recessionary fears."
+        ],
+        "sentenceTranslations": [
+          "연방준비제도가 금리를 4.25%로 동결하는 돌발 변수를 던진 가운데, 벤처 캐피털리스트들은 네바실리콘의 양자 내성 엣지 칩에 과감한 투자를 단행했다.",
+          "분절된 글로벌 무역 환경을 헤쳐나가면서도, 기업 리더들은 공급망을 현지화하고 경기 침체 우려를 불식시키기 위해 온 힘을 쏟고 있다."
+        ],
+        "translationHighlights": [
+          "돌발 변수를 던지다",
+          "과감한 투자를 단행하다",
+          "온 힘을 쏟다",
+          "경기 침체 우려를 불식시키다"
+        ],
+        "newWords": [
+          {
+            "word": "throw a curveball",
+            "meaning": "예상치 못한 상황을 만들다, 돌발 변수를 던지다",
+            "context": "As the Federal Reserve threw a curveball by keeping interest rates steady"
+          },
+          {
+            "word": "double down on",
+            "meaning": "~에 과감히 재투자하다, 승부수를 던지다",
+            "context": "venture capitalists doubled down on NevaSilicon's quantum-resistant edge chips"
+          },
+          {
+            "word": "pull out all the stops",
+            "meaning": "모든 수단을 동원하다, 온 힘을 쏟다",
+            "context": "corporate leaders are pulling out all the stops to localize supply chains"
+          }
+        ]
+      },
       {
         "sentences": [
           "As global markets reopened after the holidays, tech stocks bounced back and hit the ground running, fueled by surging enterprise hardware demand.",
@@ -16677,6 +16743,38 @@
     "여행 (Travel)": [
       {
         "sentences": [
+          "As traditional European hotspots burst at the seams, travelers are increasingly trading crowded cities for remote Arctic expeditions.",
+          "Capitalizing on the weak yen and new transit passes, savvy explorers are banking on off-the-beaten-path adventures to beat the tourist rush."
+        ],
+        "sentenceTranslations": [
+          "유럽의 전통적인 인기 여행지들이 관광객으로 포화 상태에 이름에 따라, 여행객들은 붐비는 도시 대신 외딴 북극 탐험을 점점 더 선호하고 있습니다.",
+          "약세인 엔화와 새로운 교통 패스를 활용하여, 노련한 탐험가들은 관광객의 북상을 피하기 위해 인적이 드문 모험에 승부를 걸고 있습니다."
+        ],
+        "translationHighlights": [
+          "포화 상태에 이르다",
+          "인적이 드문 모험",
+          "승부를 걸다"
+        ],
+        "newWords": [
+          {
+            "word": "burst at the seams",
+            "meaning": "사람이나 물건으로 터질 듯이 꽉 차다, 포화 상태이다",
+            "context": "traditional European hotspots burst at the seams"
+          },
+          {
+            "word": "off-the-beaten-path",
+            "meaning": "남들이 잘 안 가는, 인적이 드문, 색다른",
+            "context": "banking on off-the-beaten-path adventures"
+          },
+          {
+            "word": "bank on",
+            "meaning": "~에 기대를 걸다, 확신하다",
+            "context": "savvy explorers are banking on"
+          }
+        ]
+      },
+      {
+        "sentences": [
           "As the EU officially rolls out ETIAS today, savvy travelers are getting their pre-travel clearance squared away well in advance.",
           "Lufthansa is working around the clock to iron out any digital hiccups, ensuring passengers sail through the new border protocols without a hitch."
         ],
@@ -24801,6 +24899,32 @@
       }
     ],
     "스포츠 및 취미 (Sports & Hobbies)": [
+      {
+        "sentences": [
+          "As the Winter Olympics approach, Ilia Malinin raised the bar by landing a historic quad axel-quadruple Lutz combination during morning practice.",
+          "Meanwhile, Riot Games is stepping up to the plate by bringing the League of Legends World Championship grand finals back to London's O2 Arena."
+        ],
+        "sentenceTranslations": [
+          "동계 올림픽이 다가옴에 따라, 일리아 말리닌은 아침 연습 세션에서 역사적인 쿼드 악셀-쿼드러플 럿츠 조합을 성공시키며 기준을 한 단계 높였습니다.",
+          "한편, 라이엇 게임즈는 리그 오브 레전드 월드 챔피언십 결승전을 런던의 O2 아레나로 다시 불러들이며 적극적으로 나서고 있습니다."
+        ],
+        "translationHighlights": [
+          "기준을 한 단계 높이다",
+          "적극적으로 나서다"
+        ],
+        "newWords": [
+          {
+            "word": "raise the bar",
+            "meaning": "기준을 높이다, 수준을 끌어올리다",
+            "context": "Ilia Malinin raised the bar by landing a historic quad axel"
+          },
+          {
+            "word": "step up to the plate",
+            "meaning": "책임을 지고 나서다, 적극적으로 대처하다",
+            "context": "Riot Games is stepping up to the plate by bringing"
+          }
+        ]
+      },
       {
         "sentences": [
           "As winter sports fans hit the ground running for the upcoming Milano-Cortina Olympic cycle, ticket sales for the Four Hills Tournament opener in Oberstdorf have already shattered expectations.",
