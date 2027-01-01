@@ -3,6 +3,38 @@
     "일상 (Daily Life)": [
       {
         "sentences": [
+          "Burnt out from endless remote work, urban professionals are jumping on the bandwagon and booking digital detox retreats to unplug completely.",
+          "However, financial experts warn that trendy money habits like loud budgeting shouldn't just be for show, urging young adults to keep their eyes on the prize for long-term security."
+        ],
+        "sentenceTranslations": [
+          "끝없는 원격 근무로 번아웃을 겪은 도시 직장인들이 기꺼이 대세를 따르며 완전히 디지털로부터 벗어나기 위해 디지털 디톡스 휴양지를 예약하고 있습니다.",
+          "하지만 재정 전문가들은 '라우드 버짓형' 같은 트렌디한 돈 관리 습관이 보여주기식에 그치서는 안 된다며, 젊은이들에게 장기적인 안정이라는 궁극적인 목표에 눈을 떼지 말라고 경고합니다."
+        ],
+        "translationHighlights": [
+          "대세를 따르다",
+          "보여주기식에 그치다",
+          "궁극적인 목표에 눈을 떼지 말다"
+        ],
+        "newWords": [
+          {
+            "word": "jump on the bandwagon",
+            "meaning": "유행에 편승하다, 대세를 따르다",
+            "context": "urban professionals are jumping on the bandwagon and booking digital detox retreats"
+          },
+          {
+            "word": "for show",
+            "meaning": "보여주기식의, 겉치레의",
+            "context": "loud budgeting shouldn't just be for show"
+          },
+          {
+            "word": "keep one's eyes on the prize",
+            "meaning": "최종 목표(성공)에 집중하다",
+            "context": "urging young adults to keep their eyes on the prize"
+          }
+        ]
+      },
+      {
+        "sentences": [
           "To dig ourselves out of our holiday debt, a lot of urban professionals are turning to AI micro-budgeting apps to pinch pennies without feeling completely deprived.",
           "Instead of making traditional New Year's resolutions that usually fall flat, we are embracing algorithmic financial mindfulness to get our finances back on track."
         ],
@@ -8272,6 +8304,38 @@
       }
     ],
     "비즈니스 (Business)": [
+      {
+        "sentences": [
+          "When the Federal Reserve pulled a rabbit out of the hat with a surprise rate cut, global markets immediately went on a tear.",
+          "Capitalizing on the bullish momentum, Sequoia Capital doubled down on NeuroLogic, throwing its weight behind the generative AI startup's staggering $500 million Series B."
+        ],
+        "sentenceTranslations": [
+          "연방준비제도가 깜짝 금리 인하라는 묘수를 꺼내 들자마자, 글로벌 시장은 즉각적으로 엄청난 상승세를 탔다.",
+          "이러한 강세 모멘텀을 활용하여 세쿼이아 캐피털은 뉴로로직에 대한 투자를 대폭 강화하며, 이 생성형 AI 스타트업의 놀라운 5억 달러 규모 시리즈 B 라운드에 전폭적인 지지를 보냈다."
+        ],
+        "translationHighlights": [
+          "묘수를 꺼내 들자마자",
+          "엄청난 상승세를 탔다",
+          "전폭적인 지지를 보냈다"
+        ],
+        "newWords": [
+          {
+            "word": "pull a rabbit out of the hat",
+            "meaning": "예상치 못한 묘수를 꺼내다, 난관을 기적적으로 해결하다",
+            "context": "When the Federal Reserve pulled a rabbit out of the hat with a surprise rate cut"
+          },
+          {
+            "word": "go on a tear",
+            "meaning": "눈부신 상승세를 타다, 거침없이 질주하다",
+            "context": "global markets immediately went on a tear"
+          },
+          {
+            "word": "throw one's weight behind",
+            "meaning": "전폭적으로 지지하다, 영향력을 실어주다",
+            "context": "throwing its weight behind the generative AI startup's staggering $500 million Series B"
+          }
+        ]
+      },
       {
         "sentences": [
           "As the Federal Reserve threw a curveball by keeping interest rates steady at 4.25%, venture capitalists doubled down on NevaSilicon's quantum-resistant edge chips.",
@@ -16743,6 +16807,38 @@
     "여행 (Travel)": [
       {
         "sentences": [
+          "As eco-tourism in Scandinavia has gone gangbusters, global passenger traffic surged by fourteen percent in the final quarter.",
+          "Following suit, Japan has fast-tracked its digital nomad visa process to accommodate tech professionals looking to put down temporary roots."
+        ],
+        "sentenceTranslations": [
+          "스칸디나비아의 생태 관광이 엄청난 대박을 치면서, 지난 4분기 글로벌 여객 교통량이 14퍼센트 급증했습니다.",
+          "그에 발맞추어 일본은 일시적으로 정착해 살고자 하는 테크 전문가들을 수용하기 위해 디지털 노마드 비자 절차를 대폭 간소화했습니다."
+        ],
+        "translationHighlights": [
+          "엄청난 대박을 치다",
+          "그에 발맞추어",
+          "대폭 간소화하다"
+        ],
+        "newWords": [
+          {
+            "word": "go gangbusters",
+            "meaning": "대성공을 거두다, 엄청나게 인기를 끌다",
+            "context": "eco-tourism in Scandinavia has gone gangbusters"
+          },
+          {
+            "word": "follow suit",
+            "meaning": "선례를 따르다, 그에 발맞추다",
+            "context": "Following suit, Japan has fast-tracked"
+          },
+          {
+            "word": "put down temporary roots",
+            "meaning": "일시적으로 자리를 잡고 살다",
+            "context": "looking to put down temporary roots"
+          }
+        ]
+      },
+      {
+        "sentences": [
           "As traditional European hotspots burst at the seams, travelers are increasingly trading crowded cities for remote Arctic expeditions.",
           "Capitalizing on the weak yen and new transit passes, savvy explorers are banking on off-the-beaten-path adventures to beat the tourist rush."
         ],
@@ -24899,6 +24995,33 @@
       }
     ],
     "스포츠 및 취미 (Sports & Hobbies)": [
+      {
+        "sentences": [
+          "As Chloe Kim drops in at the Aspen halfpipe to defend her title, all eyes are on her to see if she can rise to the occasion against a wave of hungry rookies.",
+          "Meanwhile, the League of Legends EMEA season opener is stealing the thunder from traditional athletics by pulling in an unprecedented 4.2 million concurrent viewers."
+        ],
+        "sentenceTranslations": [
+          "클로이 킴이 타이틀 방어를 위해 아스펜 하프파이프에 진입함에 따라, 패기 넘치는 신예들의 물결 속에서 그녀가 위기 상황을 극복해 낼 수 있을지 모든 이의 이목이 집중되고 있습니다.",
+          "한편, 리그 오브 레전드 EMEA 시즌 개막전은 전례 없는 420만 명의 동시 시청자를 끌어모으며 전통적인 스포츠의 인기를 능가하고 있습니다."
+        ],
+        "translationHighlights": [
+          "이목이 집중되고 있습니다",
+          "위기 상황을 극복해 낼 수 있을지",
+          "인기를 능가하고 있습니다"
+        ],
+        "newWords": [
+          {
+            "word": "rise to the occasion",
+            "meaning": "(중요한 순간이나 위기에서) 능력을 발휘하다, 대처하다",
+            "context": "see if she can rise to the occasion against a wave of hungry rookies"
+          },
+          {
+            "word": "steal the thunder",
+            "meaning": "가로채다, (남의) 관심을 빼앗다, 빛을 바래게 하다",
+            "context": "the League of Legends EMEA season opener is stealing the thunder from traditional athletics"
+          }
+        ]
+      },
       {
         "sentences": [
           "As the Winter Olympics approach, Ilia Malinin raised the bar by landing a historic quad axel-quadruple Lutz combination during morning practice.",
