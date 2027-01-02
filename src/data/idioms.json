@@ -3,6 +3,38 @@
     "일상 (Daily Life)": [
       {
         "sentences": [
+          "To shake things up from our endless remote work routine, my partner and I now squeeze in a micro-commuting date during our lunch break.",
+          "Instead of waiting until the evening when we are completely beat, we grab a quick bite downtown and call it a day on a high note."
+        ],
+        "sentenceTranslations": [
+          "끝없는 재택근무 루틴에 변화를 주기 위해, 나와 내 파트너는 이제 점심시간을 틈타 초단거리 출퇴근 데이트를 쪼개서 하고 있어요.",
+          "녹초가 되도록 저녁까지 기다리는 대신, 시내에서 간단히 점심을 먹고 기분 좋게 하루를 마무리합니다."
+        ],
+        "translationHighlights": [
+          "변화를 주다",
+          "시간을 쪼개다",
+          "기분 좋게 마무리하다"
+        ],
+        "newWords": [
+          {
+            "word": "shake things up",
+            "meaning": "변화를 주다, 쇄신하다",
+            "context": "To shake things up from our endless remote work routine"
+          },
+          {
+            "word": "squeeze in",
+            "meaning": "(바쁜 중에) 시간을 쪼개어 넣다[하다]",
+            "context": "squeeze in a micro-commuting date during our lunch break"
+          },
+          {
+            "word": "call it a day on a high note",
+            "meaning": "좋은 분위기/성취 속에서 하루를 마치다",
+            "context": "call it a day on a high note"
+          }
+        ]
+      },
+      {
+        "sentences": [
           "Burnt out from endless remote work, urban professionals are jumping on the bandwagon and booking digital detox retreats to unplug completely.",
           "However, financial experts warn that trendy money habits like loud budgeting shouldn't just be for show, urging young adults to keep their eyes on the prize for long-term security."
         ],
@@ -8304,6 +8336,38 @@
       }
     ],
     "비즈니스 (Business)": [
+      {
+        "sentences": [
+          "As Brussels brings down the hammer on foundational AI providers with landmark antitrust penalties, Wall Street is forced to batten down the hatches for a turbulent regulatory year ahead.",
+          "Tech startups are now scrambling to clean up their act before venture capital firms pull the plug on funding due to cross-border data compliance failures."
+        ],
+        "sentenceTranslations": [
+          "브뤼셀이 획기적인 반독점 처벌로 기초 AI 제공업체들을 강하게 제재함에 따라, 월스트리트는 앞으로 닥칠 규제 격랑에 대비해 철저한 단속과 방어 태세를 갖추어야 하는 상황에 처했습니다.",
+          "테크 스타트업들은 국경 간 데이터 규정 준수 실패로 인해 벤처캐피털 회사들이 자금 지원을 전면 중단하기 전에 이제 서둘러 위법 행위를 바로잡으려 애쓰고 있습니다."
+        ],
+        "translationHighlights": [
+          "강하게 제재함",
+          "철저한 단속과 방어 태세를 갖추어야",
+          "자금 지원을 전면 중단하기 전에"
+        ],
+        "newWords": [
+          {
+            "word": "bring down the hammer",
+            "meaning": "엄벌에 처하다, 강력하게 제재하다",
+            "context": "As Brussels brings down the hammer on foundational AI providers"
+          },
+          {
+            "word": "batten down the hatches",
+            "meaning": "(위기·난관에 대비해) 철저히 준비하다, 비상 태세를 갖추다",
+            "context": "Wall Street is forced to batten down the hatches"
+          },
+          {
+            "word": "pull the plug",
+            "meaning": "(지원·계획 등을) 중단하다, 끝내다",
+            "context": "before venture capital firms pull the plug on funding"
+          }
+        ]
+      },
       {
         "sentences": [
           "When the Federal Reserve pulled a rabbit out of the hat with a surprise rate cut, global markets immediately went on a tear.",
@@ -16807,6 +16871,38 @@
     "여행 (Travel)": [
       {
         "sentences": [
+          "As global passenger traffic finally bounced back with a vengeance, beating pre-pandemic numbers by a hair, remote workers are trading traditional sightseeing for a taste of the local life.",
+          "Instead of just checking off the usual tourist hotspots, savvy travelers are striking while the iron is hot to immerse themselves in Japan's countryside under the new digital nomad visa."
+        ],
+        "sentenceTranslations": [
+          "전 세계 항공 여객 수가 마침내 맹렬한세로 반등하여 팬데믹 이전 수치를 간발의 차로 넘어섬에 따라, 원격 근무자들은 전통적인 관광 대신 현지 삶을 맛보고 있습니다.",
+          "흔한 관광 명소 도장만 찍는 대신, 영리한 여행자들은 새로운 디지털 노마드 비자를 활용해 일본의 시골 지역에 깊이 스며들기 위해 지금이 기회라며 적극 나서고 있습니다."
+        ],
+        "translationHighlights": [
+          "맹렬한세로 반등하여",
+          "간발의 차로",
+          "지금이 기회라며 적극 나서고"
+        ],
+        "newWords": [
+          {
+            "word": "bounce back with a vengeance",
+            "meaning": "맹렬하게[되살아나듯] 다시 반등하다",
+            "context": "global passenger traffic finally bounced back with a vengeance"
+          },
+          {
+            "word": "by a hair",
+            "meaning": "간발의 차로, 아슬아슬하게",
+            "context": "beating pre-pandemic numbers by a hair"
+          },
+          {
+            "word": "strike while the iron is hot",
+            "meaning": "기회를 놓치지 않고 이용하다, 쇠기운이 달았을 때 때려라",
+            "context": "savvy travelers are striking while the iron is hot"
+          }
+        ]
+      },
+      {
+        "sentences": [
           "As eco-tourism in Scandinavia has gone gangbusters, global passenger traffic surged by fourteen percent in the final quarter.",
           "Following suit, Japan has fast-tracked its digital nomad visa process to accommodate tech professionals looking to put down temporary roots."
         ],
@@ -24995,6 +25091,33 @@
       }
     ],
     "스포츠 및 취미 (Sports & Hobbies)": [
+      {
+        "sentences": [
+          "Team Vitality decided to double down on their offseason roster changes by securing a dominant 3-1 victory in Copenhagen.",
+          "Their aggressive plays paid off in spades, riding the electric crowd energy to an unforgettable opening series win."
+        ],
+        "sentenceTranslations": [
+          "팀 비탈리티는 코펜하겐에서 압도적인 3-1 승리를 거두며 비시즌 로스터 개편에 대한 과감한 승부수를 성공적으로 입증했습니다.",
+          "그들의 공격적인 플레이는 엄청난 보답으로 돌아왔고, 열광적인 관중들의 에너지에 힘입어 잊지 못할 개막전 시리즈 승리를 거머쥐었습니다."
+        ],
+        "translationHighlights": [
+          "과감한 승부수를 성공적으로 입증",
+          "엄청난 보답으로 돌아왔고",
+          "개막전 시리즈 승리를 거머쥐었습니다"
+        ],
+        "newWords": [
+          {
+            "word": "double down on",
+            "meaning": "~에 과감히 베팅하다, 더욱 박차를 가하다",
+            "context": "Team Vitality decided to double down on their offseason roster changes"
+          },
+          {
+            "word": "pay off in spades",
+            "meaning": "큰 보답을 낳다, 대성공을 거두다",
+            "context": "Their aggressive plays paid off in spades"
+          }
+        ]
+      },
       {
         "sentences": [
           "As Chloe Kim drops in at the Aspen halfpipe to defend her title, all eyes are on her to see if she can rise to the occasion against a wave of hungry rookies.",
